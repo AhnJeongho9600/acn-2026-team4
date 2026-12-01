@@ -1,0 +1,271 @@
+11:21:04.495751 IP (tos 0x0, ttl 127, id 16515, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 468, length 40
+11:21:04.542783 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 468, length 40
+11:21:05.510991 IP (tos 0x0, ttl 127, id 16516, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 469, length 40
+11:21:05.546050 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 469, length 40
+11:21:06.529070 IP (tos 0x0, ttl 127, id 16517, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 470, length 40
+11:21:06.566616 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 470, length 40
+11:21:07.548679 IP (tos 0x0, ttl 127, id 16518, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 471, length 40
+11:21:07.588851 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 471, length 40
+11:21:08.558339 IP (tos 0x0, ttl 127, id 16519, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 472, length 40
+11:21:08.601998 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 472, length 40
+11:21:09.575697 IP (tos 0x0, ttl 127, id 16520, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 473, length 40
+11:21:09.617172 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 473, length 40
+11:21:10.583616 IP (tos 0x0, ttl 127, id 16521, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 474, length 40
+11:21:10.624814 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 474, length 40
+11:21:11.598420 IP (tos 0x0, ttl 127, id 16522, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 475, length 40
+11:21:11.638056 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 475, length 40
+11:21:11.698221 IP (tos 0xc0, ttl 64, id 37124, offset 0, flags [none], proto ICMP (1), length 181)
+    10.112.243.34 > 8.8.8.8: ICMP 10.112.243.34 udp port 58302 unreachable, length 161
+	IP (tos 0x0, ttl 111, id 54532, offset 0, flags [none], proto UDP (17), length 153)
+    8.8.8.8.53 > 10.112.243.34.58302: [udp sum ok] 16406 q: Type65? beacons.gcp.gvt2.com. 1/1/0 beacons.gcp.gvt2.com. CNAME beacons-handoff.gcp.gvt2.com. ns: gvt2.com. SOA ns1.google.com. dns-admin.google.com. 1032049294 900 900 1800 60 (125)
+11:21:12.611638 IP (tos 0x0, ttl 127, id 16523, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 476, length 40
+11:21:12.647597 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 476, length 40
+11:21:13.637147 IP (tos 0x0, ttl 127, id 16524, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 477, length 40
+11:21:13.678417 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 477, length 40
+11:21:14.646698 IP (tos 0x0, ttl 127, id 16525, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 478, length 40
+11:21:14.688402 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 478, length 40
+11:21:15.647678 IP (tos 0x0, ttl 127, id 16526, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 479, length 40
+11:21:15.688574 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 479, length 40
+11:21:16.664213 IP (tos 0x0, ttl 127, id 16527, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 480, length 40
+11:21:16.701514 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 480, length 40
+11:21:17.668206 IP (tos 0x0, ttl 127, id 16528, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 481, length 40
+11:21:17.710403 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 481, length 40
+11:21:18.776499 IP (tos 0x0, ttl 127, id 16529, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 482, length 40
+11:21:18.819704 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 482, length 40
+11:21:19.692135 IP (tos 0x0, ttl 127, id 16530, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 483, length 40
+11:21:19.735241 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 483, length 40
+11:21:20.695798 IP (tos 0x0, ttl 127, id 16531, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 484, length 40
+11:21:20.738627 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 484, length 40
+11:21:21.707694 IP (tos 0x0, ttl 127, id 16532, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 485, length 40
+11:21:21.745177 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 485, length 40
+11:21:22.715606 IP (tos 0x0, ttl 127, id 16533, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 486, length 40
+11:21:22.756034 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 486, length 40
+11:21:23.737846 IP (tos 0x0, ttl 127, id 16534, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 487, length 40
+11:21:23.773787 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 487, length 40
+11:21:24.745001 IP (tos 0x0, ttl 127, id 16535, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 488, length 40
+11:21:24.781378 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 488, length 40
+11:21:25.763747 IP (tos 0x0, ttl 127, id 16536, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 489, length 40
+11:21:25.805682 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 489, length 40
+11:21:26.762833 IP (tos 0x0, ttl 127, id 16537, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 490, length 40
+11:21:26.804594 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 490, length 40
+11:21:27.769462 IP (tos 0x0, ttl 127, id 16538, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 491, length 40
+11:21:27.806562 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 491, length 40
+11:21:28.780508 IP (tos 0x0, ttl 127, id 16539, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 492, length 40
+11:21:28.816568 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 492, length 40
+11:21:29.787965 IP (tos 0x0, ttl 127, id 16540, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 493, length 40
+11:21:29.823485 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 493, length 40
+11:21:30.801898 IP (tos 0x0, ttl 127, id 16541, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 494, length 40
+11:21:30.838135 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 494, length 40
+11:21:31.809303 IP (tos 0x0, ttl 127, id 16542, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 495, length 40
+11:21:31.845617 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 495, length 40
+11:21:32.819160 IP (tos 0x0, ttl 127, id 16543, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 496, length 40
+11:21:32.862624 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 496, length 40
+11:21:33.826652 IP (tos 0x0, ttl 127, id 16544, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 497, length 40
+11:21:33.868264 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 497, length 40
+11:21:34.835720 IP (tos 0x0, ttl 127, id 16545, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 498, length 40
+11:21:34.874494 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 498, length 40
+11:21:35.857607 IP (tos 0x0, ttl 127, id 16546, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 499, length 40
+11:21:35.895677 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 499, length 40
+11:21:36.862550 IP (tos 0x0, ttl 127, id 16547, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 500, length 40
+11:21:36.905551 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 500, length 40
+11:21:37.872476 IP (tos 0x0, ttl 127, id 16548, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 501, length 40
+11:21:37.909054 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 501, length 40
+11:21:38.881945 IP (tos 0x0, ttl 127, id 16549, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 502, length 40
+11:21:38.917095 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 502, length 40
+11:21:39.896473 IP (tos 0x0, ttl 127, id 16550, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 503, length 40
+11:21:39.930623 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 503, length 40
+11:21:40.901150 IP (tos 0x0, ttl 127, id 16551, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 504, length 40
+11:21:40.938530 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 504, length 40
+11:21:41.905182 IP (tos 0x0, ttl 127, id 16552, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 505, length 40
+11:21:41.941664 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 505, length 40
+11:21:42.928389 IP (tos 0x0, ttl 127, id 16553, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 506, length 40
+11:21:42.963735 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 506, length 40
+11:21:43.938354 IP (tos 0x0, ttl 127, id 16554, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 507, length 40
+11:21:43.972417 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 507, length 40
+11:21:44.956784 IP (tos 0x0, ttl 127, id 16555, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 508, length 40
+11:21:44.990876 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 508, length 40
+11:21:45.966407 IP (tos 0x0, ttl 127, id 16556, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 509, length 40
+11:21:46.001619 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 509, length 40
+11:21:46.973947 IP (tos 0x0, ttl 127, id 16557, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 510, length 40
+11:21:47.010686 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 510, length 40
+11:21:47.990949 IP (tos 0x0, ttl 127, id 16558, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 511, length 40
+11:21:48.031001 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 511, length 40
+11:21:48.990612 IP (tos 0x0, ttl 127, id 16559, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 512, length 40
+11:21:49.029623 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 512, length 40
+11:21:50.008857 IP (tos 0x0, ttl 127, id 16560, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 513, length 40
+11:21:50.044593 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 513, length 40
+11:21:51.017076 IP (tos 0x0, ttl 127, id 16561, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 514, length 40
+11:21:51.054445 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 514, length 40
+11:21:52.046600 IP (tos 0x0, ttl 127, id 16562, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 515, length 40
+11:21:52.089503 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 515, length 40
+11:21:53.047932 IP (tos 0x0, ttl 127, id 16563, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 516, length 40
+11:21:53.086566 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 516, length 40
+11:21:54.059062 IP (tos 0x0, ttl 127, id 16564, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 517, length 40
+11:21:54.096490 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 517, length 40
+11:21:55.083552 IP (tos 0x0, ttl 127, id 16565, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 518, length 40
+11:21:55.120488 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 518, length 40
+11:21:56.085863 IP (tos 0x0, ttl 127, id 16566, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 519, length 40
+11:21:56.127552 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 519, length 40
+11:21:57.104809 IP (tos 0x0, ttl 127, id 16567, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 520, length 40
+11:21:57.142378 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 520, length 40
+11:21:58.113771 IP (tos 0x0, ttl 127, id 16568, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 521, length 40
+11:21:58.157793 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 521, length 40
+11:21:59.123948 IP (tos 0x0, ttl 127, id 16569, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 522, length 40
+11:21:59.215811 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 522, length 40
+11:22:00.127739 IP (tos 0x0, ttl 127, id 16570, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 523, length 40
+11:22:00.234362 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 523, length 40
+11:22:00.473891 IP (tos 0xc0, ttl 64, id 61227, offset 0, flags [none], proto ICMP (1), length 324)
+    10.112.243.34 > 8.8.8.8: ICMP 10.112.243.34 udp port 35973 unreachable, length 304
+	IP (tos 0x0, ttl 112, id 41985, offset 0, flags [none], proto UDP (17), length 296)
+    8.8.8.8.53 > 10.112.243.34.35973: [udp sum ok] 15802 q: AAAA? signaler-pa.googleapis.com. 8/0/0 signaler-pa.googleapis.com. AAAA 2001:4860:4845:400::, signaler-pa.googleapis.com. AAAA 2001:4860:4847:400::, signaler-pa.googleapis.com. AAAA 2001:4860:4843:400::, signaler-pa.googleapis.com. AAAA 2001:4860:4840:400::, signaler-pa.googleapis.com. AAAA 2001:4860:4842:400::, signaler-pa.googleapis.com. AAAA 2001:4860:4846:400::, signaler-pa.googleapis.com. AAAA 2001:4860:4844:400::, signaler-pa.googleapis.com. AAAA 2001:4860:4841:400:: (268)
+11:22:01.136034 IP (tos 0x0, ttl 127, id 16571, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 524, length 40
+11:22:01.171079 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 524, length 40
+11:22:02.147695 IP (tos 0x0, ttl 127, id 16572, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 525, length 40
+11:22:02.236406 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 525, length 40
+11:22:03.156610 IP (tos 0x0, ttl 127, id 16573, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 526, length 40
+11:22:03.200180 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 526, length 40
+11:22:04.166892 IP (tos 0x0, ttl 127, id 16574, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 527, length 40
+11:22:04.260839 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 527, length 40
+11:22:05.174925 IP (tos 0x0, ttl 127, id 16575, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 528, length 40
+11:22:05.212082 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 528, length 40
+11:22:06.185034 IP (tos 0x0, ttl 127, id 16576, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 529, length 40
+11:22:06.229619 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 529, length 40
+11:22:07.193078 IP (tos 0x0, ttl 127, id 16577, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 530, length 40
+11:22:07.242111 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 530, length 40
+11:22:08.202893 IP (tos 0x0, ttl 127, id 16578, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 531, length 40
+11:22:08.297500 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 531, length 40
+11:22:09.213501 IP (tos 0x0, ttl 127, id 16579, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 532, length 40
+11:22:09.259713 IP (tos 0x0, ttl 116, id 0, offset 0, flags [none], proto ICMP (1), length 60)
+    8.8.8.8 > 10.112.243.34: ICMP echo reply, id 1, seq 532, length 40
+11:22:10.223542 IP (tos 0x0, ttl 127, id 16580, offset 0, flags [none], proto ICMP (1), length 60)
+    10.112.243.34 > 8.8.8.8: ICMP echo request, id 1, seq 533, length 40
+
