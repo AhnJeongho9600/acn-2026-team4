@@ -1,0 +1,2125 @@
+=== TIMESTAMP 2026-12-01T16:33:03.526 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 66 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 16366 ctokens: 16366
+
+class htb 1:10 parent 1:1 prio 0 rate 34840Kbit ceil 34840Kbit burst 128Kb cburst 128Kb 
+ Sent 66 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 470013 ctokens: 470013
+
+class htb 1:20 parent 1:1 prio 0 rate 10450Kbit ceil 10450Kbit burst 128Kb cburst 128Kb 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:04.549 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 374 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 16336 ctokens: 16336
+
+class htb 1:10 parent 1:1 prio 0 rate 34840Kbit ceil 34840Kbit burst 128Kb cburst 128Kb 
+ Sent 66 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 470013 ctokens: 470013
+
+class htb 1:20 parent 1:1 prio 0 rate 10450Kbit ceil 10450Kbit burst 128Kb cburst 128Kb 
+ Sent 308 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 1564158 ctokens: 1564158
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:05.575 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 149711 bytes 113 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 12590 ctokens: 12590
+
+class htb 1:10 parent 1:1 prio 0 rate 34840Kbit ceil 34840Kbit burst 128Kb cburst 128Kb 
+ Sent 66 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 470013 ctokens: 470013
+
+class htb 1:20 parent 1:1 prio 0 rate 10450Kbit ceil 10450Kbit burst 128Kb cburst 128Kb 
+ Sent 149645 bytes 112 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 27 borrowed: 0 giants: 0
+ tokens: 1062693 ctokens: 1062693
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:06.599 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 4437600 bytes 2955 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 34840Kbit ceil 34840Kbit burst 128Kb cburst 128Kb 
+ Sent 3314453 bytes 2200 pkt (dropped 0, overlimits 47 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 85 borrowed: 0 giants: 0
+ tokens: -238914 ctokens: -238914
+
+class htb 1:20 parent 1:1 prio 0 rate 11500Kbit ceil 11500Kbit burst 128Kb cburst 128Kb 
+ Sent 1123147 bytes 755 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 106 borrowed: 0 giants: 0
+ tokens: 146992 ctokens: 146992
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:07.626 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 9527512 bytes 6336 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 13328 ctokens: 13328
+
+class htb 1:10 parent 1:1 prio 0 rate 32750Kbit ceil 32750Kbit burst 128Kb cburst 128Kb 
+ Sent 7185595 bytes 4776 pkt (dropped 0, overlimits 95 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 173 borrowed: 0 giants: 0
+ tokens: -57963 ctokens: -57963
+
+class htb 1:20 parent 1:1 prio 0 rate 12230Kbit ceil 12230Kbit burst 128Kb cburst 128Kb 
+ Sent 2341917 bytes 1560 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 177 borrowed: 0 giants: 0
+ tokens: 863476 ctokens: 863476
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:08.657 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 14299746 bytes 9490 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 13725 ctokens: 13725
+
+class htb 1:10 parent 1:1 prio 0 rate 31290Kbit ceil 31290Kbit burst 128Kb cburst 128Kb 
+ Sent 10733003 bytes 7121 pkt (dropped 0, overlimits 143 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 233 borrowed: 0 giants: 0
+ tokens: 437112 ctokens: 437112
+
+class htb 1:20 parent 1:1 prio 0 rate 13260Kbit ceil 13260Kbit burst 128Kb cburst 128Kb 
+ Sent 3566743 bytes 2369 pkt (dropped 0, overlimits 9 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 243 borrowed: 0 giants: 0
+ tokens: 1030790 ctokens: 1030790
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:09.685 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 16840292 bytes 11169 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 12968 ctokens: 12968
+
+class htb 1:10 parent 1:1 prio 0 rate 32350Kbit ceil 32350Kbit burst 128Kb cburst 128Kb 
+ Sent 12286421 bytes 8148 pkt (dropped 0, overlimits 158 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 273 borrowed: 0 giants: 0
+ tokens: 378882 ctokens: 378882
+
+class htb 1:20 parent 1:1 prio 0 rate 11370Kbit ceil 11370Kbit burst 128Kb cburst 128Kb 
+ Sent 4553871 bytes 3021 pkt (dropped 0, overlimits 9 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 308 borrowed: 0 giants: 0
+ tokens: 831289 ctokens: 831289
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:10.713 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 19411226 bytes 12868 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 33100Kbit ceil 33100Kbit burst 128Kb cburst 128Kb 
+ Sent 14048879 bytes 9313 pkt (dropped 0, overlimits 169 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 320 borrowed: 0 giants: 0
+ tokens: 243413 ctokens: 243413
+
+class htb 1:20 parent 1:1 prio 0 rate 10050Kbit ceil 10050Kbit burst 128Kb cburst 128Kb 
+ Sent 5362347 bytes 3555 pkt (dropped 0, overlimits 9 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 367 borrowed: 0 giants: 0
+ tokens: 929060 ctokens: 929060
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:11.736 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 23956308 bytes 15871 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 33620Kbit ceil 33620Kbit burst 128Kb cburst 128Kb 
+ Sent 18179125 bytes 12042 pkt (dropped 0, overlimits 215 requeues 0) 
+ backlog 133232b 2p requeues 0
+ lended: 384 borrowed: 0 giants: 0
+ tokens: -247597 ctokens: -247597
+
+class htb 1:20 parent 1:1 prio 0 rate 10170Kbit ceil 10170Kbit burst 128Kb cburst 128Kb 
+ Sent 5777183 bytes 3829 pkt (dropped 0, overlimits 9 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 411 borrowed: 0 giants: 0
+ tokens: 1454806 ctokens: 1454806
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:12.762 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 28481762 bytes 18862 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 32939Kbit ceil 32939Kbit burst 128Kb cburst 128Kb 
+ Sent 22376041 bytes 14816 pkt (dropped 0, overlimits 270 requeues 0) 
+ backlog 66616b 1p requeues 0
+ lended: 455 borrowed: 0 giants: 0
+ tokens: -252683 ctokens: -252683
+
+class htb 1:20 parent 1:1 prio 0 rate 9210Kbit ceil 9210Kbit burst 128Kb cburst 128Kb 
+ Sent 6105721 bytes 4046 pkt (dropped 0, overlimits 9 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 443 borrowed: 0 giants: 0
+ tokens: 1513344 ctokens: 1513344
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:13.791 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 32784604 bytes 21705 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 32470Kbit ceil 32470Kbit burst 128Kb cburst 128Kb 
+ Sent 26572903 bytes 17589 pkt (dropped 0, overlimits 334 requeues 0) 
+ backlog 66616b 1p requeues 0
+ lended: 519 borrowed: 0 giants: 0
+ tokens: -256273 ctokens: -256273
+
+class htb 1:20 parent 1:1 prio 0 rate 8540Kbit ceil 8540Kbit burst 128Kb cburst 128Kb 
+ Sent 6211701 bytes 4116 pkt (dropped 0, overlimits 9 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 463 borrowed: 0 giants: 0
+ tokens: 1874179 ctokens: 1874179
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:14.815 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 37102532 bytes 24557 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 33180Kbit ceil 33180Kbit burst 128Kb cburst 128Kb 
+ Sent 30769711 bytes 20361 pkt (dropped 0, overlimits 397 requeues 0) 
+ backlog 66616b 1p requeues 0
+ lended: 582 borrowed: 0 giants: 0
+ tokens: -250871 ctokens: -250871
+
+class htb 1:20 parent 1:1 prio 0 rate 8070Kbit ceil 8070Kbit burst 128Kb cburst 128Kb 
+ Sent 6332821 bytes 4196 pkt (dropped 0, overlimits 9 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 504 borrowed: 0 giants: 0
+ tokens: 1908011 ctokens: 1908011
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:15.839 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 41441656 bytes 27423 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 15996 ctokens: 15996
+
+class htb 1:10 parent 1:1 prio 0 rate 32630Kbit ceil 32630Kbit burst 128Kb cburst 128Kb 
+ Sent 34966519 bytes 23133 pkt (dropped 0, overlimits 460 requeues 0) 
+ backlog 66616b 1p requeues 0
+ lended: 645 borrowed: 0 giants: 0
+ tokens: -255089 ctokens: -255089
+
+class htb 1:20 parent 1:1 prio 0 rate 7740Kbit ceil 7740Kbit burst 128Kb cburst 128Kb 
+ Sent 6475137 bytes 4290 pkt (dropped 0, overlimits 9 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 552 borrowed: 0 giants: 0
+ tokens: 1980358 ctokens: 1980358
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:16.862 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 45833770 bytes 30324 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 32250Kbit ceil 32250Kbit burst 128Kb cburst 128Kb 
+ Sent 39163327 bytes 25905 pkt (dropped 0, overlimits 523 requeues 0) 
+ backlog 66616b 1p requeues 0
+ lended: 708 borrowed: 0 giants: 0
+ tokens: -257435 ctokens: -257435
+
+class htb 1:20 parent 1:1 prio 0 rate 8550Kbit ceil 8550Kbit burst 128Kb cburst 128Kb 
+ Sent 6670443 bytes 4419 pkt (dropped 0, overlimits 9 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 582 borrowed: 0 giants: 0
+ tokens: 1339854 ctokens: 1339854
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:17.885 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 50192642 bytes 33204 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 33030Kbit ceil 33030Kbit burst 128Kb cburst 128Kb 
+ Sent 43293585 bytes 28634 pkt (dropped 0, overlimits 584 requeues 0) 
+ backlog 66616b 1p requeues 0
+ lended: 771 borrowed: 0 giants: 0
+ tokens: -251450 ctokens: -251450
+
+class htb 1:20 parent 1:1 prio 0 rate 8080Kbit ceil 8080Kbit burst 128Kb cburst 128Kb 
+ Sent 6899057 bytes 4570 pkt (dropped 0, overlimits 9 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 606 borrowed: 0 giants: 0
+ tokens: 1365857 ctokens: 1365857
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:18.908 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 53709718 bytes 35528 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 11265 ctokens: 11265
+
+class htb 1:10 parent 1:1 prio 0 rate 33570Kbit ceil 33570Kbit burst 128Kb cburst 128Kb 
+ Sent 45625199 bytes 30175 pkt (dropped 0, overlimits 597 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 811 borrowed: 0 giants: 0
+ tokens: 239997 ctokens: 239997
+
+class htb 1:20 parent 1:1 prio 0 rate 8790Kbit ceil 8790Kbit burst 128Kb cburst 128Kb 
+ Sent 8084519 bytes 5353 pkt (dropped 0, overlimits 30 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 661 borrowed: 0 giants: 0
+ tokens: -321063 ctokens: -321063
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:19.936 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 57871704 bytes 38277 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 32909Kbit ceil 32909Kbit burst 128Kb cburst 128Kb 
+ Sent 48756151 bytes 32243 pkt (dropped 0, overlimits 621 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 881 borrowed: 0 giants: 0
+ tokens: -252917 ctokens: -252917
+
+class htb 1:20 parent 1:1 prio 0 rate 8240Kbit ceil 8240Kbit burst 128Kb cburst 128Kb 
+ Sent 9115553 bytes 6034 pkt (dropped 0, overlimits 37 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 715 borrowed: 0 giants: 0
+ tokens: -755114 ctokens: -755114
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:20.965 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 62552992 bytes 41369 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 10886 ctokens: 10886
+
+class htb 1:10 parent 1:1 prio 0 rate 33490Kbit ceil 33490Kbit burst 128Kb cburst 128Kb 
+ Sent 52353415 bytes 34619 pkt (dropped 0, overlimits 655 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 938 borrowed: 0 giants: 0
+ tokens: -1520 ctokens: -1520
+
+class htb 1:20 parent 1:1 prio 0 rate 8910Kbit ceil 8910Kbit burst 128Kb cburst 128Kb 
+ Sent 10199577 bytes 6750 pkt (dropped 0, overlimits 83 requeues 0) 
+ backlog 72672b 2p requeues 0
+ lended: 762 borrowed: 0 giants: 0
+ tokens: -615879 ctokens: -615879
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:21.993 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 64979142 bytes 42975 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 10627 ctokens: 10627
+
+class htb 1:10 parent 1:1 prio 0 rate 32850Kbit ceil 32850Kbit burst 128Kb cburst 128Kb 
+ Sent 53733391 bytes 35534 pkt (dropped 0, overlimits 657 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 973 borrowed: 0 giants: 0
+ tokens: 247844 ctokens: 247844
+
+class htb 1:20 parent 1:1 prio 0 rate 9370Kbit ceil 9370Kbit burst 128Kb cburst 128Kb 
+ Sent 11245751 bytes 7441 pkt (dropped 0, overlimits 91 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 811 borrowed: 0 giants: 0
+ tokens: 1178862 ctokens: 1178862
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:23.019 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 67557538 bytes 44679 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 32400Kbit ceil 32400Kbit burst 128Kb cburst 128Kb 
+ Sent 55086961 bytes 36429 pkt (dropped 0, overlimits 659 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1009 borrowed: 0 giants: 0
+ tokens: 248664 ctokens: 248664
+
+class htb 1:20 parent 1:1 prio 0 rate 8650Kbit ceil 8650Kbit burst 128Kb cburst 128Kb 
+ Sent 12470577 bytes 8250 pkt (dropped 0, overlimits 96 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 850 borrowed: 0 giants: 0
+ tokens: -622129 ctokens: -622129
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:24.051 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 70776489 bytes 46808 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 31040Kbit ceil 31040Kbit burst 128Kb cburst 128Kb 
+ Sent 57218860 bytes 37840 pkt (dropped 0, overlimits 667 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1050 borrowed: 0 giants: 0
+ tokens: 259561 ctokens: 259561
+
+class htb 1:20 parent 1:1 prio 0 rate 8140Kbit ceil 8140Kbit burst 128Kb cburst 128Kb 
+ Sent 13557629 bytes 8968 pkt (dropped 0, overlimits 112 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 894 borrowed: 0 giants: 0
+ tokens: -486097 ctokens: -486097
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:25.078 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 73905981 bytes 48876 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 10697 ctokens: 10697
+
+class htb 1:10 parent 1:1 prio 0 rate 30090Kbit ceil 30090Kbit burst 128Kb cburst 128Kb 
+ Sent 59344570 bytes 39245 pkt (dropped 0, overlimits 673 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1088 borrowed: 0 giants: 0
+ tokens: 292905 ctokens: 292905
+
+class htb 1:20 parent 1:1 prio 0 rate 8840Kbit ceil 8840Kbit burst 128Kb cburst 128Kb 
+ Sent 14561411 bytes 9631 pkt (dropped 0, overlimits 138 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 927 borrowed: 0 giants: 0
+ tokens: 269055 ctokens: 269055
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:26.103 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 76885533 bytes 50844 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 29430Kbit ceil 29430Kbit burst 128Kb cburst 128Kb 
+ Sent 61149258 bytes 40437 pkt (dropped 0, overlimits 676 requeues 0) 
+ backlog 133232b 2p requeues 0
+ lended: 1134 borrowed: 0 giants: 0
+ tokens: -282239 ctokens: -282239
+
+class htb 1:20 parent 1:1 prio 0 rate 9320Kbit ceil 9320Kbit burst 128Kb cburst 128Kb 
+ Sent 15736275 bytes 10407 pkt (dropped 0, overlimits 162 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 966 borrowed: 0 giants: 0
+ tokens: -454409 ctokens: -454409
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:27.125 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 80899201 bytes 53496 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 30Mbit ceil 30Mbit burst 128Kb cburst 128Kb 
+ Sent 64679960 bytes 42770 pkt (dropped 0, overlimits 724 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1189 borrowed: 0 giants: 0
+ tokens: 4060 ctokens: 4060
+
+class htb 1:20 parent 1:1 prio 0 rate 9660Kbit ceil 9660Kbit burst 128Kb cburst 128Kb 
+ Sent 16219241 bytes 10726 pkt (dropped 0, overlimits 162 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 983 borrowed: 0 giants: 0
+ tokens: 1441377 ctokens: 1441377
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:28.154 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 84868909 bytes 56118 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 15618 ctokens: 15618
+
+class htb 1:10 parent 1:1 prio 0 rate 30410Kbit ceil 30410Kbit burst 128Kb cburst 128Kb 
+ Sent 68543688 bytes 45322 pkt (dropped 0, overlimits 777 requeues 0) 
+ backlog 66616b 1p requeues 0
+ lended: 1251 borrowed: 0 giants: 0
+ tokens: -273704 ctokens: -273704
+
+class htb 1:20 parent 1:1 prio 0 rate 9900Kbit ceil 9900Kbit burst 128Kb cburst 128Kb 
+ Sent 16325221 bytes 10796 pkt (dropped 0, overlimits 162 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1003 borrowed: 0 giants: 0
+ tokens: 1522425 ctokens: 1522425
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:29.180 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 88545061 bytes 58547 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 26510Kbit ceil 26510Kbit burst 128Kb cburst 128Kb 
+ Sent 72141112 bytes 47699 pkt (dropped 0, overlimits 834 requeues 0) 
+ backlog 133232b 2p requeues 0
+ lended: 1309 borrowed: 0 giants: 0
+ tokens: -312216 ctokens: -312216
+
+class htb 1:20 parent 1:1 prio 0 rate 10060Kbit ceil 10060Kbit burst 128Kb cburst 128Kb 
+ Sent 16403949 bytes 10848 pkt (dropped 0, overlimits 162 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1021 borrowed: 0 giants: 0
+ tokens: 1591000 ctokens: 1591000
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:30.208 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 91951561 bytes 60797 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 23790Kbit ceil 23790Kbit burst 128Kb cburst 128Kb 
+ Sent 75338680 bytes 49811 pkt (dropped 0, overlimits 882 requeues 0) 
+ backlog 133232b 2p requeues 0
+ lended: 1357 borrowed: 0 giants: 0
+ tokens: -348241 ctokens: -348241
+
+class htb 1:20 parent 1:1 prio 0 rate 10180Kbit ceil 10180Kbit burst 128Kb cburst 128Kb 
+ Sent 16612881 bytes 10986 pkt (dropped 0, overlimits 162 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1063 borrowed: 0 giants: 0
+ tokens: 1445909 ctokens: 1445909
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:31.234 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 95595759 bytes 63204 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 27100Kbit ceil 27100Kbit burst 128Kb cburst 128Kb 
+ Sent 78669480 bytes 52011 pkt (dropped 0, overlimits 932 requeues 0) 
+ backlog 133232b 2p requeues 0
+ lended: 1407 borrowed: 0 giants: 0
+ tokens: -306315 ctokens: -306315
+
+class htb 1:20 parent 1:1 prio 0 rate 10260Kbit ceil 10260Kbit burst 128Kb cburst 128Kb 
+ Sent 16926279 bytes 11193 pkt (dropped 0, overlimits 162 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1108 borrowed: 0 giants: 0
+ tokens: 1504647 ctokens: 1504647
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:32.255 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 99398927 bytes 65716 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 29420Kbit ceil 29420Kbit burst 128Kb cburst 128Kb 
+ Sent 82333360 bytes 54431 pkt (dropped 0, overlimits 987 requeues 0) 
+ backlog 133232b 2p requeues 0
+ lended: 1462 borrowed: 0 giants: 0
+ tokens: -282937 ctokens: -282937
+
+class htb 1:20 parent 1:1 prio 0 rate 11360Kbit ceil 11360Kbit burst 128Kb cburst 128Kb 
+ Sent 17065567 bytes 11285 pkt (dropped 0, overlimits 162 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1128 borrowed: 0 giants: 0
+ tokens: 1425590 ctokens: 1425590
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:33.280 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 103238431 bytes 68252 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 16185 ctokens: 16185
+
+class htb 1:10 parent 1:1 prio 0 rate 30Mbit ceil 30Mbit burst 128Kb cburst 128Kb 
+ Sent 85797392 bytes 56719 pkt (dropped 0, overlimits 1036 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1514 borrowed: 0 giants: 0
+ tokens: -2518 ctokens: -2518
+
+class htb 1:20 parent 1:1 prio 0 rate 9520Kbit ceil 9520Kbit burst 128Kb cburst 128Kb 
+ Sent 17441039 bytes 11533 pkt (dropped 0, overlimits 162 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1174 borrowed: 0 giants: 0
+ tokens: 1692988 ctokens: 1692988
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:34.304 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 106588967 bytes 70466 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 14104 ctokens: 14104
+
+class htb 1:10 parent 1:1 prio 0 rate 30410Kbit ceil 30410Kbit burst 128Kb cburst 128Kb 
+ Sent 88129006 bytes 58260 pkt (dropped 0, overlimits 1055 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1568 borrowed: 0 giants: 0
+ tokens: -272951 ctokens: -272951
+
+class htb 1:20 parent 1:1 prio 0 rate 8760Kbit ceil 8760Kbit burst 128Kb cburst 128Kb 
+ Sent 18459961 bytes 12206 pkt (dropped 0, overlimits 162 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1238 borrowed: 0 giants: 0
+ tokens: 1040103 ctokens: 1040103
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:35.331 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 109809353 bytes 72595 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 11067 ctokens: 11067
+
+class htb 1:10 parent 1:1 prio 0 rate 30690Kbit ceil 30690Kbit burst 128Kb cburst 128Kb 
+ Sent 90501552 bytes 59829 pkt (dropped 0, overlimits 1073 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1613 borrowed: 0 giants: 0
+ tokens: 241627 ctokens: 241627
+
+class htb 1:20 parent 1:1 prio 0 rate 8220Kbit ceil 8220Kbit burst 128Kb cburst 128Kb 
+ Sent 19307801 bytes 12766 pkt (dropped 0, overlimits 162 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1298 borrowed: 0 giants: 0
+ tokens: 1430889 ctokens: 1430889
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:36.359 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 113464257 bytes 75011 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 30890Kbit ceil 30890Kbit burst 128Kb cburst 128Kb 
+ Sent 93192038 bytes 61608 pkt (dropped 0, overlimits 1091 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1670 borrowed: 0 giants: 0
+ tokens: 133574 ctokens: 133574
+
+class htb 1:20 parent 1:1 prio 0 rate 7320Kbit ceil 7320Kbit burst 128Kb cburst 128Kb 
+ Sent 20272219 bytes 13403 pkt (dropped 0, overlimits 167 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1389 borrowed: 0 giants: 0
+ tokens: -465247 ctokens: -465247
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:37.389 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 117250879 bytes 77514 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 32080Kbit ceil 32080Kbit burst 128Kb cburst 128Kb 
+ Sent 96056634 bytes 63502 pkt (dropped 0, overlimits 1117 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1729 borrowed: 0 giants: 0
+ tokens: -105327 ctokens: -105327
+
+class htb 1:20 parent 1:1 prio 0 rate 7220Kbit ceil 7220Kbit burst 128Kb cburst 128Kb 
+ Sent 21194245 bytes 14012 pkt (dropped 0, overlimits 194 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1430 borrowed: 0 giants: 0
+ tokens: -550368 ctokens: -550368
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 32765 ctokens: 32765
+
+=== TIMESTAMP 2026-12-01T16:33:38.414 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 121334233 bytes 80213 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 32909Kbit ceil 32909Kbit burst 128Kb cburst 128Kb 
+ Sent 99254256 bytes 65615 pkt (dropped 0, overlimits 1132 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1785 borrowed: 0 giants: 0
+ tokens: 219186 ctokens: 219186
+
+class htb 1:20 parent 1:1 prio 0 rate 7140Kbit ceil 7140Kbit burst 128Kb cburst 128Kb 
+ Sent 22079935 bytes 14597 pkt (dropped 0, overlimits 223 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1477 borrowed: 0 giants: 0
+ tokens: -179612 ctokens: -179612
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:33:39.441 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 124649893 bytes 82403 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 12968 ctokens: 12968
+
+class htb 1:10 parent 1:1 prio 0 rate 31400Kbit ceil 31400Kbit burst 128Kb cburst 128Kb 
+ Sent 101652432 bytes 67199 pkt (dropped 0, overlimits 1135 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1826 borrowed: 0 giants: 0
+ tokens: -1662 ctokens: -1662
+
+class htb 1:20 parent 1:1 prio 0 rate 7090Kbit ceil 7090Kbit burst 128Kb cburst 128Kb 
+ Sent 22997419 bytes 15203 pkt (dropped 0, overlimits 236 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1526 borrowed: 0 giants: 0
+ tokens: 66561 ctokens: 66561
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:33:40.471 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 127432679 bytes 84242 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 15428 ctokens: 15428
+
+class htb 1:10 parent 1:1 prio 0 rate 30340Kbit ceil 30340Kbit burst 128Kb cburst 128Kb 
+ Sent 103784198 bytes 68608 pkt (dropped 0, overlimits 1155 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1875 borrowed: 0 giants: 0
+ tokens: -273617 ctokens: -273617
+
+class htb 1:20 parent 1:1 prio 0 rate 7050Kbit ceil 7050Kbit burst 128Kb cburst 128Kb 
+ Sent 23648439 bytes 15633 pkt (dropped 0, overlimits 237 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1590 borrowed: 0 giants: 0
+ tokens: 2189748 ctokens: 2189748
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:33:41.504 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 131334365 bytes 86821 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 15239 ctokens: 15239
+
+class htb 1:10 parent 1:1 prio 0 rate 30640Kbit ceil 30640Kbit burst 128Kb cburst 128Kb 
+ Sent 107115106 bytes 70810 pkt (dropped 0, overlimits 1198 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1934 borrowed: 0 giants: 0
+ tokens: -179990 ctokens: -179990
+
+class htb 1:20 parent 1:1 prio 0 rate 7030Kbit ceil 7030Kbit burst 128Kb cburst 128Kb 
+ Sent 24219217 bytes 16010 pkt (dropped 0, overlimits 240 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1634 borrowed: 0 giants: 0
+ tokens: 2169055 ctokens: 2169055
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:33:42.533 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 135551084 bytes 89608 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 30860Kbit ceil 30860Kbit burst 128Kb cburst 128Kb 
+ Sent 111045679 bytes 73408 pkt (dropped 0, overlimits 1248 requeues 0) 
+ backlog 66616b 1p requeues 0
+ lended: 1998 borrowed: 0 giants: 0
+ tokens: -268145 ctokens: -268145
+
+class htb 1:20 parent 1:1 prio 0 rate 7010Kbit ceil 7010Kbit burst 128Kb cburst 128Kb 
+ Sent 24505363 bytes 16199 pkt (dropped 0, overlimits 240 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1665 borrowed: 0 giants: 0
+ tokens: 1961613 ctokens: 1961613
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:33:43.562 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 139746378 bytes 92379 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 31010Kbit ceil 31010Kbit burst 128Kb cburst 128Kb 
+ Sent 114976023 bytes 76004 pkt (dropped 0, overlimits 1307 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2057 borrowed: 0 giants: 0
+ tokens: -146232 ctokens: -146232
+
+class htb 1:20 parent 1:1 prio 0 rate 7Mbit ceil 7Mbit burst 128Kb cburst 128Kb 
+ Sent 24770313 bytes 16374 pkt (dropped 0, overlimits 240 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1693 borrowed: 0 giants: 0
+ tokens: 1858687 ctokens: 1858687
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:33:44.588 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 143950889 bytes 95158 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 15239 ctokens: 15239
+
+class htb 1:10 parent 1:1 prio 0 rate 31180Kbit ceil 31180Kbit burst 128Kb cburst 128Kb 
+ Sent 118973116 bytes 78646 pkt (dropped 0, overlimits 1367 requeues 0) 
+ backlog 66616b 1p requeues 0
+ lended: 2119 borrowed: 0 giants: 0
+ tokens: -266762 ctokens: -266762
+
+class htb 1:20 parent 1:1 prio 0 rate 9800Kbit ceil 9800Kbit burst 128Kb cburst 128Kb 
+ Sent 24977731 bytes 16511 pkt (dropped 0, overlimits 240 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1719 borrowed: 0 giants: 0
+ tokens: 1441748 ctokens: 1441748
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:33:45.612 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 148121959 bytes 97913 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 31240Kbit ceil 31240Kbit burst 128Kb cburst 128Kb 
+ Sent 122970076 bytes 81286 pkt (dropped 0, overlimits 1427 requeues 0) 
+ backlog 66616b 1p requeues 0
+ lended: 2179 borrowed: 0 giants: 0
+ tokens: -266351 ctokens: -266351
+
+class htb 1:20 parent 1:1 prio 0 rate 11040Kbit ceil 11040Kbit burst 128Kb cburst 128Kb 
+ Sent 25151841 bytes 16626 pkt (dropped 0, overlimits 240 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1739 borrowed: 0 giants: 0
+ tokens: 1652516 ctokens: 1652516
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:33:46.637 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 152194619 bytes 100603 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8615 ctokens: 8615
+
+class htb 1:10 parent 1:1 prio 0 rate 30230Kbit ceil 30230Kbit burst 128Kb cburst 128Kb 
+ Sent 126962494 bytes 83923 pkt (dropped 0, overlimits 1487 requeues 0) 
+ backlog 137774b 5p requeues 0
+ lended: 2239 borrowed: 0 giants: 0
+ tokens: -256024 ctokens: -256024
+
+class htb 1:20 parent 1:1 prio 0 rate 11910Kbit ceil 11910Kbit burst 128Kb cburst 128Kb 
+ Sent 25232083 bytes 16679 pkt (dropped 0, overlimits 240 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1754 borrowed: 0 giants: 0
+ tokens: 1365308 ctokens: 1365308
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:33:47.663 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 156191633 bytes 103244 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 29520Kbit ceil 29520Kbit burst 128Kb cburst 128Kb 
+ Sent 130830818 bytes 86479 pkt (dropped 0, overlimits 1548 requeues 0) 
+ backlog 133232b 2p requeues 0
+ lended: 2301 borrowed: 0 giants: 0
+ tokens: -281192 ctokens: -281192
+
+class htb 1:20 parent 1:1 prio 0 rate 12520Kbit ceil 12520Kbit burst 128Kb cburst 128Kb 
+ Sent 25360773 bytes 16764 pkt (dropped 0, overlimits 240 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1788 borrowed: 0 giants: 0
+ tokens: 1250535 ctokens: 1250535
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:33:48.690 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 160208275 bytes 105897 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 13536 ctokens: 13536
+
+class htb 1:10 parent 1:1 prio 0 rate 30070Kbit ceil 30070Kbit burst 128Kb cburst 128Kb 
+ Sent 133960256 bytes 88546 pkt (dropped 0, overlimits 1583 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2355 borrowed: 0 giants: 0
+ tokens: 237051 ctokens: 237051
+
+class htb 1:20 parent 1:1 prio 0 rate 11900Kbit ceil 11900Kbit burst 128Kb cburst 128Kb 
+ Sent 26247977 bytes 17350 pkt (dropped 0, overlimits 240 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1846 borrowed: 0 giants: 0
+ tokens: 1091914 ctokens: 1091914
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:33:49.717 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 163790613 bytes 108265 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 31500Kbit ceil 31500Kbit burst 128Kb cburst 128Kb 
+ Sent 136759856 bytes 90397 pkt (dropped 0, overlimits 1601 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2412 borrowed: 0 giants: 0
+ tokens: 35221 ctokens: 35221
+
+class htb 1:20 parent 1:1 prio 0 rate 10420Kbit ceil 10420Kbit burst 128Kb cburst 128Kb 
+ Sent 27030715 bytes 17867 pkt (dropped 0, overlimits 240 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1898 borrowed: 0 giants: 0
+ tokens: 1157019 ctokens: 1157019
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:33:50.743 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 167754265 bytes 110883 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 10697 ctokens: 10697
+
+class htb 1:10 parent 1:1 prio 0 rate 32500Kbit ceil 32500Kbit burst 128Kb cburst 128Kb 
+ Sent 139757576 bytes 92377 pkt (dropped 0, overlimits 1629 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2462 borrowed: 0 giants: 0
+ tokens: 247893 ctokens: 247893
+
+class htb 1:20 parent 1:1 prio 0 rate 9380Kbit ceil 9380Kbit burst 128Kb cburst 128Kb 
+ Sent 27996647 bytes 18505 pkt (dropped 0, overlimits 240 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1956 borrowed: 0 giants: 0
+ tokens: 778241 ctokens: 778241
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:33:51.809 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 170100965 bytes 112433 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 11833 ctokens: 11833
+
+class htb 1:10 parent 1:1 prio 0 rate 33200Kbit ceil 33200Kbit burst 128Kb cburst 128Kb 
+ Sent 140887020 bytes 93123 pkt (dropped 0, overlimits 1629 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2492 borrowed: 0 giants: 0
+ tokens: 259771 ctokens: 259771
+
+class htb 1:20 parent 1:1 prio 0 rate 8660Kbit ceil 8660Kbit burst 128Kb cburst 128Kb 
+ Sent 29213903 bytes 19309 pkt (dropped 0, overlimits 246 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2006 borrowed: 0 giants: 0
+ tokens: 995015 ctokens: 995015
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:33:52.844 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 172532449 bytes 114039 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 9372 ctokens: 9372
+
+class htb 1:10 parent 1:1 prio 0 rate 33690Kbit ceil 33690Kbit burst 128Kb cburst 128Kb 
+ Sent 142146668 bytes 93955 pkt (dropped 0, overlimits 1630 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2526 borrowed: 0 giants: 0
+ tokens: 166210 ctokens: 166210
+
+class htb 1:20 parent 1:1 prio 0 rate 8150Kbit ceil 8150Kbit burst 128Kb cburst 128Kb 
+ Sent 30385739 bytes 20083 pkt (dropped 0, overlimits 253 requeues 0) 
+ backlog 56018b 2p requeues 0
+ lended: 2044 borrowed: 0 giants: 0
+ tokens: -763165 ctokens: -763165
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:33:53.872 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 176314475 bytes 116538 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 11658 ctokens: 11658
+
+class htb 1:10 parent 1:1 prio 0 rate 32990Kbit ceil 32990Kbit burst 128Kb cburst 128Kb 
+ Sent 144888576 bytes 95767 pkt (dropped 0, overlimits 1641 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2582 borrowed: 0 giants: 0
+ tokens: 244215 ctokens: 244215
+
+class htb 1:20 parent 1:1 prio 0 rate 7800Kbit ceil 7800Kbit burst 128Kb cburst 128Kb 
+ Sent 31425857 bytes 20770 pkt (dropped 0, overlimits 276 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2084 borrowed: 0 giants: 0
+ tokens: -221291 ctokens: -221291
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:33:54.905 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 179577145 bytes 118693 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 10886 ctokens: 10886
+
+class htb 1:10 parent 1:1 prio 0 rate 32500Kbit ceil 32500Kbit burst 128Kb cburst 128Kb 
+ Sent 147153520 bytes 97263 pkt (dropped 0, overlimits 1650 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2625 borrowed: 0 giants: 0
+ tokens: 17754 ctokens: 17754
+
+class htb 1:20 parent 1:1 prio 0 rate 7550Kbit ceil 7550Kbit burst 128Kb cburst 128Kb 
+ Sent 32423583 bytes 21429 pkt (dropped 0, overlimits 307 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2131 borrowed: 0 giants: 0
+ tokens: -726734 ctokens: -726734
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:33:55.933 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 184194845 bytes 121743 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 33200Kbit ceil 33200Kbit burst 128Kb cburst 128Kb 
+ Sent 150817400 bytes 99683 pkt (dropped 0, overlimits 1688 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2685 borrowed: 0 giants: 0
+ tokens: 45416 ctokens: 45416
+
+class htb 1:20 parent 1:1 prio 0 rate 7370Kbit ceil 7370Kbit burst 128Kb cburst 128Kb 
+ Sent 33377403 bytes 22059 pkt (dropped 0, overlimits 342 requeues 0) 
+ backlog 24224b 1p requeues 0
+ lended: 2166 borrowed: 0 giants: 0
+ tokens: -742304 ctokens: -742304
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:33:56.961 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 188756527 bytes 124756 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 33690Kbit ceil 33690Kbit burst 128Kb cburst 128Kb 
+ Sent 154947592 bytes 102411 pkt (dropped 0, overlimits 1741 requeues 0) 
+ backlog 66616b 1p requeues 0
+ lended: 2748 borrowed: 0 giants: 0
+ tokens: -247027 ctokens: -247027
+
+class htb 1:20 parent 1:1 prio 0 rate 7250Kbit ceil 7250Kbit burst 128Kb cburst 128Kb 
+ Sent 33808893 bytes 22344 pkt (dropped 0, overlimits 344 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2186 borrowed: 0 giants: 0
+ tokens: 1685583 ctokens: 1685583
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:33:57.989 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 193287983 bytes 127750 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 14104 ctokens: 14104
+
+class htb 1:10 parent 1:1 prio 0 rate 32990Kbit ceil 32990Kbit burst 128Kb cburst 128Kb 
+ Sent 159144454 bytes 105184 pkt (dropped 0, overlimits 1801 requeues 0) 
+ backlog 133232b 2p requeues 0
+ lended: 2812 borrowed: 0 giants: 0
+ tokens: -251925 ctokens: -251925
+
+class htb 1:20 parent 1:1 prio 0 rate 7170Kbit ceil 7170Kbit burst 128Kb cburst 128Kb 
+ Sent 34143487 bytes 22565 pkt (dropped 0, overlimits 344 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2211 borrowed: 0 giants: 0
+ tokens: 1968325 ctokens: 1968325
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:33:59.018 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 197015451 bytes 130212 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 15996 ctokens: 15996
+
+class htb 1:10 parent 1:1 prio 0 rate 32500Kbit ceil 32500Kbit burst 128Kb cburst 128Kb 
+ Sent 162743232 bytes 107561 pkt (dropped 0, overlimits 1854 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2873 borrowed: 0 giants: 0
+ tokens: -254459 ctokens: -254459
+
+class htb 1:20 parent 1:1 prio 0 rate 7110Kbit ceil 7110Kbit burst 128Kb cburst 128Kb 
+ Sent 34272177 bytes 22650 pkt (dropped 0, overlimits 344 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2222 borrowed: 0 giants: 0
+ tokens: 2251124 ctokens: 2251124
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:00.043 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 201289473 bytes 133035 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 15618 ctokens: 15618
+
+class htb 1:10 parent 1:1 prio 0 rate 33200Kbit ceil 33200Kbit burst 128Kb cburst 128Kb 
+ Sent 166940040 bytes 110333 pkt (dropped 0, overlimits 1916 requeues 0) 
+ backlog 66616b 1p requeues 0
+ lended: 2936 borrowed: 0 giants: 0
+ tokens: -249969 ctokens: -249969
+
+class htb 1:20 parent 1:1 prio 0 rate 9160Kbit ceil 9160Kbit burst 128Kb cburst 128Kb 
+ Sent 34349391 bytes 22701 pkt (dropped 0, overlimits 344 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2247 borrowed: 0 giants: 0
+ tokens: 1705998 ctokens: 1705998
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:01.071 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 205713381 bytes 135957 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 33690Kbit ceil 33690Kbit burst 128Kb cburst 128Kb 
+ Sent 171270080 bytes 113193 pkt (dropped 0, overlimits 1981 requeues 0) 
+ backlog 133232b 2p requeues 0
+ lended: 3002 borrowed: 0 giants: 0
+ tokens: -247071 ctokens: -247071
+
+class htb 1:20 parent 1:1 prio 0 rate 8500Kbit ceil 8500Kbit burst 128Kb cburst 128Kb 
+ Sent 34443259 bytes 22763 pkt (dropped 0, overlimits 344 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2273 borrowed: 0 giants: 0
+ tokens: 1795279 ctokens: 1795279
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:02.098 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 210257070 bytes 138959 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 34040Kbit ceil 34040Kbit burst 128Kb cburst 128Kb 
+ Sent 175600295 bytes 116054 pkt (dropped 0, overlimits 2046 requeues 0) 
+ backlog 199848b 3p requeues 0
+ lended: 3068 borrowed: 0 giants: 0
+ tokens: -244529 ctokens: -244529
+
+class htb 1:20 parent 1:1 prio 0 rate 8039Kbit ceil 8039Kbit burst 128Kb cburst 128Kb 
+ Sent 34656733 bytes 22904 pkt (dropped 0, overlimits 344 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2317 borrowed: 0 giants: 0
+ tokens: 1897396 ctokens: 1897396
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:03.124 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 214823360 bytes 141976 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 33229Kbit ceil 33229Kbit burst 128Kb cburst 128Kb 
+ Sent 179930401 bytes 118915 pkt (dropped 0, overlimits 2110 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3134 borrowed: 0 giants: 0
+ tokens: -248923 ctokens: -248923
+
+class htb 1:20 parent 1:1 prio 0 rate 8760Kbit ceil 8760Kbit burst 128Kb cburst 128Kb 
+ Sent 34892917 bytes 23060 pkt (dropped 0, overlimits 344 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2350 borrowed: 0 giants: 0
+ tokens: 1698278 ctokens: 1698278
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:04.150 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 217853048 bytes 143980 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 16366 ctokens: 16366
+
+class htb 1:10 parent 1:1 prio 0 rate 31620Kbit ceil 31620Kbit burst 128Kb cburst 128Kb 
+ Sent 181862439 bytes 120194 pkt (dropped 0, overlimits 2129 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3175 borrowed: 0 giants: 0
+ tokens: 517879 ctokens: 517879
+
+class htb 1:20 parent 1:1 prio 0 rate 9270Kbit ceil 9270Kbit burst 128Kb cburst 128Kb 
+ Sent 35990567 bytes 23785 pkt (dropped 0, overlimits 351 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2413 borrowed: 0 giants: 0
+ tokens: 853695 ctokens: 853695
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:05.177 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 220719050 bytes 145873 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 15428 ctokens: 15428
+
+class htb 1:10 parent 1:1 prio 0 rate 32590Kbit ceil 32590Kbit burst 128Kb cburst 128Kb 
+ Sent 183527839 bytes 121294 pkt (dropped 0, overlimits 2132 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3214 borrowed: 0 giants: 0
+ tokens: 473683 ctokens: 473683
+
+class htb 1:20 parent 1:1 prio 0 rate 8580Kbit ceil 8580Kbit burst 128Kb cburst 128Kb 
+ Sent 37191169 bytes 24578 pkt (dropped 0, overlimits 367 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2460 borrowed: 0 giants: 0
+ tokens: -592341 ctokens: -592341
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:06.203 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 223538118 bytes 147735 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 33259Kbit ceil 33259Kbit burst 128Kb cburst 128Kb 
+ Sent 185194753 bytes 122395 pkt (dropped 0, overlimits 2136 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3256 borrowed: 0 giants: 0
+ tokens: 237336 ctokens: 237336
+
+class htb 1:20 parent 1:1 prio 0 rate 9140Kbit ceil 9140Kbit burst 128Kb cburst 128Kb 
+ Sent 38343323 bytes 25339 pkt (dropped 0, overlimits 395 requeues 0) 
+ backlog 33308b 1p requeues 0
+ lended: 2500 borrowed: 0 giants: 0
+ tokens: -475023 ctokens: -475023
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:07.233 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 227233846 bytes 150177 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 15239 ctokens: 15239
+
+class htb 1:10 parent 1:1 prio 0 rate 28510Kbit ceil 28510Kbit burst 128Kb cburst 128Kb 
+ Sent 188068379 bytes 124294 pkt (dropped 0, overlimits 2148 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3302 borrowed: 0 giants: 0
+ tokens: 109986 ctokens: 109986
+
+class htb 1:20 parent 1:1 prio 0 rate 8490Kbit ceil 8490Kbit burst 128Kb cburst 128Kb 
+ Sent 39165425 bytes 25882 pkt (dropped 0, overlimits 405 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2535 borrowed: 0 giants: 0
+ tokens: 801921 ctokens: 801921
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:08.260 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 229906110 bytes 151943 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 25180Kbit ceil 25180Kbit burst 128Kb cburst 128Kb 
+ Sent 189591517 bytes 125301 pkt (dropped 0, overlimits 2150 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3341 borrowed: 0 giants: 0
+ tokens: -44454 ctokens: -44454
+
+class htb 1:20 parent 1:1 prio 0 rate 9080Kbit ceil 9080Kbit burst 128Kb cburst 128Kb 
+ Sent 40314551 bytes 26641 pkt (dropped 0, overlimits 407 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2587 borrowed: 0 giants: 0
+ tokens: 1139670 ctokens: 1139670
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:09.288 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 231727506 bytes 153147 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 10129 ctokens: 10129
+
+class htb 1:10 parent 1:1 prio 0 rate 22850Kbit ceil 22850Kbit burst 128Kb cburst 128Kb 
+ Sent 190369767 bytes 125816 pkt (dropped 0, overlimits 2159 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3365 borrowed: 0 giants: 0
+ tokens: 480379 ctokens: 480379
+
+class htb 1:20 parent 1:1 prio 0 rate 8450Kbit ceil 8450Kbit burst 128Kb cburst 128Kb 
+ Sent 41357697 bytes 27330 pkt (dropped 0, overlimits 407 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2636 borrowed: 0 giants: 0
+ tokens: 426395 ctokens: 426395
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 42 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 1 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:10.319 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 233694394 bytes 154448 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 21220Kbit ceil 21220Kbit burst 128Kb cburst 128Kb 
+ Sent 191391877 bytes 126492 pkt (dropped 0, overlimits 2160 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3406 borrowed: 0 giants: 0
+ tokens: 146017 ctokens: 146017
+
+class htb 1:20 parent 1:1 prio 0 rate 7480Kbit ceil 7480Kbit burst 128Kb cburst 128Kb 
+ Sent 42302433 bytes 27954 pkt (dropped 0, overlimits 407 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2672 borrowed: 0 giants: 0
+ tokens: 1456554 ctokens: 1456554
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 84 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:11.348 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 237190274 bytes 156758 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 25310Kbit ceil 25310Kbit burst 128Kb cburst 128Kb 
+ Sent 194123187 bytes 128297 pkt (dropped 0, overlimits 2188 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3456 borrowed: 0 giants: 0
+ tokens: 318327 ctokens: 318327
+
+class htb 1:20 parent 1:1 prio 0 rate 7330Kbit ceil 7330Kbit burst 128Kb cburst 128Kb 
+ Sent 43067003 bytes 28459 pkt (dropped 0, overlimits 407 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2725 borrowed: 0 giants: 0
+ tokens: 1284853 ctokens: 1284853
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 84 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:12.373 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 240805706 bytes 159146 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 28170Kbit ceil 28170Kbit burst 128Kb cburst 128Kb 
+ Sent 197453987 bytes 130497 pkt (dropped 0, overlimits 2233 requeues 0) 
+ backlog 133232b 2p requeues 0
+ lended: 3506 borrowed: 0 giants: 0
+ tokens: -295489 ctokens: -295489
+
+class htb 1:20 parent 1:1 prio 0 rate 7220Kbit ceil 7220Kbit burst 128Kb cburst 128Kb 
+ Sent 43351635 bytes 28647 pkt (dropped 0, overlimits 407 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2741 borrowed: 0 giants: 0
+ tokens: 2033342 ctokens: 2033342
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 84 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:13.402 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 245002514 bytes 161918 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 30170Kbit ceil 30170Kbit burst 128Kb cburst 128Kb 
+ Sent 201317715 bytes 133049 pkt (dropped 0, overlimits 2291 requeues 0) 
+ backlog 133232b 2p requeues 0
+ lended: 3564 borrowed: 0 giants: 0
+ tokens: -275880 ctokens: -275880
+
+class htb 1:20 parent 1:1 prio 0 rate 7140Kbit ceil 7140Kbit burst 128Kb cburst 128Kb 
+ Sent 43684715 bytes 28867 pkt (dropped 0, overlimits 407 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2771 borrowed: 0 giants: 0
+ tokens: 1473393 ctokens: 1473393
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 84 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:14.427 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 249279564 bytes 164743 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 31570Kbit ceil 31570Kbit burst 128Kb cburst 128Kb 
+ Sent 205314675 bytes 135689 pkt (dropped 0, overlimits 2350 requeues 0) 
+ backlog 66616b 1p requeues 0
+ lended: 3624 borrowed: 0 giants: 0
+ tokens: -263621 ctokens: -263621
+
+class htb 1:20 parent 1:1 prio 0 rate 7090Kbit ceil 7090Kbit burst 128Kb cburst 128Kb 
+ Sent 43964805 bytes 29052 pkt (dropped 0, overlimits 407 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2790 borrowed: 0 giants: 0
+ tokens: 2017241 ctokens: 2017241
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 84 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:15.454 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 253473452 bytes 167515 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 8048 ctokens: 8048
+
+class htb 1:10 parent 1:1 prio 0 rate 32549Kbit ceil 32549Kbit burst 128Kb cburst 128Kb 
+ Sent 209378359 bytes 138375 pkt (dropped 0, overlimits 2409 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3696 borrowed: 0 giants: 0
+ tokens: -255719 ctokens: -255719
+
+class htb 1:20 parent 1:1 prio 0 rate 8100Kbit ceil 8100Kbit burst 128Kb cburst 128Kb 
+ Sent 44095009 bytes 29138 pkt (dropped 0, overlimits 407 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2801 borrowed: 0 giants: 0
+ tokens: 1835789 ctokens: 1835789
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 84 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:16.479 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 255689147 bytes 168985 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 14861 ctokens: 14861
+
+class htb 1:10 parent 1:1 prio 0 rate 28010Kbit ceil 28010Kbit burst 128Kb cburst 128Kb 
+ Sent 211450079 bytes 139748 pkt (dropped 0, overlimits 2441 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3733 borrowed: 0 giants: 0
+ tokens: 483542 ctokens: 483542
+
+class htb 1:20 parent 1:1 prio 0 rate 8800Kbit ceil 8800Kbit burst 128Kb cburst 128Kb 
+ Sent 44238984 bytes 29235 pkt (dropped 0, overlimits 407 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2816 borrowed: 0 giants: 0
+ tokens: 1689766 ctokens: 1689766
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 84 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:17.506 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 255908677 bytes 169130 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 14482 ctokens: 14482
+
+class htb 1:10 parent 1:1 prio 0 rate 24830Kbit ceil 24830Kbit burst 128Kb cburst 128Kb 
+ Sent 211450079 bytes 139748 pkt (dropped 0, overlimits 2441 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3733 borrowed: 0 giants: 0
+ tokens: 483542 ctokens: 483542
+
+class htb 1:20 parent 1:1 prio 0 rate 9300Kbit ceil 9300Kbit burst 128Kb cburst 128Kb 
+ Sent 44458514 bytes 29380 pkt (dropped 0, overlimits 407 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2834 borrowed: 0 giants: 0
+ tokens: 1299537 ctokens: 1299537
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 84 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:18.531 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 256019904 bytes 169209 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 16366 ctokens: 16366
+
+class htb 1:10 parent 1:1 prio 0 rate 22610Kbit ceil 22610Kbit burst 128Kb cburst 128Kb 
+ Sent 211450079 bytes 139748 pkt (dropped 0, overlimits 2441 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3733 borrowed: 0 giants: 0
+ tokens: 483542 ctokens: 483542
+
+class htb 1:20 parent 1:1 prio 0 rate 8600Kbit ceil 8600Kbit burst 128Kb cburst 128Kb 
+ Sent 44569741 bytes 29459 pkt (dropped 0, overlimits 407 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2851 borrowed: 0 giants: 0
+ tokens: 1598545 ctokens: 1598545
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 84 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:19.558 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 256019904 bytes 169209 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 16366 ctokens: 16366
+
+class htb 1:10 parent 1:1 prio 0 rate 21050Kbit ceil 21050Kbit burst 128Kb cburst 128Kb 
+ Sent 211450079 bytes 139748 pkt (dropped 0, overlimits 2441 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3733 borrowed: 0 giants: 0
+ tokens: 483542 ctokens: 483542
+
+class htb 1:20 parent 1:1 prio 0 rate 8109Kbit ceil 8109Kbit burst 128Kb cburst 128Kb 
+ Sent 44569741 bytes 29459 pkt (dropped 0, overlimits 407 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2851 borrowed: 0 giants: 0
+ tokens: 1598545 ctokens: 1598545
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 84 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:20.584 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 256019904 bytes 169209 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 16366 ctokens: 16366
+
+class htb 1:10 parent 1:1 prio 0 rate 19200Kbit ceil 19200Kbit burst 128Kb cburst 128Kb 
+ Sent 211450079 bytes 139748 pkt (dropped 0, overlimits 2441 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3733 borrowed: 0 giants: 0
+ tokens: 483542 ctokens: 483542
+
+class htb 1:20 parent 1:1 prio 0 rate 7530Kbit ceil 7530Kbit burst 128Kb cburst 128Kb 
+ Sent 44569741 bytes 29459 pkt (dropped 0, overlimits 407 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2851 borrowed: 0 giants: 0
+ tokens: 1598545 ctokens: 1598545
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 84 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:21.607 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 256019904 bytes 169209 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 16366 ctokens: 16366
+
+class htb 1:10 parent 1:1 prio 0 rate 18670Kbit ceil 18670Kbit burst 128Kb cburst 128Kb 
+ Sent 211450079 bytes 139748 pkt (dropped 0, overlimits 2441 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3733 borrowed: 0 giants: 0
+ tokens: 483542 ctokens: 483542
+
+class htb 1:20 parent 1:1 prio 0 rate 7360Kbit ceil 7360Kbit burst 128Kb cburst 128Kb 
+ Sent 44569741 bytes 29459 pkt (dropped 0, overlimits 407 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2851 borrowed: 0 giants: 0
+ tokens: 1598545 ctokens: 1598545
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 84 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:22.632 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 256022521 bytes 169220 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 16353 ctokens: 16353
+
+class htb 1:10 parent 1:1 prio 0 rate 18290Kbit ceil 18290Kbit burst 128Kb cburst 128Kb 
+ Sent 211450254 bytes 139749 pkt (dropped 0, overlimits 2441 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3734 borrowed: 0 giants: 0
+ tokens: 876374 ctokens: 876374
+
+class htb 1:20 parent 1:1 prio 0 rate 7240Kbit ceil 7240Kbit burst 128Kb cburst 128Kb 
+ Sent 44572183 bytes 29469 pkt (dropped 0, overlimits 407 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2861 borrowed: 0 giants: 0
+ tokens: 2224073 ctokens: 2224073
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 84 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:23.658 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 256022521 bytes 169220 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 16353 ctokens: 16353
+
+class htb 1:10 parent 1:1 prio 0 rate 18030Kbit ceil 18030Kbit burst 128Kb cburst 128Kb 
+ Sent 211450254 bytes 139749 pkt (dropped 0, overlimits 2441 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3734 borrowed: 0 giants: 0
+ tokens: 876374 ctokens: 876374
+
+class htb 1:20 parent 1:1 prio 0 rate 7160Kbit ceil 7160Kbit burst 128Kb cburst 128Kb 
+ Sent 44572183 bytes 29469 pkt (dropped 0, overlimits 407 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2861 borrowed: 0 giants: 0
+ tokens: 2224073 ctokens: 2224073
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 84 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:24.684 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 256022521 bytes 169220 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 16353 ctokens: 16353
+
+class htb 1:10 parent 1:1 prio 0 rate 17850Kbit ceil 17850Kbit burst 128Kb cburst 128Kb 
+ Sent 211450254 bytes 139749 pkt (dropped 0, overlimits 2441 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3734 borrowed: 0 giants: 0
+ tokens: 876374 ctokens: 876374
+
+class htb 1:20 parent 1:1 prio 0 rate 7100Kbit ceil 7100Kbit burst 128Kb cburst 128Kb 
+ Sent 44572183 bytes 29469 pkt (dropped 0, overlimits 407 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2861 borrowed: 0 giants: 0
+ tokens: 2224073 ctokens: 2224073
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 84 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:25.710 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 256024786 bytes 169238 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 16366 ctokens: 16366
+
+class htb 1:10 parent 1:1 prio 0 rate 17720Kbit ceil 17720Kbit burst 128Kb cburst 128Kb 
+ Sent 211450387 bytes 139751 pkt (dropped 0, overlimits 2441 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3736 borrowed: 0 giants: 0
+ tokens: 917389 ctokens: 917389
+
+class htb 1:20 parent 1:1 prio 0 rate 7060Kbit ceil 7060Kbit burst 128Kb cburst 128Kb 
+ Sent 44574315 bytes 29485 pkt (dropped 0, overlimits 407 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2877 borrowed: 0 giants: 0
+ tokens: 2306431 ctokens: 2306431
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 84 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:26.734 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 256024786 bytes 169238 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 16366 ctokens: 16366
+
+class htb 1:10 parent 1:1 prio 0 rate 17630Kbit ceil 17630Kbit burst 128Kb cburst 128Kb 
+ Sent 211450387 bytes 139751 pkt (dropped 0, overlimits 2441 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3736 borrowed: 0 giants: 0
+ tokens: 917389 ctokens: 917389
+
+class htb 1:20 parent 1:1 prio 0 rate 7030Kbit ceil 7030Kbit burst 128Kb cburst 128Kb 
+ Sent 44574315 bytes 29485 pkt (dropped 0, overlimits 407 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2877 borrowed: 0 giants: 0
+ tokens: 2306431 ctokens: 2306431
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 84 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:27.760 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 256024786 bytes 169238 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 16366 ctokens: 16366
+
+class htb 1:10 parent 1:1 prio 0 rate 17570Kbit ceil 17570Kbit burst 128Kb cburst 128Kb 
+ Sent 211450387 bytes 139751 pkt (dropped 0, overlimits 2441 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3736 borrowed: 0 giants: 0
+ tokens: 917389 ctokens: 917389
+
+class htb 1:20 parent 1:1 prio 0 rate 7010Kbit ceil 7010Kbit burst 128Kb cburst 128Kb 
+ Sent 44574315 bytes 29485 pkt (dropped 0, overlimits 407 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2877 borrowed: 0 giants: 0
+ tokens: 2306431 ctokens: 2306431
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 84 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:28.786 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 256024786 bytes 169238 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 16366 ctokens: 16366
+
+class htb 1:10 parent 1:1 prio 0 rate 17520Kbit ceil 17520Kbit burst 128Kb cburst 128Kb 
+ Sent 211450387 bytes 139751 pkt (dropped 0, overlimits 2441 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3736 borrowed: 0 giants: 0
+ tokens: 917389 ctokens: 917389
+
+class htb 1:20 parent 1:1 prio 0 rate 7Mbit ceil 7Mbit burst 128Kb cburst 128Kb 
+ Sent 44574315 bytes 29485 pkt (dropped 0, overlimits 407 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2877 borrowed: 0 giants: 0
+ tokens: 2306431 ctokens: 2306431
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 84 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+
+=== TIMESTAMP 2026-12-01T16:34:29.813 ===
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 256024786 bytes 169238 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 16366 ctokens: 16366
+
+class htb 1:10 parent 1:1 prio 0 rate 17490Kbit ceil 17490Kbit burst 128Kb cburst 128Kb 
+ Sent 211450387 bytes 139751 pkt (dropped 0, overlimits 2441 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 3736 borrowed: 0 giants: 0
+ tokens: 917389 ctokens: 917389
+
+class htb 1:20 parent 1:1 prio 0 rate 6990Kbit ceil 6990Kbit burst 128Kb cburst 128Kb 
+ Sent 44574315 bytes 29485 pkt (dropped 0, overlimits 407 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2877 borrowed: 0 giants: 0
+ tokens: 2306431 ctokens: 2306431
+
+class htb 1:30 parent 1:1 prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 84 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 2 borrowed: 0 giants: 0
+ tokens: 32754 ctokens: 32754
+

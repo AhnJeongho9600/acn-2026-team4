@@ -1,0 +1,5015 @@
+=== TIMESTAMP 2026-12-01T17:41:44.346 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	11569 ms
+	rx bytes:	6449663
+	rx packets:	67413
+	tx bytes:	2428309498
+	tx packets:	65837
+	tx retries:	9992
+	tx failed:	16
+	rx drop misc:	1
+	signal:  	-28 [-33, -28] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2780 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114504350 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	16894 ms
+	rx bytes:	3285083
+	rx packets:	36892
+	tx bytes:	360045999
+	tx packets:	20883
+	tx retries:	8089
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-58 [-59, -58] dBm
+	signal avg:	-56 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2344 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114504350 ms
+=== TIMESTAMP 2026-12-01T17:41:45.370 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	564 ms
+	rx bytes:	6449866
+	rx packets:	67418
+	tx bytes:	2428309585
+	tx packets:	65838
+	tx retries:	9992
+	tx failed:	16
+	rx drop misc:	1
+	signal:  	-28 [-34, -28] dBm
+	signal avg:	-32 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2781 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114505374 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	17918 ms
+	rx bytes:	3285083
+	rx packets:	36892
+	tx bytes:	360045999
+	tx packets:	20883
+	tx retries:	8089
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-58 [-59, -58] dBm
+	signal avg:	-57 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2345 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114505374 ms
+=== TIMESTAMP 2026-12-01T17:41:46.430 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	29 ms
+	rx bytes:	6464825
+	rx packets:	67598
+	tx bytes:	2431820509
+	tx packets:	66018
+	tx retries:	10110
+	tx failed:	16
+	rx drop misc:	1
+	signal:  	-27 [-32, -27] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2782 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114506433 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	187 ms
+	rx bytes:	3287204
+	rx packets:	36918
+	tx bytes:	360153790
+	tx packets:	20907
+	tx retries:	8095
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-62 [-64, -62] dBm
+	signal avg:	-57 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2346 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114506433 ms
+=== TIMESTAMP 2026-12-01T17:41:47.454 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	1 ms
+	rx bytes:	6484845
+	rx packets:	67842
+	tx bytes:	2436149353
+	tx packets:	66254
+	tx retries:	10111
+	tx failed:	16
+	rx drop misc:	1
+	signal:  	-26 [-29, -26] dBm
+	signal avg:	-32 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2783 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114507458 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	7 ms
+	rx bytes:	3291168
+	rx packets:	36968
+	tx bytes:	360497926
+	tx packets:	20935
+	tx retries:	8095
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-61 [-64, -61] dBm
+	signal avg:	-61 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2347 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114507458 ms
+=== TIMESTAMP 2026-12-01T17:41:48.482 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	1 ms
+	rx bytes:	6495341
+	rx packets:	67970
+	tx bytes:	2439281925
+	tx packets:	66396
+	tx retries:	10125
+	tx failed:	16
+	rx drop misc:	1
+	signal:  	-27 [-30, -27] dBm
+	signal avg:	-32 dBm
+	tx bitrate:	104.0 MBit/s MCS 13
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2784 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114508486 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	16 ms
+	rx bytes:	3297758
+	rx packets:	37041
+	tx bytes:	361136278
+	tx packets:	20983
+	tx retries:	8096
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-59 [-59, -61] dBm
+	signal avg:	-61 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	39.0 MBit/s MCS 4
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2348 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114508486 ms
+=== TIMESTAMP 2026-12-01T17:41:49.511 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	3 ms
+	rx bytes:	6499505
+	rx packets:	68022
+	tx bytes:	2441104193
+	tx packets:	66438
+	tx retries:	10183
+	tx failed:	16
+	rx drop misc:	1
+	signal:  	-28 [-31, -28] dBm
+	signal avg:	-31 dBm
+	tx bitrate:	104.0 MBit/s MCS 13
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2785 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114509514 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	9 ms
+	rx bytes:	3303304
+	rx packets:	37100
+	tx bytes:	361897696
+	tx packets:	21014
+	tx retries:	8096
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-63 [-67, -63] dBm
+	signal avg:	-60 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	39.0 MBit/s MCS 4
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2349 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114509515 ms
+=== TIMESTAMP 2026-12-01T17:41:50.540 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	9 ms
+	rx bytes:	6505072
+	rx packets:	68091
+	tx bytes:	2443234869
+	tx packets:	66503
+	tx retries:	10184
+	tx failed:	16
+	rx drop misc:	1
+	signal:  	-34 [-35, -34] dBm
+	signal avg:	-32 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2786 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114510544 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	25 ms
+	rx bytes:	3311482
+	rx packets:	37187
+	tx bytes:	362798050
+	tx packets:	21061
+	tx retries:	8110
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-63 [-66, -63] dBm
+	signal avg:	-65 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	19.5 MBit/s MCS 2
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2350 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114510544 ms
+=== TIMESTAMP 2026-12-01T17:41:51.569 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	8 ms
+	rx bytes:	6508845
+	rx packets:	68137
+	tx bytes:	2444846189
+	tx packets:	66555
+	tx retries:	10184
+	tx failed:	16
+	rx drop misc:	1
+	signal:  	-30 [-35, -30] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2788 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114511572 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	2 ms
+	rx bytes:	3316934
+	rx packets:	37245
+	tx bytes:	363721572
+	tx packets:	21108
+	tx retries:	8131
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-63 [-66, -63] dBm
+	signal avg:	-65 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	19.5 MBit/s MCS 2
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2352 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114511573 ms
+=== TIMESTAMP 2026-12-01T17:41:52.601 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	24 ms
+	rx bytes:	6511357
+	rx packets:	68169
+	tx bytes:	2445797631
+	tx packets:	66588
+	tx retries:	10184
+	tx failed:	16
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-34 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2789 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114512605 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	11 ms
+	rx bytes:	3324454
+	rx packets:	37325
+	tx bytes:	364757264
+	tx packets:	21146
+	tx retries:	8342
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-61 [-66, -61] dBm
+	signal avg:	-66 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	19.5 MBit/s MCS 2
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2353 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114512605 ms
+=== TIMESTAMP 2026-12-01T17:41:53.628 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	32 ms
+	rx bytes:	6512845
+	rx packets:	68187
+	tx bytes:	2446279074
+	tx packets:	66621
+	tx retries:	10184
+	tx failed:	16
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-32 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2790 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114513631 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	5 ms
+	rx bytes:	3330564
+	rx packets:	37390
+	tx bytes:	365547054
+	tx packets:	21187
+	tx retries:	8342
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-62 [-63, -62] dBm
+	signal avg:	-65 dBm
+	tx bitrate:	13.0 MBit/s MCS 1
+	tx duration:	0 us
+	rx bitrate:	13.0 MBit/s MCS 1
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2354 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114513632 ms
+=== TIMESTAMP 2026-12-01T17:41:54.656 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	13 ms
+	rx bytes:	6518257
+	rx packets:	68253
+	tx bytes:	2448210788
+	tx packets:	66682
+	tx retries:	10228
+	tx failed:	16
+	rx drop misc:	1
+	signal:  	-28 [-33, -28] dBm
+	signal avg:	-32 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2791 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114514660 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	2 ms
+	rx bytes:	3338648
+	rx packets:	37476
+	tx bytes:	366476282
+	tx packets:	21233
+	tx retries:	8342
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-61 [-65, -61] dBm
+	signal avg:	-65 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	6.5 MBit/s MCS 0
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2355 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114514660 ms
+=== TIMESTAMP 2026-12-01T17:41:55.685 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	54 ms
+	rx bytes:	6521291
+	rx packets:	68290
+	tx bytes:	2449141938
+	tx packets:	66717
+	tx retries:	10228
+	tx failed:	16
+	rx drop misc:	1
+	signal:  	-26 [-31, -26] dBm
+	signal avg:	-32 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	117.0 MBit/s MCS 14
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2792 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724337 ms
+	current time:	1796114515689 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	3 ms
+	rx bytes:	3344664
+	rx packets:	37540
+	tx bytes:	367524920
+	tx packets:	21270
+	tx retries:	8343
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-61 [-66, -61] dBm
+	signal avg:	-65 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	13.0 MBit/s MCS 1
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2356 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114515690 ms
+=== TIMESTAMP 2026-12-01T17:41:56.715 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	57 ms
+	rx bytes:	6526621
+	rx packets:	68355
+	tx bytes:	2450979324
+	tx packets:	66766
+	tx retries:	10229
+	tx failed:	16
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-32 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2793 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114516718 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	11 ms
+	rx bytes:	3349780
+	rx packets:	37606
+	tx bytes:	367905844
+	tx packets:	21288
+	tx retries:	8354
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-67 [-67, -67] dBm
+	signal avg:	-66 dBm
+	tx bitrate:	19.5 MBit/s MCS 2
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2357 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114516718 ms
+=== TIMESTAMP 2026-12-01T17:41:57.738 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	6 ms
+	rx bytes:	6535735
+	rx packets:	68466
+	tx bytes:	2454005294
+	tx packets:	66849
+	tx retries:	10272
+	tx failed:	16
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-32 dBm
+	tx bitrate:	104.0 MBit/s MCS 13
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2794 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114517742 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	124 ms
+	rx bytes:	3350628
+	rx packets:	37622
+	tx bytes:	367928338
+	tx packets:	21297
+	tx retries:	8354
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-66 [-67, -66] dBm
+	signal avg:	-66 dBm
+	tx bitrate:	13.0 MBit/s MCS 1
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2358 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114517742 ms
+=== TIMESTAMP 2026-12-01T17:41:58.765 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	4 ms
+	rx bytes:	6548035
+	rx packets:	68616
+	tx bytes:	2458122352
+	tx packets:	66926
+	tx retries:	10282
+	tx failed:	16
+	rx drop misc:	1
+	signal:  	-28 [-33, -28] dBm
+	signal avg:	-32 dBm
+	tx bitrate:	117.0 MBit/s MCS 14
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2795 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114518769 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	94 ms
+	rx bytes:	3353802
+	rx packets:	37657
+	tx bytes:	368007404
+	tx packets:	21324
+	tx retries:	8354
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-66 [-68, -66] dBm
+	signal avg:	-65 dBm
+	tx bitrate:	13.0 MBit/s MCS 1
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2359 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114518769 ms
+=== TIMESTAMP 2026-12-01T17:41:59.792 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	5 ms
+	rx bytes:	6559023
+	rx packets:	68750
+	tx bytes:	2462110634
+	tx packets:	66999
+	tx retries:	10366
+	tx failed:	16
+	rx drop misc:	1
+	signal:  	-35 [-37, -35] dBm
+	signal avg:	-32 dBm
+	tx bitrate:	117.0 MBit/s MCS 14
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2796 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114519796 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	85 ms
+	rx bytes:	3354814
+	rx packets:	37675
+	tx bytes:	368141408
+	tx packets:	21350
+	tx retries:	8354
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-66 [-67, -66] dBm
+	signal avg:	-67 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2360 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114519796 ms
+=== TIMESTAMP 2026-12-01T17:42:00.817 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	0 ms
+	rx bytes:	6571487
+	rx packets:	68902
+	tx bytes:	2466163304
+	tx packets:	67074
+	tx retries:	10421
+	tx failed:	16
+	rx drop misc:	1
+	signal:  	-30 [-35, -30] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2797 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114520821 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	71 ms
+	rx bytes:	3355450
+	rx packets:	37689
+	tx bytes:	368221148
+	tx packets:	21368
+	tx retries:	8354
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-67 [-67, -67] dBm
+	signal avg:	-67 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2361 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114520821 ms
+=== TIMESTAMP 2026-12-01T17:42:01.840 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	27 ms
+	rx bytes:	6582842
+	rx packets:	69049
+	tx bytes:	2470090129
+	tx packets:	67162
+	tx retries:	10470
+	tx failed:	17
+	rx drop misc:	1
+	signal:  	-27 [-33, -27] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2798 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114521844 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	47 ms
+	rx bytes:	3356556
+	rx packets:	37708
+	tx bytes:	368382420
+	tx packets:	21408
+	tx retries:	8357
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-66 [-66, -67] dBm
+	signal avg:	-67 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2362 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114521844 ms
+=== TIMESTAMP 2026-12-01T17:42:02.865 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	5 ms
+	rx bytes:	6591630
+	rx packets:	69175
+	tx bytes:	2473076575
+	tx packets:	67251
+	tx retries:	10573
+	tx failed:	34
+	rx drop misc:	1
+	signal:  	-33 [-36, -33] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2799 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114522868 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	17 ms
+	rx bytes:	3359610
+	rx packets:	37747
+	tx bytes:	368513714
+	tx packets:	21453
+	tx retries:	8357
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-66 [-68, -66] dBm
+	signal avg:	-67 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2363 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114522868 ms
+=== TIMESTAMP 2026-12-01T17:42:03.890 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	7 ms
+	rx bytes:	6598244
+	rx packets:	69266
+	tx bytes:	2473481849
+	tx packets:	67302
+	tx retries:	10631
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-28 [-35, -28] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2800 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114523893 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	2 ms
+	rx bytes:	3369600
+	rx packets:	37854
+	tx bytes:	369299346
+	tx packets:	21513
+	tx retries:	8357
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-61 [-66, -61] dBm
+	signal avg:	-67 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	13.0 MBit/s MCS 1
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2364 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114523893 ms
+=== TIMESTAMP 2026-12-01T17:42:04.914 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	12 ms
+	rx bytes:	6599922
+	rx packets:	69297
+	tx bytes:	2473544131
+	tx packets:	67315
+	tx retries:	10632
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-28 [-33, -28] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2801 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114524918 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	23 ms
+	rx bytes:	3380410
+	rx packets:	37969
+	tx bytes:	370070556
+	tx packets:	21540
+	tx retries:	8357
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-61 [-61, -62] dBm
+	signal avg:	-66 dBm
+	tx bitrate:	19.5 MBit/s MCS 2
+	tx duration:	0 us
+	rx bitrate:	6.5 MBit/s MCS 0
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2365 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114524918 ms
+=== TIMESTAMP 2026-12-01T17:42:05.942 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	7 ms
+	rx bytes:	6612727
+	rx packets:	69455
+	tx bytes:	2474197416
+	tx packets:	67383
+	tx retries:	10651
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-29 [-33, -29] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2802 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114525947 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	1 ms
+	rx bytes:	3386708
+	rx packets:	38036
+	tx bytes:	371057862
+	tx packets:	21571
+	tx retries:	8360
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-61 [-61, -63] dBm
+	signal avg:	-63 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	13.0 MBit/s MCS 1
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2366 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114525947 ms
+=== TIMESTAMP 2026-12-01T17:42:06.967 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	7 ms
+	rx bytes:	6619369
+	rx packets:	69536
+	tx bytes:	2474566614
+	tx packets:	67420
+	tx retries:	10673
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2803 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114526971 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	48 ms
+	rx bytes:	3395556
+	rx packets:	38130
+	tx bytes:	372000796
+	tx packets:	21608
+	tx retries:	8360
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-63 [-65, -63] dBm
+	signal avg:	-61 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	26.0 MBit/s MCS 3
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2367 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114526971 ms
+=== TIMESTAMP 2026-12-01T17:42:07.995 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	37 ms
+	rx bytes:	6623469
+	rx packets:	69586
+	tx bytes:	2475614678
+	tx packets:	67496
+	tx retries:	10673
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-32 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2804 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114527999 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	2 ms
+	rx bytes:	3404556
+	rx packets:	38226
+	tx bytes:	373162698
+	tx packets:	21649
+	tx retries:	8361
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-61 [-61, -61] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	19.5 MBit/s MCS 2
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2368 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114527999 ms
+=== TIMESTAMP 2026-12-01T17:42:09.023 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	8 ms
+	rx bytes:	6634064
+	rx packets:	69714
+	tx bytes:	2479011243
+	tx packets:	67640
+	tx retries:	10717
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-30 [-35, -30] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2805 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114529027 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	15 ms
+	rx bytes:	3412264
+	rx packets:	38308
+	tx bytes:	374140298
+	tx packets:	21685
+	tx retries:	8372
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-61 [-62, -61] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	52.0 MBit/s MCS 5
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2369 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114529027 ms
+=== TIMESTAMP 2026-12-01T17:42:10.050 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	20 ms
+	rx bytes:	6642264
+	rx packets:	69814
+	tx bytes:	2482280323
+	tx packets:	67780
+	tx retries:	10720
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-34 [-36, -34] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2806 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114530054 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	4 ms
+	rx bytes:	3418656
+	rx packets:	38376
+	tx bytes:	375252390
+	tx packets:	21719
+	tx retries:	8380
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-62 [-62, -62] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	39.0 MBit/s MCS 4
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2370 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114530054 ms
+=== TIMESTAMP 2026-12-01T17:42:11.081 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	1 ms
+	rx bytes:	6651470
+	rx packets:	69926
+	tx bytes:	2485378035
+	tx packets:	67911
+	tx retries:	10732
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-34 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2807 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114531085 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	21 ms
+	rx bytes:	3426536
+	rx packets:	38462
+	tx bytes:	376415248
+	tx packets:	21754
+	tx retries:	8473
+	tx failed:	44
+	rx drop misc:	0
+	signal:  	-62 [-62, -67] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2371 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114531085 ms
+=== TIMESTAMP 2026-12-01T17:42:12.106 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	3 ms
+	rx bytes:	6661556
+	rx packets:	70049
+	tx bytes:	2488548999
+	tx packets:	68047
+	tx retries:	10732
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-28 [-34, -28] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2808 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114532110 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	22 ms
+	rx bytes:	3433078
+	rx packets:	38547
+	tx bytes:	377323940
+	tx packets:	21794
+	tx retries:	8473
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-59 [-59, -64] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2372 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114532110 ms
+=== TIMESTAMP 2026-12-01T17:42:13.130 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	1 ms
+	rx bytes:	6676099
+	rx packets:	70224
+	tx bytes:	2492621274
+	tx packets:	68203
+	tx retries:	10756
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2809 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114533133 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	152 ms
+	rx bytes:	3436508
+	rx packets:	38590
+	tx bytes:	377664406
+	tx packets:	21813
+	tx retries:	8473
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-63 [-63, -66] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2373 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114533133 ms
+=== TIMESTAMP 2026-12-01T17:42:14.153 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	5 ms
+	rx bytes:	6686595
+	rx packets:	70352
+	tx bytes:	2496087804
+	tx packets:	68328
+	tx retries:	10761
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2810 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114534156 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	128 ms
+	rx bytes:	3436742
+	rx packets:	38599
+	tx bytes:	377846438
+	tx packets:	21825
+	tx retries:	8473
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-62 [-62, -67] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2374 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114534156 ms
+=== TIMESTAMP 2026-12-01T17:42:15.177 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	1 ms
+	rx bytes:	6702620
+	rx packets:	70527
+	tx bytes:	2500295549
+	tx packets:	68465
+	tx retries:	10924
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-30 [-35, -30] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2811 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114535181 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	104 ms
+	rx bytes:	3441512
+	rx packets:	38656
+	tx bytes:	377987768
+	tx packets:	21852
+	tx retries:	8476
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-62 [-62, -65] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	19.5 MBit/s MCS 2
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2375 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114535181 ms
+=== TIMESTAMP 2026-12-01T17:42:16.201 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	0 ms
+	rx bytes:	6715986
+	rx packets:	70690
+	tx bytes:	2504607473
+	tx packets:	68571
+	tx retries:	10989
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-32 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2812 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114536205 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	89 ms
+	rx bytes:	3443798
+	rx packets:	38689
+	tx bytes:	378240594
+	tx packets:	21879
+	tx retries:	8476
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-63 [-63, -67] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2376 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114536205 ms
+=== TIMESTAMP 2026-12-01T17:42:17.225 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	4 ms
+	rx bytes:	6727630
+	rx packets:	70832
+	tx bytes:	2508853307
+	tx packets:	68652
+	tx retries:	11011
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-28 [-34, -28] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2813 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114537229 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	77 ms
+	rx bytes:	3444084
+	rx packets:	38700
+	tx bytes:	378458324
+	tx packets:	21902
+	tx retries:	8476
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-63 [-63, -67] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2377 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114537229 ms
+=== TIMESTAMP 2026-12-01T17:42:18.251 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	0 ms
+	rx bytes:	6738372
+	rx packets:	70963
+	tx bytes:	2512969773
+	tx packets:	68721
+	tx retries:	11011
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2814 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114538255 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	18 ms
+	rx bytes:	3452068
+	rx packets:	38790
+	tx bytes:	379137980
+	tx packets:	21942
+	tx retries:	8484
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-60 [-60, -60] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	52.0 MBit/s MCS 5
+	tx duration:	0 us
+	rx bitrate:	19.5 MBit/s MCS 2
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2378 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114538255 ms
+=== TIMESTAMP 2026-12-01T17:42:19.276 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	1 ms
+	rx bytes:	6746408
+	rx packets:	71061
+	tx bytes:	2516830537
+	tx packets:	68807
+	tx retries:	11011
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	117.0 MBit/s MCS 14
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2815 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114539280 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	1 ms
+	rx bytes:	3459776
+	rx packets:	38872
+	tx bytes:	380314558
+	tx packets:	21985
+	tx retries:	8484
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-62 [-62, -62] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	26.0 MBit/s MCS 3
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2379 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114539280 ms
+=== TIMESTAMP 2026-12-01T17:42:20.302 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	3 ms
+	rx bytes:	6756084
+	rx packets:	71179
+	tx bytes:	2521140981
+	tx packets:	68893
+	tx retries:	11015
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-31 [-35, -31] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2816 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114540306 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	11 ms
+	rx bytes:	3466638
+	rx packets:	38945
+	tx bytes:	381545644
+	tx packets:	22022
+	tx retries:	8486
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-61 [-62, -61] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	52.0 MBit/s MCS 5
+	tx duration:	0 us
+	rx bitrate:	26.0 MBit/s MCS 3
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2380 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114540306 ms
+=== TIMESTAMP 2026-12-01T17:42:21.331 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	10 ms
+	rx bytes:	6760922
+	rx packets:	71238
+	tx bytes:	2523457987
+	tx packets:	68952
+	tx retries:	11015
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2817 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114541334 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	254 ms
+	rx bytes:	3468800
+	rx packets:	38968
+	tx bytes:	382268898
+	tx packets:	22047
+	tx retries:	8516
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-60 [-60, -60] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	52.0 MBit/s MCS 5
+	tx duration:	0 us
+	rx bitrate:	19.5 MBit/s MCS 2
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2381 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114541334 ms
+=== TIMESTAMP 2026-12-01T17:42:22.355 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	10 ms
+	rx bytes:	6765894
+	rx packets:	71300
+	tx bytes:	2525556639
+	tx packets:	69000
+	tx retries:	11015
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2818 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114542359 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	2 ms
+	rx bytes:	3479422
+	rx packets:	39081
+	tx bytes:	383031262
+	tx packets:	22089
+	tx retries:	8532
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-60 [-60, -61] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	19.5 MBit/s MCS 2
+	tx duration:	0 us
+	rx bitrate:	6.5 MBit/s MCS 0
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2382 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114542359 ms
+=== TIMESTAMP 2026-12-01T17:42:23.385 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	10 ms
+	rx bytes:	6768772
+	rx packets:	71337
+	tx bytes:	2526931783
+	tx packets:	69042
+	tx retries:	11054
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2819 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114543389 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	10 ms
+	rx bytes:	3484874
+	rx packets:	39139
+	tx bytes:	384057606
+	tx packets:	22153
+	tx retries:	8533
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-64 [-64, -66] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	2.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2383 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114543389 ms
+=== TIMESTAMP 2026-12-01T17:42:24.413 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	22 ms
+	rx bytes:	6782116
+	rx packets:	71431
+	tx bytes:	2529883992
+	tx packets:	69130
+	tx retries:	11079
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-30 [-35, -30] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2820 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114544417 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	10 ms
+	rx bytes:	3493710
+	rx packets:	39233
+	tx bytes:	384738480
+	tx packets:	22224
+	tx retries:	8547
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-60 [-61, -60] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	52.0 MBit/s MCS 5
+	tx duration:	0 us
+	rx bitrate:	6.5 MBit/s MCS 0
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2384 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114544417 ms
+=== TIMESTAMP 2026-12-01T17:42:25.440 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	15 ms
+	rx bytes:	6789709
+	rx packets:	71473
+	tx bytes:	2531433560
+	tx packets:	69190
+	tx retries:	11079
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-34 [-36, -34] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2821 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114545444 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	16 ms
+	rx bytes:	3499914
+	rx packets:	39299
+	tx bytes:	385833712
+	tx packets:	22264
+	tx retries:	8547
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-62 [-62, -67] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	2.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2385 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114545444 ms
+=== TIMESTAMP 2026-12-01T17:42:26.473 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	1 ms
+	rx bytes:	6797335
+	rx packets:	71566
+	tx bytes:	2534671950
+	tx packets:	69263
+	tx retries:	11087
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-29 [-34, -29] dBm
+	signal avg:	-34 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2822 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114546477 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	1 ms
+	rx bytes:	3505696
+	rx packets:	39369
+	tx bytes:	386549292
+	tx packets:	22333
+	tx retries:	8571
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-62 [-62, -67] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	2.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2386 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114546477 ms
+=== TIMESTAMP 2026-12-01T17:42:27.500 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	6 ms
+	rx bytes:	6806191
+	rx packets:	71674
+	tx bytes:	2537997836
+	tx packets:	69342
+	tx retries:	11087
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-28 [-34, -28] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2823 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114547504 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	3 ms
+	rx bytes:	3514486
+	rx packets:	39472
+	tx bytes:	387102112
+	tx packets:	22363
+	tx retries:	8588
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-61 [-61, -61] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	6.5 MBit/s MCS 0
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2387 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114547504 ms
+=== TIMESTAMP 2026-12-01T17:42:28.528 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	21 ms
+	rx bytes:	6817671
+	rx packets:	71814
+	tx bytes:	2542326786
+	tx packets:	69429
+	tx retries:	11088
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2824 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114548532 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	18 ms
+	rx bytes:	3517002
+	rx packets:	39506
+	tx bytes:	387358164
+	tx packets:	22377
+	tx retries:	8588
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-63 [-64, -63] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2388 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114548532 ms
+=== TIMESTAMP 2026-12-01T17:42:29.557 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	8 ms
+	rx bytes:	6827839
+	rx packets:	71938
+	tx bytes:	2546636120
+	tx packets:	69500
+	tx retries:	11088
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	117.0 MBit/s MCS 14
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2826 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114549560 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	6 ms
+	rx bytes:	3518384
+	rx packets:	39533
+	tx bytes:	387554848
+	tx packets:	22391
+	tx retries:	8588
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-59 [-63, -59] dBm
+	signal avg:	-61 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2390 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114549560 ms
+=== TIMESTAMP 2026-12-01T17:42:30.584 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	0 ms
+	rx bytes:	6839319
+	rx packets:	72078
+	tx bytes:	2550945676
+	tx packets:	69574
+	tx retries:	11122
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2827 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114550588 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	145 ms
+	rx bytes:	3521144
+	rx packets:	39569
+	tx bytes:	387786948
+	tx packets:	22413
+	tx retries:	8588
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-63 [-63, -68] dBm
+	signal avg:	-61 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2391 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114550588 ms
+=== TIMESTAMP 2026-12-01T17:42:31.609 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	3 ms
+	rx bytes:	6857721
+	rx packets:	72239
+	tx bytes:	2555262326
+	tx packets:	69667
+	tx retries:	11189
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-30 [-35, -30] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2828 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114551613 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	122 ms
+	rx bytes:	3524600
+	rx packets:	39613
+	tx bytes:	388180574
+	tx packets:	22444
+	tx retries:	8588
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-63 [-63, -64] dBm
+	signal avg:	-61 dBm
+	tx bitrate:	52.0 MBit/s MCS 5
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2392 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114551613 ms
+=== TIMESTAMP 2026-12-01T17:42:32.635 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	0 ms
+	rx bytes:	6870292
+	rx packets:	72392
+	tx bytes:	2559572042
+	tx packets:	69742
+	tx retries:	11204
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2829 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114552639 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	96 ms
+	rx bytes:	3527816
+	rx packets:	39655
+	tx bytes:	388557842
+	tx packets:	22470
+	tx retries:	8600
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-63 [-63, -66] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2393 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114552639 ms
+=== TIMESTAMP 2026-12-01T17:42:33.662 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	33 ms
+	rx bytes:	6876770
+	rx packets:	72471
+	tx bytes:	2562209723
+	tx packets:	69812
+	tx retries:	11206
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-32, -27] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2830 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114553666 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	2 ms
+	rx bytes:	3534004
+	rx packets:	39723
+	tx bytes:	389392348
+	tx packets:	22509
+	tx retries:	8600
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-60 [-62, -60] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	13.0 MBit/s MCS 1
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2394 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114553666 ms
+=== TIMESTAMP 2026-12-01T17:42:34.693 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	28 ms
+	rx bytes:	6879774
+	rx packets:	72509
+	tx bytes:	2563747735
+	tx packets:	69860
+	tx retries:	11231
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2831 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114554697 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	15 ms
+	rx bytes:	3540866
+	rx packets:	39796
+	tx bytes:	390452398
+	tx packets:	22544
+	tx retries:	8600
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-61 [-61, -61] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	13.0 MBit/s MCS 1
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2395 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114554697 ms
+=== TIMESTAMP 2026-12-01T17:42:35.719 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	42 ms
+	rx bytes:	6881988
+	rx packets:	72536
+	tx bytes:	2565026735
+	tx packets:	69900
+	tx retries:	11231
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-28 [-32, -28] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2832 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114555723 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	9 ms
+	rx bytes:	3549044
+	rx packets:	39883
+	tx bytes:	391564576
+	tx packets:	22579
+	tx retries:	8602
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-60 [-60, -61] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	13.0 MBit/s MCS 1
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2396 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114555723 ms
+=== TIMESTAMP 2026-12-01T17:42:36.749 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	28 ms
+	rx bytes:	6884695
+	rx packets:	72569
+	tx bytes:	2566170589
+	tx packets:	69941
+	tx retries:	11287
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-28 [-33, -28] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2833 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114556752 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	10 ms
+	rx bytes:	3557786
+	rx packets:	39976
+	tx bytes:	392748910
+	tx packets:	22628
+	tx retries:	8631
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-60 [-60, -61] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	6.5 MBit/s MCS 0
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2397 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114556752 ms
+=== TIMESTAMP 2026-12-01T17:42:37.773 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	3 ms
+	rx bytes:	6889861
+	rx packets:	72632
+	tx bytes:	2568447479
+	tx packets:	69998
+	tx retries:	11287
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2834 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114557777 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	9 ms
+	rx bytes:	3565306
+	rx packets:	40056
+	tx bytes:	393640734
+	tx packets:	22660
+	tx retries:	8643
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-60 [-60, -61] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	6.5 MBit/s MCS 0
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2398 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114557777 ms
+=== TIMESTAMP 2026-12-01T17:42:38.802 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	11 ms
+	rx bytes:	6892221
+	rx packets:	72662
+	tx bytes:	2569786487
+	tx packets:	70040
+	tx retries:	11287
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-30 [-35, -30] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2835 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114558806 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	16 ms
+	rx bytes:	3573954
+	rx packets:	40148
+	tx bytes:	394660670
+	tx packets:	22700
+	tx retries:	8645
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-61 [-61, -62] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	6.5 MBit/s MCS 0
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2399 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114558806 ms
+=== TIMESTAMP 2026-12-01T17:42:39.832 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	33 ms
+	rx bytes:	6896567
+	rx packets:	72715
+	tx bytes:	2571725131
+	tx packets:	70096
+	tx retries:	11310
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-30 [-35, -30] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2836 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114559837 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	1 ms
+	rx bytes:	3579312
+	rx packets:	40205
+	tx bytes:	395574214
+	tx packets:	22732
+	tx retries:	8645
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-61 [-61, -61] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	19.5 MBit/s MCS 2
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2400 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114559837 ms
+=== TIMESTAMP 2026-12-01T17:42:40.860 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	94 ms
+	rx bytes:	6908252
+	rx packets:	72798
+	tx bytes:	2574376348
+	tx packets:	70174
+	tx retries:	11310
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-30 [-35, -30] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2837 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114560864 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	16 ms
+	rx bytes:	3588653
+	rx packets:	40303
+	tx bytes:	396536136
+	tx packets:	22768
+	tx retries:	8658
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-60 [-61, -60] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	13.0 MBit/s MCS 1
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2401 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114560864 ms
+=== TIMESTAMP 2026-12-01T17:42:41.885 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	14 ms
+	rx bytes:	6919579
+	rx packets:	72924
+	tx bytes:	2578507426
+	tx packets:	70264
+	tx retries:	11310
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-30 [-35, -30] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2838 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114561889 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	5 ms
+	rx bytes:	3594335
+	rx packets:	40377
+	tx bytes:	397276469
+	tx packets:	22804
+	tx retries:	8658
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-63 [-63, -67] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2402 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114561889 ms
+=== TIMESTAMP 2026-12-01T17:42:42.909 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	6 ms
+	rx bytes:	6931059
+	rx packets:	73064
+	tx bytes:	2582752964
+	tx packets:	70341
+	tx retries:	11310
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-30 [-35, -30] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2839 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114562913 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	142 ms
+	rx bytes:	3597133
+	rx packets:	40414
+	tx bytes:	397594785
+	tx packets:	22818
+	tx retries:	8658
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-64 [-64, -67] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2403 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114562913 ms
+=== TIMESTAMP 2026-12-01T17:42:43.936 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	6 ms
+	rx bytes:	6941391
+	rx packets:	73190
+	tx bytes:	2587062372
+	tx packets:	70413
+	tx retries:	11342
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-32 [-35, -32] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2840 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114563940 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	118 ms
+	rx bytes:	3599863
+	rx packets:	40451
+	tx bytes:	397924857
+	tx packets:	22834
+	tx retries:	8666
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-61 [-61, -63] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2404 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114563940 ms
+=== TIMESTAMP 2026-12-01T17:42:44.963 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	1 ms
+	rx bytes:	6952051
+	rx packets:	73320
+	tx bytes:	2591372076
+	tx packets:	70489
+	tx retries:	11342
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-28 [-34, -28] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2841 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114564966 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	99 ms
+	rx bytes:	3601465
+	rx packets:	40476
+	tx bytes:	398093943
+	tx packets:	22847
+	tx retries:	8667
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-63 [-63, -67] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2405 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114564966 ms
+=== TIMESTAMP 2026-12-01T17:42:45.990 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	7 ms
+	rx bytes:	6962219
+	rx packets:	73444
+	tx bytes:	2595745724
+	tx packets:	70561
+	tx retries:	11343
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2842 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114565993 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	80 ms
+	rx bytes:	3604665
+	rx packets:	40518
+	tx bytes:	398234069
+	tx packets:	22860
+	tx retries:	8667
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-58 [-58, -63] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	19.5 MBit/s MCS 2
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2406 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114565994 ms
+=== TIMESTAMP 2026-12-01T17:42:47.015 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	7 ms
+	rx bytes:	6972486
+	rx packets:	73569
+	tx bytes:	2599793879
+	tx packets:	70634
+	tx retries:	11440
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2843 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114567018 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	67 ms
+	rx bytes:	3606523
+	rx packets:	40545
+	tx bytes:	398564829
+	tx packets:	22884
+	tx retries:	8672
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-62 [-62, -66] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	52.0 MBit/s MCS 5
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2407 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114567019 ms
+=== TIMESTAMP 2026-12-01T17:42:48.039 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	20 ms
+	rx bytes:	6983720
+	rx packets:	73706
+	tx bytes:	2604043279
+	tx packets:	70704
+	tx retries:	11521
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-28 [-32, -28] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2844 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114568043 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	9 ms
+	rx bytes:	3611363
+	rx packets:	40603
+	tx bytes:	399091327
+	tx packets:	22911
+	tx retries:	8689
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-62 [-62, -62] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	52.0 MBit/s MCS 5
+	tx duration:	0 us
+	rx bitrate:	39.0 MBit/s MCS 4
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2408 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114568043 ms
+=== TIMESTAMP 2026-12-01T17:42:49.068 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	7 ms
+	rx bytes:	6990526
+	rx packets:	73789
+	tx bytes:	2607546225
+	tx packets:	70781
+	tx retries:	11544
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-30 [-35, -30] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2845 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114569071 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	4 ms
+	rx bytes:	3619259
+	rx packets:	40687
+	tx bytes:	400399329
+	tx packets:	22950
+	tx retries:	8714
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-62 [-63, -62] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	26.0 MBit/s MCS 3
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2409 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114569072 ms
+=== TIMESTAMP 2026-12-01T17:42:50.095 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	108 ms
+	rx bytes:	6993970
+	rx packets:	73831
+	tx bytes:	2609226103
+	tx packets:	70820
+	tx retries:	11546
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-30 [-35, -30] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2846 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114570099 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	2 ms
+	rx bytes:	3626121
+	rx packets:	40760
+	tx bytes:	401853493
+	tx packets:	22988
+	tx retries:	8714
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-62 [-62, -62] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	39.0 MBit/s MCS 4
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2410 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114570099 ms
+=== TIMESTAMP 2026-12-01T17:42:51.128 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	58 ms
+	rx bytes:	6995408
+	rx packets:	73854
+	tx bytes:	2609706537
+	tx packets:	70841
+	tx retries:	11546
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-31 [-34, -31] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2847 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114571132 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	0 ms
+	rx bytes:	3638623
+	rx packets:	40893
+	tx bytes:	403159359
+	tx packets:	23019
+	tx retries:	8714
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-60 [-60, -61] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	13.0 MBit/s MCS 1
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2411 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114571132 ms
+=== TIMESTAMP 2026-12-01T17:42:52.156 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	72 ms
+	rx bytes:	6999999
+	rx packets:	73913
+	tx bytes:	2611808836
+	tx packets:	70890
+	tx retries:	11546
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-28 [-34, -28] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2848 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114572160 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	3 ms
+	rx bytes:	3647083
+	rx packets:	40983
+	tx bytes:	404248269
+	tx packets:	23036
+	tx retries:	8716
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-61 [-61, -61] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	19.5 MBit/s MCS 2
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2412 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114572160 ms
+=== TIMESTAMP 2026-12-01T17:42:53.187 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	5 ms
+	rx bytes:	7002915
+	rx packets:	73951
+	tx bytes:	2613374982
+	tx packets:	70931
+	tx retries:	11547
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-31, -27] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2849 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114573191 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	10 ms
+	rx bytes:	3655637
+	rx packets:	41074
+	tx bytes:	405379013
+	tx packets:	23068
+	tx retries:	8716
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-60 [-60, -61] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	19.5 MBit/s MCS 2
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2413 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114573191 ms
+=== TIMESTAMP 2026-12-01T17:42:54.215 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	0 ms
+	rx bytes:	7011767
+	rx packets:	74061
+	tx bytes:	2617493991
+	tx packets:	71013
+	tx retries:	11547
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-28 [-32, -28] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2850 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114574219 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	7 ms
+	rx bytes:	3662029
+	rx packets:	41142
+	tx bytes:	406293919
+	tx packets:	23099
+	tx retries:	8716
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-61 [-61, -61] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	39.0 MBit/s MCS 4
+	tx duration:	0 us
+	rx bitrate:	13.0 MBit/s MCS 1
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2414 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114574219 ms
+=== TIMESTAMP 2026-12-01T17:42:55.242 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	2 ms
+	rx bytes:	7018011
+	rx packets:	74137
+	tx bytes:	2620457975
+	tx packets:	71087
+	tx retries:	11547
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-28 [-31, -28] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2851 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114575246 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	5 ms
+	rx bytes:	3669831
+	rx packets:	41225
+	tx bytes:	407338887
+	tx packets:	23127
+	tx retries:	8726
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-61 [-61, -61] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	13.0 MBit/s MCS 1
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2415 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114575246 ms
+=== TIMESTAMP 2026-12-01T17:42:56.269 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	281 ms
+	rx bytes:	7023596
+	rx packets:	74202
+	tx bytes:	2622648800
+	tx packets:	71137
+	tx retries:	11558
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-34, -27] dBm
+	signal avg:	-33 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2852 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114576273 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	1 ms
+	rx bytes:	3675868
+	rx packets:	41295
+	tx bytes:	408318352
+	tx packets:	23151
+	tx retries:	8728
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-64 [-64, -66] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2416 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114576273 ms
+=== TIMESTAMP 2026-12-01T17:42:57.297 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	39 ms
+	rx bytes:	7025871
+	rx packets:	74221
+	tx bytes:	2622654995
+	tx packets:	71152
+	tx retries:	11558
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-37 [-39, -37] dBm
+	signal avg:	-34 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2853 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114577301 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	47 ms
+	rx bytes:	3679838
+	rx packets:	41346
+	tx bytes:	408864951
+	tx packets:	23176
+	tx retries:	8732
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-64 [-64, -66] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2417 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114577301 ms
+=== TIMESTAMP 2026-12-01T17:42:58.324 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	25 ms
+	rx bytes:	7027637
+	rx packets:	74235
+	tx bytes:	2622660423
+	tx packets:	71162
+	tx retries:	11564
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-37 [-39, -37] dBm
+	signal avg:	-35 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2854 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114578328 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	34 ms
+	rx bytes:	3683626
+	rx packets:	41391
+	tx bytes:	408990259
+	tx packets:	23195
+	tx retries:	8732
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-66 [-70, -66] dBm
+	signal avg:	-61 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2418 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114578328 ms
+=== TIMESTAMP 2026-12-01T17:42:59.349 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	17 ms
+	rx bytes:	7032362
+	rx packets:	74253
+	tx bytes:	2622666115
+	tx packets:	71175
+	tx retries:	11564
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-37 [-39, -37] dBm
+	signal avg:	-35 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2855 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114579353 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	1011 ms
+	rx bytes:	3683652
+	rx packets:	41392
+	tx bytes:	408990259
+	tx packets:	23195
+	tx retries:	8732
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-66 [-70, -66] dBm
+	signal avg:	-62 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2419 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114579353 ms
+=== TIMESTAMP 2026-12-01T17:43:00.374 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	866 ms
+	rx bytes:	7032470
+	rx packets:	74255
+	tx bytes:	2622666305
+	tx packets:	71177
+	tx retries:	11564
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-28 [-34, -28] dBm
+	signal avg:	-36 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2856 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114580377 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	2036 ms
+	rx bytes:	3683652
+	rx packets:	41392
+	tx bytes:	408990259
+	tx packets:	23195
+	tx retries:	8732
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-66 [-70, -66] dBm
+	signal avg:	-63 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2420 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160303 ms
+	current time:	1796114580378 ms
+=== TIMESTAMP 2026-12-01T17:43:01.400 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	1892 ms
+	rx bytes:	7032470
+	rx packets:	74255
+	tx bytes:	2622666305
+	tx packets:	71177
+	tx retries:	11564
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-28 [-34, -28] dBm
+	signal avg:	-36 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2857 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114581403 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	3062 ms
+	rx bytes:	3683652
+	rx packets:	41392
+	tx bytes:	408990259
+	tx packets:	23195
+	tx retries:	8732
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-66 [-70, -66] dBm
+	signal avg:	-63 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2421 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114581404 ms
+=== TIMESTAMP 2026-12-01T17:43:02.425 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	2917 ms
+	rx bytes:	7032470
+	rx packets:	74255
+	tx bytes:	2622666305
+	tx packets:	71177
+	tx retries:	11564
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-28 [-34, -28] dBm
+	signal avg:	-36 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2858 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114582428 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	4087 ms
+	rx bytes:	3683652
+	rx packets:	41392
+	tx bytes:	408990259
+	tx packets:	23195
+	tx retries:	8732
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-66 [-70, -66] dBm
+	signal avg:	-63 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2422 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160303 ms
+	current time:	1796114582429 ms
+=== TIMESTAMP 2026-12-01T17:43:03.451 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	3943 ms
+	rx bytes:	7032470
+	rx packets:	74255
+	tx bytes:	2622666305
+	tx packets:	71177
+	tx retries:	11564
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-28 [-34, -28] dBm
+	signal avg:	-36 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2859 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114583454 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	45 ms
+	rx bytes:	3685970
+	rx packets:	41400
+	tx bytes:	408992461
+	tx packets:	23201
+	tx retries:	8733
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-56 [-56, -58] dBm
+	signal avg:	-63 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	26.0 MBit/s MCS 3
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2423 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114583454 ms
+=== TIMESTAMP 2026-12-01T17:43:04.474 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	4967 ms
+	rx bytes:	7032470
+	rx packets:	74255
+	tx bytes:	2622666305
+	tx packets:	71177
+	tx retries:	11564
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-28 [-34, -28] dBm
+	signal avg:	-36 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2860 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114584478 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	685 ms
+	rx bytes:	3686500
+	rx packets:	41405
+	tx bytes:	408992901
+	tx packets:	23205
+	tx retries:	8733
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-57 [-57, -59] dBm
+	signal avg:	-58 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2424 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114584478 ms
+=== TIMESTAMP 2026-12-01T17:43:05.500 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	5992 ms
+	rx bytes:	7032470
+	rx packets:	74255
+	tx bytes:	2622666305
+	tx packets:	71177
+	tx retries:	11564
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-28 [-34, -28] dBm
+	signal avg:	-36 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2861 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114585504 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	1710 ms
+	rx bytes:	3686500
+	rx packets:	41405
+	tx bytes:	408992901
+	tx packets:	23205
+	tx retries:	8733
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-57 [-57, -59] dBm
+	signal avg:	-58 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2425 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114585504 ms
+=== TIMESTAMP 2026-12-01T17:43:06.524 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	7016 ms
+	rx bytes:	7032470
+	rx packets:	74255
+	tx bytes:	2622666305
+	tx packets:	71177
+	tx retries:	11564
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-28 [-34, -28] dBm
+	signal avg:	-36 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2862 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114586528 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	5 ms
+	rx bytes:	3695050
+	rx packets:	41426
+	tx bytes:	408995267
+	tx packets:	23220
+	tx retries:	8745
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-55 [-55, -55] dBm
+	signal avg:	-58 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	13.0 MBit/s MCS 1
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2426 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114586528 ms
+=== TIMESTAMP 2026-12-01T17:43:07.550 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	652 ms
+	rx bytes:	7032647
+	rx packets:	74259
+	tx bytes:	2622666392
+	tx packets:	71178
+	tx retries:	11564
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-34, -27] dBm
+	signal avg:	-36 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2863 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724339 ms
+	current time:	1796114587554 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	917 ms
+	rx bytes:	3695170
+	rx packets:	41428
+	tx bytes:	408995353
+	tx packets:	23221
+	tx retries:	8745
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-58 [-58, -58] dBm
+	signal avg:	-58 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2427 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114587554 ms
+=== TIMESTAMP 2026-12-01T17:43:08.577 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	1679 ms
+	rx bytes:	7032647
+	rx packets:	74259
+	tx bytes:	2622666392
+	tx packets:	71178
+	tx retries:	11564
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-34, -27] dBm
+	signal avg:	-35 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2865 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114588580 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	1944 ms
+	rx bytes:	3695170
+	rx packets:	41428
+	tx bytes:	408995353
+	tx packets:	23221
+	tx retries:	8745
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-58 [-58, -58] dBm
+	signal avg:	-58 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2429 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114588581 ms
+=== TIMESTAMP 2026-12-01T17:43:09.604 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	2706 ms
+	rx bytes:	7032647
+	rx packets:	74259
+	tx bytes:	2622666392
+	tx packets:	71178
+	tx retries:	11564
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-34, -27] dBm
+	signal avg:	-35 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2866 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114589608 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	2971 ms
+	rx bytes:	3695170
+	rx packets:	41428
+	tx bytes:	408995353
+	tx packets:	23221
+	tx retries:	8745
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-58 [-58, -58] dBm
+	signal avg:	-58 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2430 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114589608 ms
+=== TIMESTAMP 2026-12-01T17:43:10.630 ===
+Station 38:68:93:37:85:ed (on wlp0s20f3)
+	inactive time:	3733 ms
+	rx bytes:	7032647
+	rx packets:	74259
+	tx bytes:	2622666392
+	tx packets:	71178
+	tx retries:	11564
+	tx failed:	49
+	rx drop misc:	1
+	signal:  	-27 [-34, -27] dBm
+	signal avg:	-35 dBm
+	tx bitrate:	130.0 MBit/s MCS 15
+	tx duration:	0 us
+	rx bitrate:	130.0 MBit/s MCS 15
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2867 seconds
+	associated at [boottime]:	26814.302s
+	associated at:	1796111724338 ms
+	current time:	1796114590634 ms
+Station 10:63:c8:c1:5a:81 (on wlp0s20f3)
+	inactive time:	3998 ms
+	rx bytes:	3695170
+	rx packets:	41428
+	tx bytes:	408995353
+	tx packets:	23221
+	tx retries:	8745
+	tx failed:	45
+	rx drop misc:	0
+	signal:  	-58 [-58, -58] dBm
+	signal avg:	-58 dBm
+	tx bitrate:	26.0 MBit/s MCS 3
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	short
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	DTIM period:	2
+	beacon interval:100
+	short slot time:yes
+	connected time:	2431 seconds
+	associated at [boottime]:	27250.265s
+	associated at:	1796112160302 ms
+	current time:	1796114590634 ms

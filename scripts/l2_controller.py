@@ -6,15 +6,18 @@ Every second (one "tick"):
   2. estimate the airtime each station used since the previous tick (PDF definition):
          airtime_i = delta_tx_bytes_i * 8 / tx_bitrate_i
   3. smooth the bitrate with an EWMA and set each station's HTB cap in proportion to its bitrate:
-         cap_i = max(FLOOR, SHARE * EFF_i * ewma_bitrate_i)          SHARE = 1/2 for two stations
-     EFF_i = throughput alone / bitrate alone, measured in L-1 (printed by analysis/week1.py).
-     EFF_i * bitrate_i is what station i reaches with the whole channel, so a cap of
-     SHARE * EFF_i * bitrate_i lets it use at most SHARE of the airtime.
+         cap_i = max(FLOOR, SHARE * EFF * ewma_bitrate_i)            SHARE = 1/2 for two stations
+     EFF is the same for A and B (default 0.536 = A's throughput alone / bitrate alone in L-1), so
+     cap_A / cap_B = bitrate_A / bitrate_B exactly. When both stations run at their caps, the estimated
+     airtime (step 2) is then split 50/50. (Per-station values from L-1, A 0.536 / B 0.360, would aim
+     B at only ~40 % airtime; they can still be given with --eff-a / --eff-b.)
   4. append one CSV row: inputs, estimated airtime, and the caps that were set (the decision).
+HTB classes use burst/cburst = BURST (128 KB). The AP sends GSO packets of up to ~66 KB; with tc's default
+burst (~1.6 KB) a class cannot save tokens over short idle gaps and ran at only ~60 % of its cap.
 
 Usage:
     sudo python3 scripts/l2_controller.py logs/<session>/controller_log.csv
-    options: --eff-a 0.536 --eff-b 0.360 --alpha 0.3 --floor 5 --share 0.5 --if wlp0s20f3
+    options: --eff-a 0.536 --eff-b 0.536 --alpha 0.3 --floor 5 --share 0.5 --if wlp0s20f3
 Stop with Ctrl-C or SIGTERM: the HTB qdisc is removed and the interface returns to noqueue.
 """
 import argparse
@@ -28,6 +31,7 @@ import time
 
 BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 CONFIG_FILE = os.path.join(BASE_DIR, "config", "general.conf")
+BURST = "128k"   # HTB burst/cburst: must hold at least one GSO packet (up to ~66 KB)
 
 
 def load_config(path):
@@ -50,9 +54,11 @@ def setup_htb(dev, ip_a, ip_b):
     """Root HTB: 1:10 = traffic to A, 1:20 = traffic to B, 1:30 = everything else (uncapped)."""
     tc("qdisc", "del", "dev", dev, "root", check=False)
     tc("qdisc", "add", "dev", dev, "root", "handle", "1:", "htb", "default", "30")
-    tc("class", "add", "dev", dev, "parent", "1:", "classid", "1:1", "htb", "rate", "1000mbit")
+    tc("class", "add", "dev", dev, "parent", "1:", "classid", "1:1", "htb", "rate", "1000mbit",
+       "burst", BURST, "cburst", BURST)
     for cid in ("1:10", "1:20", "1:30"):
-        tc("class", "add", "dev", dev, "parent", "1:1", "classid", cid, "htb", "rate", "500mbit", "ceil", "500mbit")
+        tc("class", "add", "dev", dev, "parent", "1:1", "classid", cid, "htb", "rate", "500mbit", "ceil", "500mbit",
+           "burst", BURST, "cburst", BURST)
     for ip, cid in ((ip_a, "1:10"), (ip_b, "1:20")):
         tc("filter", "add", "dev", dev, "protocol", "ip", "parent", "1:0", "prio", "1",
            "u32", "match", "ip", "dst", f"{ip}/32", "flowid", cid)
@@ -60,7 +66,7 @@ def setup_htb(dev, ip_a, ip_b):
 
 def set_cap(dev, classid, mbps):
     tc("class", "change", "dev", dev, "parent", "1:1", "classid", classid,
-       "htb", "rate", f"{mbps:.2f}mbit", "ceil", f"{mbps:.2f}mbit")
+       "htb", "rate", f"{mbps:.2f}mbit", "ceil", f"{mbps:.2f}mbit", "burst", BURST, "cburst", BURST)
 
 
 def read_stations(dev):
@@ -87,8 +93,8 @@ def main():
     ap = argparse.ArgumentParser(description="L-2 airtime-fairness controller")
     ap.add_argument("log", nargs="?", default="controller_log.csv", help="CSV log (put it in the session folder)")
     ap.add_argument("--if", dest="dev", default=conf.get("WLAN_IF", "wlp0s20f3"))
-    ap.add_argument("--eff-a", type=float, default=0.536, help="A: throughput alone / bitrate alone (L-1)")
-    ap.add_argument("--eff-b", type=float, default=0.360, help="B: throughput alone / bitrate alone (L-1)")
+    ap.add_argument("--eff-a", type=float, default=0.536, help="A: efficiency factor (keep equal to B's)")
+    ap.add_argument("--eff-b", type=float, default=0.536, help="B: efficiency factor (equal to A's -> caps proportional to bitrate)")
     ap.add_argument("--alpha", type=float, default=0.3, help="EWMA weight of the newest bitrate sample")
     ap.add_argument("--floor", type=float, default=5.0, help="minimum cap in Mbit/s, so no station stalls")
     ap.add_argument("--share", type=float, default=0.5, help="airtime share per station (1/N)")
@@ -102,7 +108,7 @@ def main():
         "B": dict(mac=conf.get("CLIENT_B_MAC", "10:63:c8:c1:5a:81").lower(), ip=conf.get("CLIENT_B_IP", "192.168.50.12"),
                   cls="1:20", eff=args.eff_b, ewma=None, cap=None),
     }
-    params = (f"l2_controller dev={args.dev} alpha={args.alpha} floor={args.floor} share={args.share} "
+    params = (f"l2_controller dev={args.dev} alpha={args.alpha} floor={args.floor} share={args.share} burst={BURST} "
               f"eff_A={args.eff_a} eff_B={args.eff_b} A={st['A']['mac']}/{st['A']['ip']} B={st['B']['mac']}/{st['B']['ip']} "
               f"started={time.strftime('%Y-%m-%dT%H:%M:%S')}")
 

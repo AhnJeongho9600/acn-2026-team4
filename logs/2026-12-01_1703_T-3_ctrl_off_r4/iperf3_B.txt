@@ -1,0 +1,51 @@
+Connecting to host 192.168.50.1, port 5202
+Reverse mode, remote host 192.168.50.1 is sending
+[  5] local 192.168.50.12 port 55788 connected to 192.168.50.1 port 5202
+[ ID] Interval           Transfer     Bitrate
+[  5]   0.00-1.99   sec   128 KBytes   527 Kbits/sec                  
+[  5]   1.99-2.94   sec   128 KBytes  1.11 Mbits/sec                  
+[  5]   2.94-4.12   sec   128 KBytes   888 Kbits/sec                  
+[  5]   4.12-5.55   sec   128 KBytes   734 Kbits/sec                  
+[  5]   5.55-7.24   sec   128 KBytes   620 Kbits/sec                  
+[  5]   7.24-8.01   sec   128 KBytes  1.36 Mbits/sec                  
+[  5]   8.01-10.13  sec   256 KBytes   988 Kbits/sec                  
+[  5]  10.13-11.39  sec   256 KBytes  1.67 Mbits/sec                  
+[  5]  11.39-12.30  sec   128 KBytes  1.15 Mbits/sec                  
+[  5]  12.30-21.79  sec   128 KBytes   111 Kbits/sec                  
+[  5]  21.79-24.31  sec   128 KBytes   416 Kbits/sec                  
+[  5]  24.31-26.13  sec   640 KBytes  2.88 Mbits/sec                  
+[  5]  26.13-27.48  sec   128 KBytes   782 Kbits/sec                  
+[  5]  27.48-34.90  sec   128 KBytes   141 Kbits/sec                  
+[  5]  34.90-36.12  sec   128 KBytes   861 Kbits/sec                  
+[  5]  36.12-37.88  sec   128 KBytes   596 Kbits/sec                  
+[  5]  37.88-38.75  sec   128 KBytes  1.20 Mbits/sec                  
+[  5]  38.75-39.98  sec   128 KBytes   852 Kbits/sec                  
+[  5]  39.98-40.54  sec   128 KBytes  1.87 Mbits/sec                  
+[  5]  40.54-41.78  sec   128 KBytes   842 Kbits/sec                  
+[  5]  41.78-42.55  sec   128 KBytes  1.36 Mbits/sec                  
+[  5]  42.55-44.57  sec   128 KBytes   521 Kbits/sec                  
+[  5]  44.57-47.91  sec   128 KBytes   314 Kbits/sec                  
+[  5]  47.91-50.29  sec   128 KBytes   440 Kbits/sec                  
+[  5]  50.29-51.01  sec   128 KBytes  1.46 Mbits/sec                  
+[  5]  51.01-52.18  sec   256 KBytes  1.79 Mbits/sec                  
+[  5]  52.18-53.05  sec   256 KBytes  2.41 Mbits/sec                  
+[  5]  53.05-54.66  sec   384 KBytes  1.95 Mbits/sec                  
+[  5]  54.66-55.19  sec   256 KBytes  3.98 Mbits/sec                  
+[  5]  55.19-56.12  sec   256 KBytes  2.25 Mbits/sec                  
+[  5]  56.12-57.50  sec   384 KBytes  2.28 Mbits/sec                  
+[  5]  57.50-58.44  sec   128 KBytes  1.12 Mbits/sec                  
+[  5]  58.44-59.25  sec   128 KBytes  1.29 Mbits/sec                  
+[  5]  59.25-61.84  sec   128 KBytes   406 Kbits/sec                  
+[  5]  61.84-64.14  sec   128 KBytes   454 Kbits/sec                  
+[  5]  64.14-65.31  sec   128 KBytes   902 Kbits/sec                  
+[  5]  65.31-66.06  sec   128 KBytes  1.40 Mbits/sec                  
+[  5]  66.06-67.38  sec   512 KBytes  3.16 Mbits/sec                  
+[  5]  67.38-68.14  sec   256 KBytes  2.75 Mbits/sec                  
+[  5]  68.14-69.23  sec   128 KBytes   966 Kbits/sec                  
+[  5]  69.23-70.24  sec   384 KBytes  3.10 Mbits/sec                  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-72.31  sec  10.7 MBytes  1.24 Mbits/sec   43             sender
+[  5]   0.00-70.24  sec  7.62 MBytes   911 Kbits/sec                  receiver
+
+iperf Done.
