@@ -559,7 +559,30 @@ def main():
     ap = argparse.ArgumentParser(description="Compute Week-2 results from raw logs.")
     ap.add_argument("--logs", default="logs", help="Path to logs/ directory (default: logs)")
     ap.add_argument("--t3", metavar="DIR", help="Analyze a single T-3 session folder")
+    ap.add_argument("--x1", metavar="DIR", help="Analyze one X-1 session, or a logs directory containing the full comparison")
+    ap.add_argument("--x2", metavar="DIR", help="Analyze the full X-2 30-minute session")
+    ap.add_argument("--baselines", metavar="CSV", help="X-2 position,folder baseline mapping")
+    ap.add_argument("--output", metavar="DIR", help="Directory for cross-layer CSV/JSON/plots")
+    ap.add_argument("--plot", action="store_true", help="Also plot X-1/X-2 results (requires matplotlib)")
     args = ap.parse_args()
+
+    # The existing N-1/N-2/T-1/T-3 path below is unchanged. Cross-layer analysis
+    # lives separately so its raw-data validation does not alter earlier results.
+    if sum(bool(v) for v in (args.t3, args.x1, args.x2)) > 1:
+        ap.error("choose only one of --t3, --x1, or --x2")
+    if args.x1 or args.x2:
+        import crosslayer
+        out = args.output or os.path.join(os.path.dirname(__file__), "out", "X-1" if args.x1 else "X-2")
+        try:
+            if args.x1:
+                crosslayer.analyze_x1(args.x1, out, args.plot)
+            else:
+                if not args.baselines:
+                    ap.error("--x2 requires --baselines CSV")
+                crosslayer.analyze_x2(args.x2, args.baselines, out, args.plot)
+        except (ValueError, KeyError, OSError) as exc:
+            ap.error(str(exc))
+        return
 
     if args.t3:
         r = analyze_t3_session(args.t3)
