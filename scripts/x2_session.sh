@@ -4,6 +4,9 @@
 #        sudo ./scripts/x2_session.sh --baseline <position_id> <rep> [duration_s=90]
 # Client commands use iperf_fetch.sh; copy the text logs into the AP folder.
 # Record actual arrivals using date on the AP, as printed by each reminder.
+# positions.txt lists visits: P1, P2, P1, P2, P1, P2 (one entry per line).
+# Measure each distinct position for three separate baseline runs before comparison.
+# Analysis: python3 analysis/week2.py --x2 DIR --baselines logs/baselines.csv --plot
 set -e
 BASE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 [ -f "$BASE_DIR/config/general.conf" ] && source "$BASE_DIR/config/general.conf"
@@ -11,17 +14,21 @@ WLAN_IF=${WLAN_IF:-wlp0s20f3}; AP_IP=${AP_IP:-192.168.50.1}; ITEM=X-2
 source "$BASE_DIR/scripts/x_session_common.sh"
 MODE=longrun; REP=1; POSITION=""; POSITIONS=()
 if [ "${1:-}" = --baseline ]; then
+  # Log for 90 ticks; clients run for 75 s to cover a common 60 s window.
+  # The start timeout is 15 s; README asks for 10 s to leave startup margin.
   MODE=baseline; POSITION=${2:-}; REP=${3:-}; DUR=${4:-90}; CLIENT_DUR=75; WINDOW=60; START_TIMEOUT=15
   [[ "$POSITION" =~ ^[A-Za-z0-9_.-]+$ && "$REP" =~ ^[1-9][0-9]*$ && "$DUR" =~ ^[0-9]+$ ]] && (( DUR >= 90 )) || {
     echo "Usage: $0 --baseline <position_id> <rep> [duration>=90]"; exit 1;
   }
   POSITIONS=("$POSITION")
 else
+  # Client/runtime margins cover setup delay; the analyzed window is exactly 1800 s.
   DUR=${1:-1860}; FILE=${2:-"$BASE_DIR/positions.txt"}; CLIENT_DUR=1830; WINDOW=1800; START_TIMEOUT=25
   [[ "$DUR" =~ ^[0-9]+$ ]] && (( DUR >= 1860 )) || { echo "Duration must be >=1860"; exit 1; }
   [ -f "$FILE" ] || { echo "Provide positions.txt with six position IDs, one per line"; exit 1; }
   mapfile -t POSITIONS < <(sed 's/\r$//;/^[[:space:]]*#/d;/^[[:space:]]*$/d' "$FILE")
-  [ "${#POSITIONS[@]}" = 6 ] && [ "$(printf '%s\n' "${POSITIONS[@]}" | sort -u | wc -l)" = 6 ] || { echo "Need six distinct positions"; exit 1; }
+  # Six visits, not six distinct places: P1/P2 may alternate every five minutes.
+  [ "${#POSITIONS[@]}" = 6 ] || { echo "Need six position entries in visit order"; exit 1; }
   for p in "${POSITIONS[@]}"; do [[ "$p" =~ ^[A-Za-z0-9_.-]+$ ]] || { echo "Invalid position ID"; exit 1; }; done
   POSITION=${POSITIONS[0]}
 fi
@@ -34,6 +41,7 @@ else
 fi
 mkdir "$D"
 CTRL_PID=""; LOG_PID=""
+# Stop the session logger/controller and restore the AP's iperf listeners.
 cleanup() {
   status=$?; trap - EXIT INT TERM
   for pid in "$LOG_PID" "$CTRL_PID"; do
@@ -47,6 +55,7 @@ cleanup() {
 }
 trap cleanup EXIT
 trap 'exit 130' INT TERM
+# Both baselines and the long run use the same L-2 controller and client settings.
 tc qdisc del dev "$WLAN_IF" root 2>/dev/null || true
 python3 "$BASE_DIR/scripts/l2_controller.py" "$D/controller_log.csv" > "$D/controller_stdout.txt" 2>&1 &
 CTRL_PID=$!; sleep 2
@@ -72,6 +81,8 @@ while kill -0 "$LOG_PID" 2>/dev/null; do
   x_snapshot
   if [ -z "$T0" ]; then
     if x_both_started; then
+      # Start the common window only after both AP server logs contain traffic.
+      # B must already be at POSITION; later arrivals are recorded manually.
       T0=$(date +%s.%N)
       printf 'start_epoch=%s\nduration_s=%s\n' "$T0" "$WINDOW" > "$D/window.txt"
       printf '%s %s\n' "$T0" "$POSITION" > "$D/moves.txt"
@@ -86,6 +97,7 @@ while kill -0 "$LOG_PID" 2>/dev/null; do
       echo "A client stopped before the common measurement window ended"; exit 1
     fi
     if [ "$MODE" = longrun ] && (( NEXT_MOVE < 6 && ELAPSED >= NEXT_MOVE * 300 )); then
+      # Print the planned move, but never invent an arrival time in moves.txt.
       echo "MOVE B to ${POSITIONS[$NEXT_MOVE]}; after actual arrival, run in another AP terminal:"
       echo "  echo \"\$(date +%s.%N) ${POSITIONS[$NEXT_MOVE]}\" >> \"$D/moves.txt\""
       NEXT_MOVE=$((NEXT_MOVE+1))
@@ -93,6 +105,8 @@ while kill -0 "$LOG_PID" 2>/dev/null; do
   fi
   sleep 1
 done
+# A successful AP run needs the full window and all five actual move records.
+# Offline analysis also checks the copied client logs and the recorded order.
 wait "$LOG_PID"
 [ "$FINISHED" = 1 ] || { echo "Measurement window did not finish"; exit 1; }
 if [ "$MODE" = longrun ]; then

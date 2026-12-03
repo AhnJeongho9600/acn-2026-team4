@@ -3,6 +3,7 @@
 # Usage: sudo ./scripts/measure_a2.sh <ctrl_off|ctrl_on> <rep> [duration_s=900]
 # After START run http_fetch.sh on A and B simultaneously, then copy http_A.txt
 # and http_B.txt into the printed folder. No concurrent iperf3 traffic for A-2.
+# Analysis: python3 analysis/week3.py --a2 logs/<session_folder>
 set -e
 BASE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 [ -f "$BASE_DIR/config/general.conf" ] && source "$BASE_DIR/config/general.conf"
@@ -13,6 +14,7 @@ if [[ "$MODE" != ctrl_off && "$MODE" != ctrl_on ]] ||
   echo "Usage: sudo $0 <ctrl_off|ctrl_on> <rep> [duration>=60]"; exit 1
 fi
 [ "$(id -u)" = 0 ] || { echo "run with sudo"; exit 1; }
+# Verify the normal AP server and all 100 complete files before measuring.
 ss -ltn 'sport = :8080' | grep -q LISTEN || { echo "Start the AP HTTP server first."; exit 1; }
 [ -f /tmp/http_server.log ] || { echo "Missing AP HTTP access log; start the AP normally."; exit 1; }
 for ((i=1; i<=100; i++)); do
@@ -25,6 +27,7 @@ D="$BASE_DIR/logs/$(date +%Y-%m-%d_%H%M%S)_A-2_${MODE}_r${REP}"
 mkdir "$D"
 tc qdisc del dev "$WLAN_IF" root 2>/dev/null || true
 CTRL_PID=""; LOG_PID=""; HTTP_PID=""
+# Stop owned processes and remove the controller's queue on any exit.
 cleanup() {
   status=$?
   trap - EXIT INT TERM
@@ -38,12 +41,14 @@ cleanup() {
 }
 trap cleanup EXIT
 trap 'exit 130' INT TERM
+# Use the same L-2 controller as the previous experiments for the ON condition.
 if [ "$MODE" = ctrl_on ]; then
   python3 "$BASE_DIR/scripts/l2_controller.py" "$D/controller_log.csv" > "$D/controller_stdout.txt" 2>&1 &
   CTRL_PID=$!
   sleep 2
   kill -0 "$CTRL_PID" 2>/dev/null || { cat "$D/controller_stdout.txt"; exit 1; }
 fi
+# AP access times let analysis check simultaneous starts and session boundaries.
 tail -n 0 -F /tmp/http_server.log > "$D/http_server.log" &
 HTTP_PID=$!
 bash "$BASE_DIR/scripts/logger.sh" "$D" "$DUR" &
@@ -59,6 +64,8 @@ echo "   A: bash scripts/http_fetch.sh 100 $AP_IP:8080 | tee http_A.txt"
 echo "   B: bash scripts/http_fetch.sh 100 $AP_IP:8080 | tee http_B.txt"
 echo " Logging for $DUR s; both downloads must finish BEFORE the AP session ends."
 echo "=================================================================="
+# Keep this condition active for the fixed logging duration; allow enough time
+# for both clients' 100 downloads. p95 is computed later from client curl times.
 while kill -0 "$LOG_PID" 2>/dev/null; do
   if [ -n "$CTRL_PID" ]; then kill -0 "$CTRL_PID" 2>/dev/null || { echo "Controller stopped unexpectedly."; exit 1; }; fi
   kill -0 "$HTTP_PID" 2>/dev/null || { echo "HTTP log capture stopped."; exit 1; }

@@ -12,10 +12,12 @@ MODE=${1:-}; INPUT=${2:-}; SERVER=${3:-192.168.50.1}; AUTH=${4:-}
   echo "Usage: $0 <hit|miss|disabled|ttl> <domain|domains.txt> [server] [authoritative_ip]"; exit 1;
 }
 command -v dig >/dev/null || { echo "Install dnsutils on Client B (Ubuntu)."; exit 1; }
+# Bind queries to B's AP-facing address so dnsmasq logs can identify this client.
 CLIENT_IP=$(ip -4 route get "$SERVER" | awk '{for(i=1;i<=NF;i++) if($i=="src") {print $(i+1); exit}}')
 [ -n "$CLIENT_IP" ] || { echo "No IPv4 route to the AP."; exit 1; }
 DOMAINS=()
 if [ "$MODE" = miss ]; then
+  # Normalize names and require 100 distinct entries; real answers are checked below.
   [ -f "$INPUT" ] || { echo "Provide 100 distinct real domains, one per line."; exit 1; }
   mapfile -t DOMAINS < <(sed 's/\r$//;s/[[:space:]]*#.*//;s/^[[:space:]]*//;s/[[:space:]]*$//;/^$/d' "$INPUT" | head -100 | tr '[:upper:]' '[:lower:]' | sed 's/\.$//')
   [ "${#DOMAINS[@]}" = 100 ] && [ "$(printf '%s\n' "${DOMAINS[@]}" | sort -u | wc -l)" = 100 ] || {
@@ -28,6 +30,7 @@ for domain in "${DOMAINS[@]}"; do
   [[ "$domain" =~ ^[a-zA-Z0-9][a-zA-Z0-9.-]*\.[a-zA-Z0-9.-]+\.?$ ]] || { echo "Invalid domain: $domain"; exit 1; }
 done
 echo "# condition=$MODE client_ip=$CLIENT_IP server=$SERVER count=100"
+# Retain each full dig reply; reject failed/no-A replies and non-authoritative TTL references.
 query() {
   local label=$1 domain=$2 server=$3 flags=${4:-} answer status
   echo "# BEGIN $label domain=$domain epoch=$(date +%s.%N)"
@@ -42,13 +45,16 @@ query() {
     echo "# ERROR: the server did not return an authoritative answer (aa)."; exit 1
   fi
 }
+# Read the authoritative TTL directly, without requesting recursive resolution.
 if [ "$MODE" = ttl ]; then
   [ -n "$AUTH" ] || { echo "Provide the actual authoritative server IP."; exit 1; }
   query authority "${DOMAINS[0]}" "$AUTH" +norecurse
 fi
+# Fill the AP cache once; this warmup is excluded from the 100 timing samples.
 if [[ "$MODE" = hit || "$MODE" = ttl ]]; then
   query warmup "${DOMAINS[0]}" "$SERVER"
 fi
+# Spacing keeps the measurement over 60 s; use dig's Query time, not shell time.
 echo "# measurement_start=$(date +%s.%N)"
 for ((i=0; i<100; i++)); do
   query "$((i+1))" "${DOMAINS[$i]}" "$SERVER"

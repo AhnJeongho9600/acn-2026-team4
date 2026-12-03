@@ -10,7 +10,9 @@
 #
 # Compute the 95th percentile only from complete, successful runs.
 # A-2 analysis: python3 analysis/week3.py --a2 logs/<session_folder>
-# For X-1, use crosslayer_client.py to also retain AP-clock timing for analysis/week2.py.
+# X-1 analysis: python3 analysis/week2.py --x1 logs/<session_folder>
+# Save stdout as http_A.txt or http_B.txt and copy it to the AP session folder.
+# X-1 uses the AP's HTTP access log to check timing against the active session.
 COUNT=${1:-100}
 SERVER=${2:-192.168.50.1:8080}
 # Match the default file size in scripts/http_segments.sh (2 MiB).
@@ -20,6 +22,7 @@ echo "# http_fetch: $COUNT segments from http://$SERVER/segments/"
 echo "# seg_num completion_ms"
 echo "# started_epoch=$(date +%s.%N)"
 
+# Start the next request only after the previous file has finished downloading.
 for ((i=1; i<=COUNT; i++)); do
   URL="http://$SERVER/segments/seg_$(printf '%03d' $i).bin"
   # curl's time_total ends after the response body arrives; exclude shell startup.

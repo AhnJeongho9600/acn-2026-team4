@@ -12,13 +12,16 @@ if [[ "$ROLE" != A && "$ROLE" != B ]] || ! [[ "$DUR" =~ ^[0-9]+$ ]] || (( DUR < 
   echo "Usage: $0 <A|B> [duration>=60] [server]"; exit 1
 fi
 command -v iperf3 >/dev/null || { echo "iperf3 must be on PATH"; exit 1; }
+# Separate ports allow A and B to download concurrently from two AP servers.
 PORT=5201; [ "$ROLE" != B ] || PORT=5202
+# Attach the local capture time without changing the original iperf/ping line.
 stamp() {
   while IFS= read -r line || [ -n "$line" ]; do
     printf '# epoch=%s\n%s\n' "$(date +%s.%N)" "$line"
   done
 }
 PING_PID=""; PING_LOG_PID=""
+# Stop ping and drain its timestamp writer before marking the client run complete.
 cleanup() {
   if [ -n "$PING_PID" ]; then
     kill -TERM "$PING_PID" 2>/dev/null || true
@@ -32,6 +35,7 @@ trap 'echo "# ERROR: interrupted"; exit 130' INT TERM
 echo "# role=$ROLE duration=$DUR server=$SERVER"
 echo "# started_epoch=$(date +%s.%N)"
 if [ "$ROLE" = A ]; then
+  # Save loaded RTT samples separately; native Windows and Linux ping flags differ.
   exec 3> >(stamp > ping_A.txt)
   PING_LOG_PID=$!
   case "$(uname -s)" in
@@ -41,6 +45,8 @@ if [ "$ROLE" = A ]; then
   PING_PID=$!
   exec 3>&-
 fi
+# -R receives from the AP; -i 1 and --forceflush provide prompt one-second output.
+# pipefail keeps an iperf error from being hidden by a successful timestamp writer.
 if iperf3 -c "$SERVER" -p "$PORT" -R -t "$DUR" -i 1 --forceflush 2>&1 | stamp; then
   cleanup
   echo "# ended_epoch=$(date +%s.%N)"

@@ -14,6 +14,7 @@ if [[ ! "$MODE" =~ ^(hit|miss|disabled|ttl)$ ]] ||
   echo "Usage: sudo $0 <hit|miss|disabled|ttl> <rep> [duration>=120] [min_ttl=1..3600]"; exit 1
 fi
 [ "$(id -u)" = 0 ] || { echo "run with sudo"; exit 1; }
+# Identify the dnsmasq instance created by config/start_ap.sh before replacing it.
 RUNTIME=/tmp/dnsmasq_ap.conf
 PIDFILE=/tmp/dnsmasq_ap.pid
 [ -f "$RUNTIME" ] && [ -f "$PIDFILE" ] || { echo "Start the AP first."; exit 1; }
@@ -30,12 +31,15 @@ cp "$RUNTIME" "$D/dnsmasq_original.conf"
 # Keep DHCP, fixed IPs and upstream DNS unchanged. Only this session's copy
 # changes; restore the original daemon on normal completion or interruption.
 grep -vE '^[[:space:]]*(cache-size|min-cache-ttl|log-facility|log-queries)(=|[[:space:]]*$)' "$RUNTIME" > "$D/dnsmasq_test.conf"
+# hit/miss use normal caching; disabled forwards every query without caching.
+# Extra query logging identifies the client and cache/forwarding result per query.
 SIZE=1000; [ "$MODE" != disabled ] || SIZE=0
 printf 'cache-size=%s\nlog-queries=extra\nlog-facility=-\n' "$SIZE" >> "$D/dnsmasq_test.conf"
 [ "$MODE" != ttl ] || echo "min-cache-ttl=$MIN_TTL" >> "$D/dnsmasq_test.conf"
 dnsmasq --test -C "$D/dnsmasq_test.conf"
 printf 'item=A-1\ncondition=%s\nrep=%s\nmin_ttl=%s\n' "$MODE" "$REP" "$MIN_TTL" > "$D/session.txt"
 DNS_PID=""; LOG_PID=""; RESTORE=0
+# Restore the saved AP DNS service on success, error or interruption.
 cleanup() {
   status=$?
   trap - EXIT INT TERM
@@ -54,6 +58,7 @@ cleanup() {
 }
 trap cleanup EXIT
 trap 'exit 130' INT TERM
+# Start each condition with a fresh cache and retain the test daemon's query log.
 kill -TERM "$OLD_PID"
 RESTORE=1
 for ((i=0; i<50; i++)); do
@@ -80,6 +85,7 @@ else
 fi
 echo " Logging for $DUR seconds; Ctrl-C aborts. Keep this session running."
 echo "=================================================================="
+# B must complete its queries while this DNS configuration and logger are active.
 while kill -0 "$LOG_PID" 2>/dev/null; do
   kill -0 "$DNS_PID" 2>/dev/null || { echo "dnsmasq stopped unexpectedly"; exit 1; }
   sleep 1

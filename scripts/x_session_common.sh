@@ -1,16 +1,21 @@
 #!/bin/bash
 # Shared AP-only helpers for x1_session.sh / x2_session.sh.
-# Uses existing iperf3 servers, raw text files and the original logger/controller.
+# Temporarily replaces the AP's iperf3 listeners to retain timestamped raw output.
+# Restores the listeners at cleanup; session scripts use the original logger/controller.
 # Called with D, WLAN_IF, CLIENT_A_IP and CLIENT_B_IP set by the session script.
 SERVER_PIDS=(); READER_PIDS=(); SERVER_DONE=(); RESTORE_PORTS=(); SERVER_PIPES=()
 HTTP_PID=""
 
+# Prefix each original output line with the AP's receive time (Unix seconds).
+# These are output-capture timestamps, not packet-capture timestamps.
 x_stamp() {
   while IFS= read -r line || [ -n "$line" ]; do
     printf '# epoch=%s\n%s\n' "$(date +%s.%N)" "$line"
   done
 }
 
+# Run one foreground test server per client: A on 5201, B on 5202.
+# Named pipes let x_stamp record output while SERVER_PIDS tracks actual servers.
 x_start_servers() {
   local port role existing pid pipe
   for role in A B; do
@@ -40,6 +45,7 @@ x_start_servers() {
   for pid in "${SERVER_PIDS[@]}"; do kill -0 "$pid" || return 1; done
 }
 
+# Remember successful server exits; a failed test aborts the AP session.
 x_check_servers() {
   local i
   for i in 0 1; do
@@ -50,6 +56,7 @@ x_check_servers() {
   done
 }
 
+# A connection message alone is insufficient: require interval data from both.
 x_both_started() {
   local role
   for role in A B; do
@@ -57,6 +64,7 @@ x_both_started() {
   done
 }
 
+# Verify the existing 100 x 2 MiB files, then retain only this session's requests.
 x_http_log() {
   local i f
   ss -ltn 'sport = :8080' | grep -q LISTEN || { echo "Start the AP HTTP server first"; return 1; }
@@ -72,6 +80,8 @@ x_http_log() {
   sleep 1
 }
 
+# Check the active queue layout and retain qdisc, AP-wide IP/TCP and socket logs.
+# X-2 analysis uses their AP timestamps to inspect low-throughput intervals.
 x_snapshot() {
   local ts q root_expected leaf_expected upstream_expected handle
   ts=$(date +%s.%N)
@@ -100,6 +110,7 @@ x_snapshot() {
   { printf '=== EPOCH %s ===\n' "$ts"; ss -tin state established; } >> "$D/tcp_state.txt"
 }
 
+# Stop owned processes, drain timestamp readers and restore replaced listeners.
 x_stop_servers() {
   local pid port pipe i
   for i in "${!SERVER_PIDS[@]}"; do

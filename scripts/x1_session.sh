@@ -5,6 +5,7 @@
 # After START run iperf_fetch.sh on A/B together; then run http_fetch.sh on both.
 # Copy iperf3_A.txt, iperf3_B.txt, ping_A.txt, http_A.txt and http_B.txt to D.
 # Choose enough time for both phases (e.g. 900). No Python client or upload API.
+# Afterwards: python3 analysis/week2.py --x1 logs/<session_folder>
 set -e
 BASE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 [ -f "$BASE_DIR/config/general.conf" ] && source "$BASE_DIR/config/general.conf"
@@ -18,10 +19,12 @@ if [[ ! "$CTRL" =~ ^ctrl_(off|on)$ || ! "$QDISC" =~ ^(pfifo_fast|fq_codel)$ || !
 fi
 [ "$(id -u)" = 0 ] || { echo "run with sudo"; exit 1; }
 [ -n "${CLIENT_A_IP:-}" ] && [ -n "${CLIENT_B_IP:-}" ] || { echo "Set A/B IPs in general.conf"; exit 1; }
+# Keep one raw-log folder per condition/repetition.
 D="$BASE_DIR/logs/$(date +%Y-%m-%d_%H%M%S)_X-1_${CTRL}_${QDISC}_${PLACEMENT}_r${REP}"
 mkdir "$D"
 x1_preflight "$WLAN_IF" "$IFB_IF"
 CTRL_PID=""; LOG_PID=""
+# Remove IFB redirection before stopping HTB; restore the usual iperf listeners.
 cleanup() {
   status=$?; trap - EXIT INT TERM
   if [ -n "$LOG_PID" ]; then kill -TERM "$LOG_PID" 2>/dev/null || true; wait "$LOG_PID" 2>/dev/null || true; fi
@@ -43,11 +46,13 @@ if [ "$CTRL" = ctrl_on ]; then
   CTRL_PID=$!; sleep 2
   kill -0 "$CTRL_PID" || { cat "$D/controller_stdout.txt"; exit 1; }
 fi
+# Apply the chosen placement, then start AP-side traffic logs and the logger.
 x1_install_queues "$WLAN_IF" "$IFB_IF" "$CTRL" "$QDISC" "$PLACEMENT"
 x_start_servers
 x_http_log
 bash "$BASE_DIR/scripts/logger.sh" "$D" "$DUR" &
 LOG_PID=$!
+# Record configuration and AP time bounds for the offline validity checks.
 printf 'item=X-1\ncondition=%s_%s_%s\nctrl=%s\nqdisc=%s\nplacement=%s\nrep=%s\nclient_A_ip=%s\nclient_B_ip=%s\nutc_offset=%s\ntopology=ifb-egress-v1\nstarted_epoch=%s\n' \
   "$CTRL" "$QDISC" "$PLACEMENT" "$CTRL" "$QDISC" "$PLACEMENT" "$REP" "$CLIENT_A_IP" "$CLIENT_B_IP" "$(date +%z)" "$(date +%s.%N)" > "$D/session.txt"
 x_snapshot
@@ -60,6 +65,8 @@ echo " After BOTH finish, start http_fetch.sh together; keep this AP session act
 echo "   A/B: bash scripts/http_fetch.sh 100 $AP_IP:8080 | tee http_A.txt (or http_B.txt)"
 echo " Logging for $DUR seconds; Ctrl-C aborts."
 echo "=================================================================="
+# Keep the same queues/controller active through both the iperf and HTTP phases.
+# The run has a fixed logging duration; analysis rejects downloads outside it.
 while kill -0 "$LOG_PID" 2>/dev/null; do
   if [ -n "$CTRL_PID" ]; then kill -0 "$CTRL_PID" || { echo "Controller failed"; exit 1; }; fi
   kill -0 "$HTTP_PID" || { echo "HTTP log capture failed"; exit 1; }

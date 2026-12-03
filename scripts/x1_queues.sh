@@ -10,11 +10,12 @@
 # sets skb_iif to the IFB. An explicit pass rule for that input device prevents
 # redirecting the returned packet again. No IP address or server changes.
 # Keep this extra hop in control-off/fq-off runs too; do not mix old no-IFB runs
-# into the factorial comparison. See README for the packet path and references.
+# into the factorial comparison. The packet paths above describe controller-ON runs.
 
 X1_IFB_CREATED=0
 X1_CLSACT_CREATED=0
 
+# Refuse an existing IFB/redirect setup so another session's rules stay intact.
 x1_preflight() {
   local dev=$1 ifb=$2
   if ip link show dev "$ifb" >/dev/null 2>&1; then
@@ -28,6 +29,7 @@ x1_preflight() {
   fi
 }
 
+# Select the fq_codel stage; when fq_codel is OFF both stages use pfifo_fast.
 x1_install_queues() {
   local dev=$1 ifb=$2 ctrl=$3 qdisc=$4 placement=$5 leaf=pfifo_fast upstream=pfifo_fast
   if [ "$qdisc" = fq_codel ]; then
@@ -43,6 +45,7 @@ x1_install_queues() {
     tc qdisc replace dev "$dev" root "$leaf"
   fi
 
+  # IFB provides the separate queue stage before the WLAN root qdisc.
   ip link add name "$ifb" type ifb
   X1_IFB_CREATED=1
   ip link set dev "$ifb" mtu "$(cat "/sys/class/net/$dev/mtu")" up
