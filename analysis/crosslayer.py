@@ -17,23 +17,32 @@ import statistics as st
 
 from week3 import metadata, read, table, analyze_a2, access_requests
 
+# Inputs: session.txt, AP/client iperf logs, ping_A.txt and original AP logger files.
+# X-1 also uses HTTP client/access logs and IFB counters; X-2 uses window.txt,
+# moves.txt, positions.txt, per-layer snapshots and a position-to-baseline CSV.
+# Outputs: per-run/comparison CSVs, timing/result JSON and optional PNG plots.
+# Throughput is Mbit/s; RTT/HTTP times are ms; timestamps/durations are seconds.
 INTERVAL=re.compile(r'\[\s*\d+\]\s+(\d+\.\d+)\s*-\s*(\d+\.\d+)\s+sec\s+\S+\s+\S+\s+([\d.]+)\s+([KMG]?bits/sec)')
 METRICS=('aggregate_mbps','loaded_rtt_ms','http_A_p95_ms','http_B_p95_ms')
 
 
 def fields(path):
+    """Read key=value session/window metadata as strings."""
     return dict(s.split('=',1) for s in read(path).splitlines() if '=' in s)
 
 
 def write_json(path,data):
+    """Save structured results; reject NaN/Infinity instead of hiding invalid values."""
     Path(path).write_text(json.dumps(data,indent=2,allow_nan=False)+'\n',encoding='utf-8')
 
 
 def mv(values):
+    """Count, mean and sample variance (n-1) of repeated-run values."""
     return dict(n=len(values),mean=st.mean(values),variance=st.variance(values) if len(values)>1 else None)
 
 
 def stamped(path):
+    """Return (capture epoch, original line, filename:line) from a stamped text log."""
     stamp=None; result=[]
     for n,line in enumerate(read(path).splitlines(),1):
         if line.startswith('# epoch='):
@@ -44,6 +53,7 @@ def stamped(path):
 
 
 def interval_log(path,client=False):
+    """Parse iperf interval rates in Mbit/s; return rows, estimated start and output lag."""
     raw=read(path)
     if client and ('# COMPLETE' not in raw or '# ERROR' in raw):
         raise ValueError(f'{path}: client iperf run did not complete')
@@ -60,6 +70,8 @@ def interval_log(path,client=False):
     if not rows: raise ValueError(f'{path}: no timestamped interval output')
     if any(y['epoch']<x['epoch']-.1 for x,y in zip(rows,rows[1:])):
         raise ValueError(f'{path}: clock moved backwards')
+    # Estimate the start from the least-delayed output line: capture time - interval end.
+    # Residuals detect buffering/clock jumps; they do not measure packet delay.
     origin=min(r['epoch']-r['b'] for r in rows)
     residuals=[r['epoch']-(origin+r['b']) for r in rows]
     if max(residuals)>3:
@@ -68,6 +80,7 @@ def interval_log(path,client=False):
 
 
 def flow(folder,role):
+    """Align one client's received rates to AP time; return intervals and timing limits."""
     folder=Path(folder)
     client,client_origin,client_lag=interval_log(folder/f'iperf3_{role}.txt',True)
     server,ap_origin,server_lag=interval_log(folder/f'iperf_server_{role}.txt')
@@ -81,10 +94,12 @@ def flow(folder,role):
 
 
 def rate(rows,start,end):
+    """Mean Mbit/s = sum(interval rate * overlap seconds) / requested duration."""
     cursor=start; total=0.0
     for r in rows:
         lo=max(cursor,r['start']); hi=min(end,r['end'])
         if hi<=lo: continue
+        # Allow small interval-rounding gaps, but never fill missing seconds with zero.
         if lo-cursor>.025: raise ValueError(f'Missing throughput samples around epoch {cursor}')
         total+=(hi-lo)*r['mbps']; cursor=hi
         if cursor>=end-1e-6: break
@@ -93,6 +108,7 @@ def rate(rows,start,end):
 
 
 def bins(a,b,start,seconds):
+    """One row per AP-clock second: A rate, B rate and their sum, all in Mbit/s."""
     result=[]
     for i in range(seconds):
         x=rate(a,start+i,start+i+1); y=rate(b,start+i,start+i+1)
@@ -101,6 +117,7 @@ def bins(a,b,start,seconds):
 
 
 def x1_session(folder,output):
+    """Validate one X-1 run and save aggregate rate, loaded RTT and A/B HTTP p95."""
     folder=Path(folder); output=Path(output); output.mkdir(parents=True,exist_ok=True)
     meta=metadata(folder,'X-1')
     if meta.get('topology')!='ifb-egress-v1': raise ValueError('X-1 requires the same IFB hop in every condition')
@@ -108,6 +125,7 @@ def x1_session(folder,output):
     if len(counters)<2 or max(counters)-min(counters)<1048576:
         raise ValueError('IFB counters do not confirm that measurement traffic used the queue path')
     a,qa=flow(folder,'A'); b,qb=flow(folder,'B')
+    # Only the overlapping A+B interval represents concurrent download.
     start=max(a[0]['start'],b[0]['start']); end=min(a[-1]['end'],b[-1]['end'])
     if end-start<60: raise ValueError('X-1 requires at least 60 seconds of concurrent throughput')
     if start<float(meta['started_epoch'])-1 or end>float(meta['ended_epoch']):
@@ -116,6 +134,7 @@ def x1_session(folder,output):
     for epoch,line,_ in stamped(folder/'ping_A.txt'):
         m=re.search(r'([=<])\s*([\d.]+)\s*ms\b',line,re.I) if 'ttl' in line.lower() else None
         if m and start<=epoch+qa['client_to_ap_offset_s']<=end:
+            # Native Windows '<1 ms' is approximated as 0.5 ms, not an exact sample.
             ping.append(.5 if m[1]=='<' and float(m[2])==1 else float(m[2]))
     if not ping: raise ValueError('No loaded RTT samples in the concurrent throughput window')
     _,http=analyze_a2(folder,output/'http',item='X-1')
@@ -134,9 +153,11 @@ def x1_session(folder,output):
 
 
 def analyze_x1(path,output,plot=False):
+    """Analyze one run or all 2 placements x 4 conditions, with >=3 runs per condition."""
     path=Path(path); output=Path(output); output.mkdir(parents=True,exist_ok=True)
     if (path/'session.txt').exists():
         result=x1_session(path,output); print(result); return result
+    # A later run replaces the same condition/rep; failed latest runs are not skipped.
     latest={}
     for p in sorted(path.iterdir()):
         if p.is_dir() and '_X-1_' in p.name and (p/'session.txt').exists():
@@ -157,6 +178,8 @@ def analyze_x1(path,output,plot=False):
             y10=groups[(placement,'ctrl_on','pfifo_fast',metric)]
             y01=groups[(placement,'ctrl_off','fq_codel',metric)]
             y11=groups[(placement,'ctrl_on','fq_codel',metric)]
+            # Interaction = joint change - controller-only change - fq-only change.
+            # Zero means additive effects; interpret the sign in the metric's own units.
             interactions.append(dict(placement=placement,metric=metric,controller_effect=y10-y00,
                                      fq_effect=y01-y00,joint_effect=y11-y00,interaction=y11-y10-y01+y00))
     table(output/'x1_runs.csv',runs); table(output/'x1_summary.csv',summary); table(output/'x1_interactions.csv',interactions)
@@ -176,6 +199,7 @@ def analyze_x1(path,output,plot=False):
 
 
 def blocks(path):
+    """Parse AP epoch-delimited snapshots and retain raw-log line references."""
     result=[]; current=None
     for n,line in enumerate(read(path).splitlines(),1):
         if line.startswith('=== EPOCH '):
@@ -185,6 +209,7 @@ def blocks(path):
 
 
 def station_points(folder,meta):
+    """Per-MAC signal (dBm), bitrate (Mbit/s), retry/failure counts on the AP clock."""
     result=[]; point=None; mac=None
     for n,line in enumerate(read(Path(folder)/'station_dump.txt').splitlines(),1):
         if line.startswith('=== TIMESTAMP '):
@@ -203,6 +228,7 @@ def station_points(folder,meta):
 
 
 def coverage(points,start,end):
+    """Require evidence across the window, allowing a 2 s tail and <=3 s sample gaps."""
     if not points or points[0]['epoch']>start or points[-1]['epoch']<end-2:
         raise ValueError('Raw AP evidence does not cover the measurement window')
     if any(b['epoch']-a['epoch']>3 for a,b in zip(points,points[1:]) if a['epoch']<end and b['epoch']>start):
@@ -210,6 +236,7 @@ def coverage(points,start,end):
 
 
 def snmp(lines):
+    """Pair /proc/net/snmp header/value lines into cumulative IP/TCP counters."""
     result={}
     for a,b in zip(lines,lines[1:]):
         keys=a.split(); values=b.split()
@@ -219,6 +246,7 @@ def snmp(lines):
 
 
 def evidence(start,end,stations,network,queues,tcp,baseline_phy):
+    """Return candidate layers and raw references near a dip; correlations are not proof."""
     layers=set(); refs=set()
     sp=[p for p in stations if start-2<=p['epoch']<=end+2]
     for p in sp:
@@ -229,6 +257,7 @@ def evidence(start,end,stations,network,queues,tcp,baseline_phy):
         for mac,v in b['stations'].items():
             old=a['stations'].get(mac,{})
             if any(k in v and k in old and v[k]>old[k] for k in ('tx retries','tx failed')): layers.add('link: retries/failures increased')
+    # These IP/TCP counters cover the whole AP, so inspect socket/raw logs for attribution.
     np=[p for p in network if start-2<=p['epoch']<=end+2]
     if len(np)>1:
         a=snmp(np[0]['lines']); b=snmp(np[-1]['lines']); refs.update(p['source'] for p in np)
@@ -244,6 +273,7 @@ def evidence(start,end,stations,network,queues,tcp,baseline_phy):
 
 
 def window_rates(folder,condition):
+    """Return metadata, start epoch, 60/1800 one-second rows and timing diagnostics."""
     folder=Path(folder); meta=metadata(folder,'X-2')
     if meta['condition']!=condition: raise ValueError(f'{folder}: wrong X-2 condition')
     w=fields(folder/'window.txt'); start=float(w['start_epoch']); seconds=int(w['duration_s'])
@@ -254,10 +284,13 @@ def window_rates(folder,condition):
 
 
 def analyze_x2(path,baselines,output,plot=False):
+    """Compare all 1800 seconds with same-position baselines; save dips and evidence."""
     path=Path(path); baselines=Path(baselines); output=Path(output); output.mkdir(parents=True,exist_ok=True)
     meta,start,rows,timing=window_rates(path,'longrun'); end=start+1800
     positions=[s.strip() for s in read(path/'positions.txt').splitlines() if s.strip()]
-    if len(positions)!=6 or len(set(positions))!=6: raise ValueError('Need six distinct planned positions')
+    # Repeated visits share the same position's three separate baseline runs.
+    if len(positions)!=6: raise ValueError('Need six position entries in visit order')
+    # Dictionaries group repeated P1/P2 visits by physical position, not visit number.
     groups={p:[] for p in positions}; phy={p:{} for p in positions}; seen=set()
     with baselines.open(encoding='utf-8-sig',newline='') as f:
         for entry in csv.DictReader(f):
@@ -267,6 +300,7 @@ def analyze_x2(path,baselines,output,plot=False):
             seen.add(folder); bm,bs,br,_=window_rates(folder,'baseline')
             if bm['position']!=position or any(bm[k]!=meta[k] for k in ('client_A_ip','client_B_ip')):
                 raise ValueError('Baseline position/client settings do not match')
+            # First average each separate 60 s run, then average the runs per position.
             groups[position].append(st.mean(r['aggregate_mbps'] for r in br))
             for p in station_points(folder,bm):
                 if bs<=p['epoch']<=bs+60:
@@ -280,12 +314,15 @@ def analyze_x2(path,baselines,output,plot=False):
         raise ValueError('Need initial position and five actual moves in order within the window')
     stations=station_points(path,meta); network=blocks(path/'network_counters.txt'); queues=blocks(path/'x_qdisc.txt'); tcp=blocks(path/'tcp_state.txt')
     for series in (stations,network,queues,tcp): coverage(series,start,end)
+    # Select the latest actual arrival, rather than assuming moves happened exactly on time.
     times=[t for t,_ in moves]
     for r in rows:
         position=moves[max(0,bisect.bisect_right(times,r['epoch'])-1)][1]; baseline=baseline_stats[position]['mean']
+        # A >=20% drop means rate <=80% of baseline. Keep and flag arrival-straddling bins.
         r.update(position=position,baseline_mbps=baseline,threshold_mbps=.8*baseline,
                  percent_of_baseline=100*r['aggregate_mbps']/baseline,low=r['aggregate_mbps']<=.8*baseline,
                  movement_bin=any(r['epoch']<t<r['epoch']+1 for t in times[1:]))
+    # Merge consecutive low seconds only within one position, then attach layer evidence.
     anomalies=[]; i=0
     while i<len(rows):
         if not rows[i]['low']: i+=1; continue

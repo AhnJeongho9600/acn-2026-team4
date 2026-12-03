@@ -15,9 +15,14 @@ from pathlib import Path
 import re
 import statistics as st
 
+# Inputs: session/state metadata and original logger files in each session folder.
+# A-1 adds dns_client.txt and dnsmasq_queries.txt; A-2 adds http_A/B.txt and http_server.log.
+# Outputs: sample/summary CSVs, DNS CDF/TTL comparison CSVs and optional CDF plots.
 
 def stats(values):
+    """For ms samples, return count, mean, sample variance (ms^2) and interpolated p95."""
     values = sorted(values)
+    # Linear interpolation between adjacent sorted samples at zero-based index (n-1)*0.95.
     k = (len(values)-1)*.95
     lo = int(k)
     return dict(n=len(values), mean=st.mean(values),
@@ -26,10 +31,12 @@ def stats(values):
 
 
 def read(path):
+    """Read original text logs as UTF-8, replacing undecodable characters."""
     return Path(path).read_text(encoding='utf-8', errors='replace')
 
 
 def table(path, rows):
+    """Write non-empty result rows as CSV with column names from the first row."""
     if not rows:
         return
     with Path(path).open('w', newline='', encoding='utf-8') as f:
@@ -37,6 +44,7 @@ def table(path, rows):
 
 
 def metadata(folder, item):
+    """Require a completed AP run, matching item and retained station/survey/qdisc logs."""
     folder=Path(folder)
     if read(folder/'state.txt').strip()!='COMPLETE':
         raise ValueError(f'{folder}: AP session did not complete')
@@ -50,11 +58,13 @@ def metadata(folder, item):
 
 
 def answers(raw):
+    """Extract A-record owner, TTL in seconds and IPv4 address from dig output."""
     return [(owner.lower().rstrip('.'), int(ttl), addr) for owner,ttl,addr in
             re.findall(r'^([^;\s]+)\s+(\d+)\s+IN\s+A\s+([0-9.]+)\s*$',raw,re.M)]
 
 
 def dns_groups(raw, client_ip):
+    """Group one client's dnsmasq messages by query serial, retaining evidence lines."""
     # dnsmasq --log-queries=extra: serial, requestor IP[/port], message.
     groups={}
     for line_no,line in enumerate(raw.splitlines(),1):
@@ -71,6 +81,7 @@ def dns_groups(raw, client_ip):
 
 
 def analyze_a1(folder, output):
+    """Validate 100 DNS timings and cache evidence; save distributions and optional TTL comparison."""
     folder=Path(folder); output=Path(output); output.mkdir(parents=True,exist_ok=True)
     meta=metadata(folder,'A-1'); raw=read(folder/'dns_client.txt')
     header=re.search(r'^# condition=(\w+) client_ip=(\S+) server=(\S+) count=100$',raw,re.M)
@@ -88,12 +99,14 @@ def analyze_a1(folder, output):
             raise ValueError('Duplicate, failed or empty DNS response')
         blocks[label]=(domain.lower().rstrip('.'),body)
         if label!='authority': order.append(label)
+    # Warmup fills the cache; the direct authoritative query is a separate TTL reference.
     expected=(['warmup'] if mode in ('hit','ttl') else [])+[str(i) for i in range(1,101)]
     if order!=expected:
         raise ValueError('Need all 100 DNS samples in order, with the correct warmup')
     domains=[blocks[str(i)][0] for i in range(1,101)]
     if (mode=='miss' and len(set(domains))!=100) or (mode!='miss' and len(set(domains))!=1):
         raise ValueError('Wrong domain sequence for this DNS condition')
+    # Verify what the AP actually did, rather than trusting the requested condition name.
     groups=[g for g in dns_groups(read(folder/'dnsmasq_queries.txt'),client_ip)
             if g['domain'] in set(domains)]
     if len(groups)!=len(order) or [g['domain'] for g in groups]!=[blocks[k][0] for k in order]:
@@ -111,6 +124,7 @@ def analyze_a1(folder, output):
         rows.append(dict(sample=i,domain=domains[i-1],query_ms=int(match[1]),
                          evidence=f'dnsmasq_queries.txt:{g["line"]}'))
     table(output/'dns_samples.csv',rows)
+    # Empirical CDF: the i-th sorted response time has cumulative probability i/100.
     table(output/'dns_cdf.csv',[dict(query_ms=v,cumulative_probability=(i+1)/100)
                                for i,v in enumerate(sorted(r['query_ms'] for r in rows))])
     result=stats([r['query_ms'] for r in rows])
@@ -118,6 +132,7 @@ def analyze_a1(folder, output):
     if mode=='ttl':
         if 'authority' not in blocks or not re.search(r'flags:[^;]*\baa\b',blocks['authority'][1]):
             raise ValueError('TTL comparison needs the actual authoritative aa answer')
+        # Compare the same owner/address; TTL difference = AP reply - authoritative reply.
         reference={(name,addr):ttl for name,ttl,addr in answers(blocks['authority'][1])}
         for label in expected:
             for name,ttl,addr in answers(blocks[label][1]):
@@ -134,6 +149,7 @@ def analyze_a1(folder, output):
 
 
 def http_values(path):
+    """Return 100 curl completion times in ms; reject incomplete or wrong-size downloads."""
     raw=read(path)
     if '# COMPLETE' not in raw or '# ERROR' in raw:
         raise ValueError(f'{path}: incomplete HTTP download')
@@ -149,6 +165,7 @@ def http_values(path):
 
 
 def access_requests(raw,ip,offset):
+    """For one client, return (segment, HTTP status, AP epoch) from server access logs."""
     result=[]
     pattern=r'^'+re.escape(ip)+r'\s+-\s+-\s+\[([^]]+)\]\s+"GET /segments/seg_(\d+)\.bin HTTP/[^" ]+"\s+(\d+)'
     for line in raw.splitlines():
@@ -161,6 +178,7 @@ def access_requests(raw,ip,offset):
 
 
 def analyze_a2(folder,output,item='A-2'):
+    """Check concurrent A/B HTTP runs and save each client's p95; also used by X-1."""
     folder=Path(folder); output=Path(output); output.mkdir(parents=True,exist_ok=True)
     meta=metadata(folder,item); access=read(folder/'http_server.log')
     rows=[]; starts=[]
@@ -176,6 +194,7 @@ def analyze_a2(folder,output,item='A-2'):
             raise ValueError(f'{role}: cannot confirm downloads finished while the AP condition was active; use a longer session')
         rows.append(dict(client=role,**stats(values)))
         table(output/f'http_{role}_samples.csv',[dict(segment=i+1,completion_ms=v) for i,v in enumerate(values)])
+    # AP log timestamps have second resolution; allow at most two seconds between starts.
     if abs(starts[0]-starts[1])>2:
         raise ValueError('Clients did not start together: AP access-log start difference exceeds 2 seconds')
     table(output/'http_summary.csv',rows)
@@ -184,6 +203,7 @@ def analyze_a2(folder,output,item='A-2'):
 
 
 def analyze_all(logs,output,plot=False):
+    """Keep the latest run per condition/rep and summarize >=3 valid repetitions."""
     logs=Path(logs); output=Path(output); latest={}
     for folder in sorted(logs.iterdir()):
         m=re.search(r'_(A-[12])_(hit|miss|disabled|ttl|ctrl_off|ctrl_on)_r(\d+)$',folder.name)
@@ -205,6 +225,7 @@ def analyze_all(logs,output,plot=False):
     missing=[str(k) for k in required if len(groups.get(k,[]))<3]
     if missing:
         raise ValueError('Need three valid repetitions for: '+', '.join(missing))
+    # Repeat-level statistics use each run's DNS mean or HTTP p95 (not pooled HTTP samples).
     summary=[dict(item=k[0],condition=k[1],metric=k[2],repetitions=len(v),
                   mean_ms=st.mean(v),variance_ms2=st.variance(v)) for k,v in groups.items()]
     output.mkdir(parents=True,exist_ok=True); table(output/'week3_summary.csv',summary)
@@ -222,6 +243,7 @@ def analyze_all(logs,output,plot=False):
 
 
 def main():
+    """Dispatch one A-1/A-2 session or the combined repeated-run summary."""
     p=argparse.ArgumentParser(description=__doc__)
     choice=p.add_mutually_exclusive_group()
     choice.add_argument('--a1',metavar='DIR'); choice.add_argument('--a2',metavar='DIR')
