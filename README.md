@@ -368,12 +368,293 @@ The timestamp/result service adds a small amount of control traffic consistently
 across conditions. Preserve `session.json`, client JSON/raw text, `window.json`,
 `moves.txt`, `crosslayer.jsonl`, and all existing logger/controller files.
 
-### Validation
+## A-1 DNS Response Time and TTL
+
+Use the Ubuntu client for this experiment. Keep its position unchanged.
+Connect it to the AP and install dig if necessary:
 
 ```bash
-python3 -B -m unittest discover -s tests -v
-sudo bash tests/test_x1_netns.sh
+sudo apt install dnsutils
 ```
+
+Measure three conditions:
+- Cache hit: repeat the same domain after warming the AP cache.
+- Cache miss: query a different real domain each time.
+- Cache disabled: repeat the same domain with cache-size=0.
+
+For each condition, collect at least 100 valid responses over at least
+60 seconds and repeat three times. Save full dig output, not only averages.
+
+### AP setup for each condition
+
+In `config/dnsmasq.conf`, set:
+
+```text
+cache-size=1000
+```
+
+Use this for cache-hit and cache-miss measurements. Remove any experimental
+`min-cache-ttl` setting for these initial measurements.
+
+For cache-disabled measurements, change it to:
+
+```text
+cache-size=0
+```
+
+Keep only one active cache-size line. Apply the configuration:
+
+```bash
+sudo bash config/start_ap.sh
+```
+
+Reconnect the client if necessary. Restart before each repetition to clear
+the AP cache. This clears the AP cache, not the upstream DNS server's cache.
+
+In another AP terminal, start the existing logger. Replace the condition
+and repetition in the folder name:
+
+```bash
+sudo bash scripts/logger.sh logs/A-1_hit_r1 180
+```
+
+Choose a logging duration that covers the entire measurement. Use a fresh
+session folder for every run. Also retain dnsmasq query logs to distinguish
+cached answers from forwarded queries:
+
+```bash
+sudo journalctl -f _COMM=dnsmasq > logs/A-1_hit_r1/dnsmasq_queries.txt
+```
+
+Stop this journal capture with Ctrl-C after the measurement.
+
+### Cache hit — Ubuntu client
+
+Choose a real domain whose returned A-record TTL is long enough to cover
+the measurement. `example.com` below is an example; inspect its current TTL.
+
+```bash
+AP=192.168.50.1
+DOMAIN=example.com
+RUN=A-1_hit_r1
+mkdir -p "client_logs/$RUN"
+
+# Warm the cache; do not include this query in the hit statistics.
+dig @"$AP" "$DOMAIN" A > "client_logs/$RUN/warmup.txt"
+
+for i in $(seq 1 100); do
+  {
+    echo "# sample=$i time=$(date --iso-8601=ns)"
+    dig @"$AP" "$DOMAIN" A +tries=1 +time=3
+  } >> "client_logs/$RUN/dig.txt"
+  sleep 1
+done
+```
+
+Check the AP query log: measured answers should be cache hits.
+If the record expires during the run, choose a suitable domain and repeat.
+
+### Cache miss — Ubuntu client
+
+Prepare `domains.txt` with at least 100 distinct real domain names,
+one per line, each with a valid A answer. Do not use invented names or
+NXDOMAIN responses. Validate the list before restarting the AP.
+
+After the AP restart, do not pre-query this list through the AP.
+
+```bash
+AP=192.168.50.1
+RUN=A-1_miss_r1
+mkdir -p "client_logs/$RUN"
+
+head -n 100 domains.txt | while IFS= read -r domain; do
+  {
+    echo "# domain=$domain time=$(date --iso-8601=ns)"
+    dig @"$AP" "$domain" A +tries=1 +time=3
+  } >> "client_logs/$RUN/dig.txt"
+  sleep 1
+done
+```
+
+Retain the domain list. Confirm that the measured requests were forwarded
+rather than answered from the AP cache. Avoid domains sharing cached
+CNAME targets when constructing the list.
+
+### Cache disabled — Ubuntu client
+
+On the AP, set `cache-size=0`, restart the AP, and start a new logger session.
+
+Run the cache-hit client command again with:
+
+```bash
+RUN=A-1_disabled_r1
+```
+
+Repeat the same domain 100 times. Do not change cache settings during a run.
+Repeat all three conditions with repetition numbers 1, 2, and 3.
+
+### TTL experiment
+
+Use a real domain and identify its authoritative DNS server:
+
+```bash
+dig +trace YOUR_DOMAIN A
+```
+
+Replace the placeholders below with the actual domain and authoritative
+server IP. Save the full output and confirm the authoritative reply has
+the `aa` flag:
+
+```bash
+dig @AUTHORITATIVE_IP YOUR_DOMAIN A +norecurse > ttl_authoritative.txt
+dig @192.168.50.1 YOUR_DOMAIN A > ttl_ap_default.txt
+```
+
+Then enable caching and add one `min-cache-ttl` line to
+`config/dnsmasq.conf`, for example:
+
+```text
+cache-size=1000
+min-cache-ttl=600
+```
+
+The value is in seconds. Choose a domain whose authoritative TTL is below
+the selected minimum if testing TTL extension.
+
+Restart the AP. Record both the first forwarded answer and subsequent
+cached answers:
+
+```bash
+dig @192.168.50.1 YOUR_DOMAIN A > ttl_ap_first.txt
+sleep 2
+dig @192.168.50.1 YOUR_DOMAIN A > ttl_ap_cached.txt
+```
+
+Compare the TTL of the same record in each answer. Record the configured
+minimum, authoritative TTL, returned TTLs, and elapsed time.
+
+Restore the original cache settings and remove the experimental
+min-cache-ttl line after the experiment. Restart the AP again.
+
+### Results
+
+Copy each client's raw files into the corresponding AP session folder.
+
+Check every query's status and answer. Retain failures, but do not treat
+timeouts, SERVFAIL, or NXDOMAIN as valid successful-response measurements.
+Repeat incomplete runs until each condition has at least 100 valid samples.
+
+Extract Query time in milliseconds:
+
+```bash
+awk '/Query time:/{print $4}' dig.txt > dns_times_ms.txt
+```
+
+Plot the response-time distribution for each condition. Report the mean
+and sample variance, including variation across the three repetitions.
+Keep the authoritative and AP TTL outputs as evidence.
+
+
+## A-2 HTTP Segment Completion Time
+
+Use the existing scripts:
+- `scripts/http_segments.sh`: generate the files on the AP.
+- `scripts/http_fetch.sh`: download the files sequentially on each client.
+- `scripts/l2_session.sh`: run the existing logger and optional controller.
+
+A stays within 1 m of the AP. B stays at the selected far position.
+Keep the same devices and positions for controller OFF and ON.
+
+The existing HTTP script requires Bash and curl. On a Windows client,
+use Git Bash; these Bash commands do not run directly in PowerShell.
+
+### Prepare the files — AP
+
+Start the AP normally, then generate the segments:
+
+```bash
+sudo bash scripts/http_segments.sh 100 2097152
+```
+
+This preserves the existing generator's exact file size:
+2,097,152 bytes per segment (2 MiB). Record this size in the report.
+
+### Controller OFF — AP
+
+Reuse the existing L-2 session wrapper:
+
+```bash
+sudo bash scripts/l2_session.sh off 1 900
+```
+
+The wrapper prints an iperf3 instruction because it was written for L-2.
+For A-2, run the HTTP commands below instead; do not start iperf3.
+
+The output folder still contains `L-2` in its name. Identify this run as
+A-2 in the measurement log, and copy the HTTP results into that folder.
+
+### Start BOTH clients together
+
+Client A:
+
+```bash
+bash scripts/http_fetch.sh 100 192.168.50.1:8080 > http_A.txt
+echo "Exit status: $?"
+```
+
+Client B:
+
+```bash
+bash scripts/http_fetch.sh 100 192.168.50.1:8080 > http_B.txt
+echo "Exit status: $?"
+```
+
+Each client downloads all 100 segments sequentially. Coordinate the start
+and record actual start/end times. Each command must finish with exit
+status 0 and produce 100 successful segment measurements.
+
+Keep the AP session active until BOTH clients finish. `900` is an example
+duration; use a longer duration if necessary. If the AP session ends during
+the downloads, repeat the run with sufficient time.
+
+### Controller ON — AP
+
+Repeat with:
+
+```bash
+sudo bash scripts/l2_session.sh on 1 900
+```
+
+Run the same HTTP commands on both clients together.
+
+Repeat OFF and ON with repetition numbers 1, 2, and 3:
+two conditions × three repetitions = six runs.
+
+### Results
+
+Copy `http_A.txt` and `http_B.txt` into each AP session folder.
+Retain the logger/controller output and record the measurement conditions.
+
+The HTTP log format is:
+
+```text
+segment_number completion_time_ms
+```
+
+For each client and each repetition, calculate the 95th percentile from
+all 100 successful completion times. For example, use Excel
+`PERCENTILE.INC(range, 0.95)`. Then report the mean and sample variance
+of the three per-run p95 values for each client and controller condition.
+
+Do not pool A and B or combine controller OFF and ON into one percentile.
+Do not include incomplete runs.
+
+The existing script measures elapsed time around the curl process, so
+its values include process-launch overhead. State this timing method
+when reporting the results.
+
+There is currently no standalone `--a1` or `--a2` analysis option in
+`analysis/week2.py`; the calculations above must be performed separately.
 
 The first command tests analysis and the capture protocol using synthetic data;
 the second checks real Linux queue forwarding in isolated namespaces. Neither
