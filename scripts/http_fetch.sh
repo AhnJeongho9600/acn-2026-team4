@@ -9,6 +9,7 @@
 #   <seg_number> <completion_time_ms>
 #
 # Compute the 95th percentile only from complete, successful runs.
+# A-2 analysis: python3 analysis/week3.py --a2 logs/<session_folder>
 # For X-1, use crosslayer_client.py to also retain AP-clock timing for analysis/week2.py.
 COUNT=${1:-100}
 SERVER=${2:-192.168.50.1:8080}
@@ -17,15 +18,14 @@ EXPECTED_BYTES=2097152
 
 echo "# http_fetch: $COUNT segments from http://$SERVER/segments/"
 echo "# seg_num completion_ms"
+echo "# started_epoch=$(date +%s.%N)"
 
 for ((i=1; i<=COUNT; i++)); do
   URL="http://$SERVER/segments/seg_$(printf '%03d' $i).bin"
-  T_START=$(date +%s%N)
-  # Keep the original timing and output format, but reject failed downloads.
-  # -f fails on HTTP errors; -w reports the response code and received body size.
-  RESULT=$(curl -f -sS -o /dev/null -w '%{http_code} %{size_download}' "$URL")
+  # curl's time_total ends after the response body arrives; exclude shell startup.
+  # -f fails on HTTP errors; retain response status, body size and raw duration.
+  RESULT=$(curl -f -sS -o /dev/null -w '%{http_code} %{size_download} %{time_total}' "$URL")
   CURL_STATUS=$?
-  T_END=$(date +%s%N)
 
   # Stop this run instead of counting an error response or partial file as completed.
   # Keep the partial log, but do not use it as a completed 100-segment measurement.
@@ -33,11 +33,14 @@ for ((i=1; i<=COUNT; i++)); do
     echo "# ERROR: segment $i download failed (curl exit $CURL_STATUS); run incomplete."
     exit 1
   fi
-  read -r HTTP_CODE DOWNLOADED_BYTES <<< "$RESULT"
+  read -r HTTP_CODE DOWNLOADED_BYTES TOTAL_SECONDS <<< "$RESULT"
   if [ "$HTTP_CODE" != 200 ] || [ "$DOWNLOADED_BYTES" != "$EXPECTED_BYTES" ]; then
     echo "# ERROR: segment $i returned HTTP $HTTP_CODE, $DOWNLOADED_BYTES bytes; expected HTTP 200, $EXPECTED_BYTES bytes. Run incomplete."
     exit 1
   fi
-  MS=$(( (T_END - T_START) / 1000000 ))
-  printf "%3d %d\n" "$i" "$MS"
+  echo "# curl $i $RESULT"
+  MS=$(LC_ALL=C awk -v seconds="$TOTAL_SECONDS" 'BEGIN {printf "%.3f", seconds * 1000}')
+  printf "%3d %s\n" "$i" "$MS"
 done
+echo "# ended_epoch=$(date +%s.%N)"
+echo "# COMPLETE"

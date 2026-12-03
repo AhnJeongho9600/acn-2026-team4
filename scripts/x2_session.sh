@@ -1,111 +1,108 @@
 #!/bin/bash
-# X-2  30-minute long run with L-2 controller ON, A and B downloading.
-#      Move B to a new position every 5 minutes and record the time.
-#
-# Usage:
-#   sudo ./scripts/x2_session.sh [duration_s=1860] [positions_file=positions.txt]
-#   sudo ./scripts/x2_session.sh --baseline <position_id> <rep> [duration_s=90]
-#
-# When it prints START, run both timestamped clients together:
-#   A: python3 scripts/crosslayer_client.py throughput A --duration 1830
-#   B: python3 scripts/crosslayer_client.py throughput B --duration 1830
-# Baseline mode uses --duration 75 instead. Windows: use python instead of python3.
-# The common 60/1800-second window starts after BOTH clients' first intervals.
-# Move B when reminded; record the ACTUAL arrival using the AP clock:
-#   python3 scripts/crosslayer_server.py mark <position_id>
-# positions.txt contains six distinct position IDs (initial + five moves).
-# Raw client text/results are automatically saved in this AP session folder.
-# Run: python3 analysis/week2.py --x2 logs/<session_folder> --baselines logs/baselines.csv --plot
+# X-2: controller ON, A+B downloading for 30 minutes; move B every five minutes.
+# Usage: sudo ./scripts/x2_session.sh [duration_s=1860] [positions_file=positions.txt]
+#        sudo ./scripts/x2_session.sh --baseline <position_id> <rep> [duration_s=90]
+# Client commands use iperf_fetch.sh; copy the text logs into the AP folder.
+# Record actual arrivals using date on the AP, as printed by each reminder.
 set -e
 BASE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 [ -f "$BASE_DIR/config/general.conf" ] && source "$BASE_DIR/config/general.conf"
-WLAN_IF=${WLAN_IF:-wlp0s20f3}
-
-AP_IP=${AP_IP:-192.168.50.1}; API_PORT=${API_PORT:-8765}
-KIND=x2; POSITION=""; REP=1
+WLAN_IF=${WLAN_IF:-wlp0s20f3}; AP_IP=${AP_IP:-192.168.50.1}; ITEM=X-2
+source "$BASE_DIR/scripts/x_session_common.sh"
+MODE=longrun; REP=1; POSITION=""; POSITIONS=()
 if [ "${1:-}" = --baseline ]; then
-  KIND=baseline; POSITION=${2:-}; REP=${3:-}; DUR=${4:-90}; CLIENT_DUR=75; START_TIMEOUT=10
-  [[ "$POSITION" =~ ^[A-Za-z0-9_.-]+$ && "$REP" =~ ^[0-9]+$ && "$DUR" =~ ^[0-9]+$ ]] && (( DUR >= 90 )) || { echo "Usage: $0 --baseline <position> <rep> [duration>=90]"; exit 1; }
+  MODE=baseline; POSITION=${2:-}; REP=${3:-}; DUR=${4:-90}; CLIENT_DUR=75; WINDOW=60; START_TIMEOUT=15
+  [[ "$POSITION" =~ ^[A-Za-z0-9_.-]+$ && "$REP" =~ ^[1-9][0-9]*$ && "$DUR" =~ ^[0-9]+$ ]] && (( DUR >= 90 )) || {
+    echo "Usage: $0 --baseline <position_id> <rep> [duration>=90]"; exit 1;
+  }
+  POSITIONS=("$POSITION")
 else
-  DUR=${1:-1860}; POSITIONS=${2:-"$BASE_DIR/positions.txt"}; START_TIMEOUT=20
-  [[ "$DUR" =~ ^[0-9]+$ ]] && (( DUR >= 1860 )) || { echo "Long-run duration must be >=1860."; exit 1; }
-  CLIENT_DUR=$((DUR - 30))
-  [ -f "$POSITIONS" ] || { echo "Create positions.txt with six position IDs, one per line."; exit 1; }
+  DUR=${1:-1860}; FILE=${2:-"$BASE_DIR/positions.txt"}; CLIENT_DUR=1830; WINDOW=1800; START_TIMEOUT=25
+  [[ "$DUR" =~ ^[0-9]+$ ]] && (( DUR >= 1860 )) || { echo "Duration must be >=1860"; exit 1; }
+  [ -f "$FILE" ] || { echo "Provide positions.txt with six position IDs, one per line"; exit 1; }
+  mapfile -t POSITIONS < <(sed 's/\r$//;/^[[:space:]]*#/d;/^[[:space:]]*$/d' "$FILE")
+  [ "${#POSITIONS[@]}" = 6 ] && [ "$(printf '%s\n' "${POSITIONS[@]}" | sort -u | wc -l)" = 6 ] || { echo "Need six distinct positions"; exit 1; }
+  for p in "${POSITIONS[@]}"; do [[ "$p" =~ ^[A-Za-z0-9_.-]+$ ]] || { echo "Invalid position ID"; exit 1; }; done
+  POSITION=${POSITIONS[0]}
 fi
 [ "$(id -u)" = 0 ] || { echo "run with sudo"; exit 1; }
-
-if [ "$KIND" = baseline ]; then
-  D="$BASE_DIR/logs/$(date +%Y-%m-%d_%H%M)_X-2_baseline_${POSITION}_r$REP"
+[ -n "${CLIENT_A_IP:-}" ] && [ -n "${CLIENT_B_IP:-}" ] || { echo "Set A/B IPs in general.conf"; exit 1; }
+if [ "$MODE" = baseline ]; then
+  D="$BASE_DIR/logs/$(date +%Y-%m-%d_%H%M%S)_X-2_baseline_${POSITION}_r${REP}"
 else
-  D="$BASE_DIR/logs/$(date +%Y-%m-%d_%H%M)_X-2_longrun"
+  D="$BASE_DIR/logs/$(date +%Y-%m-%d_%H%M%S)_X-2_longrun"
 fi
-[ ! -e "$D/session.json" ] || { echo "Session already exists; use a new folder/repetition."; exit 1; }
-mkdir -p "$D"
-
-# iperf3 servers
-for p in 5201 5202; do
-  ss -ltn "sport = :$p" | grep -q LISTEN || iperf3 -s -p "$p" -D
-done
-
-CTRL_PID=""; LOG_PID=""; CAP_PID=""
+mkdir "$D"
+CTRL_PID=""; LOG_PID=""
 cleanup() {
-  if [ -n "$CAP_PID" ]; then kill -TERM "$CAP_PID" 2>/dev/null || true; wait "$CAP_PID" 2>/dev/null || true; fi
-  kill -TERM "$CTRL_PID" 2>/dev/null || true
-  wait "$CTRL_PID" 2>/dev/null || true
-  kill -TERM "$LOG_PID" 2>/dev/null || true
-  wait "$LOG_PID" 2>/dev/null || true
+  status=$?; trap - EXIT INT TERM
+  for pid in "$LOG_PID" "$CTRL_PID"; do
+    if [ -n "$pid" ]; then kill -TERM "$pid" 2>/dev/null || true; wait "$pid" 2>/dev/null || true; fi
+  done
   tc qdisc del dev "$WLAN_IF" root 2>/dev/null || true
-  if [ -n "$SUDO_USER" ]; then chown -R "$SUDO_USER": "$D" || true; fi
+  x_stop_servers || status=1
+  [ "$status" = 0 ] || echo ABORTED > "$D/state.txt"
+  if [ -n "${SUDO_USER:-}" ]; then chown -R "$SUDO_USER": "$D" || true; fi
+  exit "$status"
 }
 trap cleanup EXIT
 trap 'exit 130' INT TERM
-
-# Clean and start controller
 tc qdisc del dev "$WLAN_IF" root 2>/dev/null || true
 python3 "$BASE_DIR/scripts/l2_controller.py" "$D/controller_log.csv" > "$D/controller_stdout.txt" 2>&1 &
-CTRL_PID=$!
-sleep 2
-kill -0 "$CTRL_PID" 2>/dev/null || { echo "controller failed:"; cat "$D/controller_stdout.txt"; exit 1; }
-
-# Start the logger (long duration)
-"$BASE_DIR/scripts/logger.sh" "$D" "$DUR" &
+CTRL_PID=$!; sleep 2
+kill -0 "$CTRL_PID" || { cat "$D/controller_stdout.txt"; exit 1; }
+x_start_servers
+bash "$BASE_DIR/scripts/logger.sh" "$D" "$DUR" &
 LOG_PID=$!
-
-EXTRA=(--position "$POSITION" --rep "$REP")
-[ "$KIND" = baseline ] || EXTRA+=(--positions "$POSITIONS")
-python3 "$BASE_DIR/scripts/crosslayer_server.py" serve "$D" --kind "$KIND" \
-  --duration "$((DUR - 3))" --wlan "$WLAN_IF" --controller-pid "$CTRL_PID" --logger-pid "$LOG_PID" \
-  --bind "$AP_IP" --port "$API_PORT" --start-timeout "$START_TIMEOUT" "${EXTRA[@]}" \
-  > "$D/crosslayer_stdout.txt" 2>&1 &
-CAP_PID=$!
-for ((i=0; i<100; i++)); do
-  [ -f "$D/capture_ready" ] && break
-  kill -0 "$CAP_PID" 2>/dev/null || { cat "$D/crosslayer_stdout.txt"; exit 1; }
-  sleep 0.1
+printf 'item=X-2\ncondition=%s\nposition=%s\nrep=%s\nclient_A_ip=%s\nclient_B_ip=%s\nutc_offset=%s\nstarted_epoch=%s\n' \
+  "$MODE" "$POSITION" "$REP" "$CLIENT_A_IP" "$CLIENT_B_IP" "$(date +%z)" "$(date +%s.%N)" > "$D/session.txt"
+cp "$BASE_DIR/config/general.conf" "$D/general.conf"
+printf '%s\n' "${POSITIONS[@]}" > "$D/positions.txt"
+echo "=================================================================="
+echo " X-2 $MODE, controller ON -> $D"
+echo " START NOW on A and B together:"
+echo "   A: bash scripts/iperf_fetch.sh A $CLIENT_DUR $AP_IP | tee iperf3_A.txt"
+echo "   B: bash scripts/iperf_fetch.sh B $CLIENT_DUR $AP_IP | tee iperf3_B.txt"
+echo " The common ${WINDOW}-second window starts after BOTH clients begin."
+echo "=================================================================="
+START_WAIT=$SECONDS; T0=""; NEXT_MOVE=1; FINISHED=0
+while kill -0 "$LOG_PID" 2>/dev/null; do
+  kill -0 "$CTRL_PID" || { echo "Controller failed"; exit 1; }
+  x_check_servers
+  x_snapshot
+  if [ -z "$T0" ]; then
+    if x_both_started; then
+      T0=$(date +%s.%N)
+      printf 'start_epoch=%s\nduration_s=%s\n' "$T0" "$WINDOW" > "$D/window.txt"
+      printf '%s %s\n' "$T0" "$POSITION" > "$D/moves.txt"
+      echo "Measurement window started at $T0, position $POSITION"
+    elif (( SECONDS - START_WAIT > START_TIMEOUT )); then
+      echo "Both clients did not start in time; repeat this run"; exit 1
+    fi
+  else
+    ELAPSED=$(awk -v now="$(date +%s.%N)" -v start="$T0" 'BEGIN {print int(now-start)}')
+    if (( ELAPSED >= WINDOW )); then FINISHED=1; fi
+    if [ "$FINISHED" = 0 ] && { [ "${SERVER_DONE[0]}" = 1 ] || [ "${SERVER_DONE[1]}" = 1 ]; }; then
+      echo "A client stopped before the common measurement window ended"; exit 1
+    fi
+    if [ "$MODE" = longrun ] && (( NEXT_MOVE < 6 && ELAPSED >= NEXT_MOVE * 300 )); then
+      echo "MOVE B to ${POSITIONS[$NEXT_MOVE]}; after actual arrival, run in another AP terminal:"
+      echo "  echo \"\$(date +%s.%N) ${POSITIONS[$NEXT_MOVE]}\" >> \"$D/moves.txt\""
+      NEXT_MOVE=$((NEXT_MOVE+1))
+    fi
+  fi
+  sleep 1
 done
-[ -f "$D/capture_ready" ] || { echo "Capture service did not become ready."; exit 1; }
-
-
-echo "=================================================================="
-echo " X-2 $KIND, controller ON  ->  $D"
-echo " START NOW:"
-echo "   A: python3 scripts/crosslayer_client.py throughput A --duration $CLIENT_DUR --server $AP_IP --api-port $API_PORT"
-echo "   B: python3 scripts/crosslayer_client.py throughput B --duration $CLIENT_DUR --server $AP_IP --api-port $API_PORT"
-echo " Windows: use python instead of python3. Start both within $START_TIMEOUT seconds."
-echo ""
-echo " Move B every 5 minutes. The script will print reminders."
-echo " Record each actual arrival: python3 scripts/crosslayer_server.py mark POSITION --server $AP_IP --port $API_PORT"
-echo "=================================================================="
-
-# The AP clock service aligns the common window and prints five-minute reminders.
-tail -f --pid="$CAP_PID" "$D/crosslayer_stdout.txt" || true
-wait "$CAP_PID"
 wait "$LOG_PID"
-
-echo
-echo "Raw results saved in $D"
-if [ "$KIND" = baseline ]; then
-  echo "Add $POSITION,$D to the position,folder baseline CSV (3 repetitions per position)."
+[ "$FINISHED" = 1 ] || { echo "Measurement window did not finish"; exit 1; }
+if [ "$MODE" = longrun ]; then
+  [ "$(wc -l < "$D/moves.txt")" = 6 ] || { echo "Missing actual movement records"; exit 1; }
+fi
+echo "ended_epoch=$(date +%s.%N)" >> "$D/session.txt"
+echo COMPLETE > "$D/state.txt"
+echo "Copy iperf3_A.txt, iperf3_B.txt and ping_A.txt into $D"
+if [ "$MODE" = baseline ]; then
+  echo "Add $POSITION,$D to logs/baselines.csv (header: position,folder)."
 else
   echo "Then: python3 analysis/week2.py --x2 $D --baselines logs/baselines.csv --plot"
 fi
