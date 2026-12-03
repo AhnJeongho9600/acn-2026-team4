@@ -170,8 +170,9 @@ Copy iperf3_A.txt from Client A and iperf3_B.txt from Client B into the session 
 
 ## A-1 DNS Response Time and TTL
 
-Use the Ubuntu client with `dig` installed (`sudo apt install dnsutils`).
-For cache miss, prepare `domains.txt` with 100 distinct real domains that return A records.
+Use **Client B (Ubuntu)** for all A-1 conditions; only the AP and Client B participate.
+Connect B to the AP Wi-Fi and install `dig` on B (`sudo apt install dnsutils`).
+For cache miss, prepare `domains.txt` on B with 100 distinct real domains that return A records.
 After uploading the new files, run once on the AP:
 ```bash
 chmod +x scripts/measure_a1.sh scripts/measure_a2.sh
@@ -187,7 +188,7 @@ sudo ./scripts/measure_a1.sh disabled <rep> 180
 sudo ./scripts/measure_a1.sh ttl <rep> 180 600
 ```
 
-After START, run the matching command on the **Ubuntu client**:
+After START, run the matching command on **Client B (Ubuntu)**, one condition at a time:
 ```bash
 bash scripts/dns_fetch.sh hit DOMAIN | tee dns_client.txt
 bash scripts/dns_fetch.sh miss domains.txt | tee dns_client.txt
@@ -198,11 +199,12 @@ bash scripts/dns_fetch.sh ttl DOMAIN 192.168.50.1 AUTHORITATIVE_IP | tee dns_cli
 Replace DOMAIN with a real domain; for hit, its TTL must cover the run.
 For TTL, find its authoritative server with `dig +trace DOMAIN A`; 600 is the chosen minimum TTL.
 The script records 100 queries, one second apart, plus the required warmup/authoritative reply.
-Copy `dns_client.txt` into the AP session folder before the next repetition.
+Copy `dns_client.txt` **from Client B to the AP session folder** before the next repetition.
 The AP restores its original DNS configuration after each run.
 
 ### Analysis
 
+On the **AP**, after copying B's log:
 ```bash
 python3 analysis/week3.py --a1 logs/<session_folder>
 ```
