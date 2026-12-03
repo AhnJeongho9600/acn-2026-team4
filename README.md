@@ -168,494 +168,211 @@ Copy iperf3_A.txt from Client A and iperf3_B.txt from Client B into the session 
 (TODO)
 ```
 
-## X-1 / X-2 measurement and analysis
-
-The commands below replace the old X-1/X-2 examples. Run from the repository root.
-The existing `logger.sh`, `l2_controller.py`, AP setup, and N/T analysis are unchanged.
-The added client wrapper retains raw iperf3/curl output, calibrates timestamps to
-the AP clock, and uploads results into the active AP session folder. Keep the
-local `client_logs/` copies too. On Windows use `python` instead of `python3`.
-
-### Preparation
-
-- AP: existing AP setup working; Python 3, iperf3, curl, iw, and iproute2 installed.
-- Clients A/B: Python 3, curl, and iperf3 with `--forceflush` support on PATH.
-  Copy `scripts/crosslayer_client.py` to both clients. Verify configured MAC/IPs.
-- Keep port 8080 (existing HTTP server) and port 8765 (AP timestamp/result service)
-  reachable from both clients. The scripts bind the latter to `AP_IP`.
-- For plots/tests with plots: `sudo apt install python3-matplotlib` on Ubuntu.
-- Generate the existing HTTP workload on the AP:
-
-```bash
-sudo bash scripts/http_segments.sh 100 2097152
-```
-
-This preserves the existing generator's exact size: 2,097,152 bytes per file
-(2 MiB). Each client downloads all 100 files sequentially. Failed requests,
-non-200 responses, and wrong-size bodies invalidate that run.
-
-Before the first X-1 run, verify the IFB packet path on the Ubuntu AP:
-
-```bash
-sudo bash tests/test_x1_netns.sh
-```
-
-This uses temporary network namespaces/veth devices, checks all eight queue
-configurations, and checks that redirected packets still pass through HTB.
-It does not reconfigure the AP WLAN. It requires root and the repository's
-existing controller file. If it fails, inspect its retained output before
-collecting X-1 results. This Linux-only test has not been run on the actual AP.
-
-### X-1: both queue placements, four combinations each
-
-The original placement argument names are preserved. With controller ON:
-
-| Argument | Packet path before Wi-Fi transmission |
-| --- | --- |
-| `above` (HTB above fq_codel) | WLAN egress hook -> IFB pfifo_fast -> WLAN HTB -> fq_codel leaves |
-| `below` (HTB below fq_codel) | WLAN egress hook -> IFB fq_codel -> WLAN HTB -> pfifo_fast leaves |
-
-`fq_codel` is classless, so HTB cannot be its child on one interface. The second
-placement uses a separate upstream IFB queue, with an explicit reinjection bypass
-filter. With controller OFF the WLAN HTB stage is omitted. With fq_codel OFF the
-selected stage uses pfifo_fast. **All eight conditions use the same IFB hop**;
-do not combine these measurements with earlier runs that did not use IFB.
-Upstream fq_codel may have little backlog if downstream HTB holds the packets;
-that is an experimental outcome to examine, not evidence that the paths are identical.
-Queue setup failure aborts the run, and actual queues are checked during capture.
-Implementation references: [tc-mirred](https://man7.org/linux/man-pages/man8/tc-mirred.8.html),
-[tc-flower](https://man7.org/linux/man-pages/man8/tc-flower.8.html),
-[Linux IFB reinjection](https://github.com/torvalds/linux/blob/v6.8/drivers/net/ifb.c).
-
-Run every combination of `ctrl_off/ctrl_on`, `pfifo_fast/fq_codel`, and
-`above/below`, with repetitions 1, 2, 3: **24 sessions**. Keep A/B positions fixed.
-Example AP command for one session:
-
-```bash
-sudo bash scripts/x1_session.sh ctrl_on fq_codel above 1 900
-# For the other placement, use below instead of above.
-```
-
-After START, run the following on A and B together:
-
-```bash
-# A
-python3 scripts/crosslayer_client.py throughput A --duration 70
-# B (separate computer)
-python3 scripts/crosslayer_client.py throughput B --duration 70
-```
-
-A also records ping RTT during this phase. Once BOTH throughput commands finish,
-start these together while the same AP session remains active:
-
-```bash
-# A
-python3 scripts/crosslayer_client.py http A
-# B (separate computer)
-python3 scripts/crosslayer_client.py http B
-```
-
-Start the two HTTP commands within two seconds of each other (the analysis reports
-the actual skew and rejects larger differences). This two-second limit is an
-implementation tolerance, not a number specified in the assignment.
-The script keeps queues, controller and logging active for the selected duration;
-wait for normal completion. Choose a duration covering BOTH phases, including the
-slower client's 100 downloads. `900` is an example, not a guaranteed upper bound.
-If measurement overruns that duration, the run is invalid and must be repeated
-with a larger value. The legacy default 85 seconds is retained; pass duration
-explicitly for these measurements. No unlimited logger or DONE command is added.
-
-Analyze a single session first, then the complete comparison:
-
-```bash
-python3 analysis/week2.py --x1 logs/ACTUAL_X1_SESSION_FOLDER
-python3 analysis/week2.py --x1 logs --plot
-```
-
-Replace `ACTUAL_X1_SESSION_FOLDER` with the folder printed by the AP script.
-Output goes to `analysis/out/X-1/` (override with `--output DIR`): per-run results,
-mean/sample variance for each condition, and `x1_interactions.csv` comparing
-`y11 - y10 - y01 + y00` for aggregate throughput (Mbit/s), loaded mean RTT (ms),
-and each client's HTTP p95 completion time (ms). Variance has squared units.
-P95 uses linear interpolation at index `(n-1)*0.95`. The full comparison requires
-at least three valid repetitions in every condition; incomplete data are rejected.
-If a repetition was rerun, its latest session is selected; a failed latest run
-must be resolved, rather than silently replaced with an earlier success.
-
-### X-2: same-position baselines, then the full 30-minute run
-
-Copy `positions.example.txt` to `positions.txt`. Replace the six example IDs with
-the actual floor-plan IDs for B: initial position followed by five planned moves.
-These IDs are labels, not distances. Record their actual physical locations in
-the existing placement documentation. A remains at the same position throughout.
-
-For EACH position, put B there and measure three baseline repetitions with the
-controller ON. Example AP command (replace P1 and repetition as needed):
-
-```bash
-sudo bash scripts/x2_session.sh --baseline P1 1 90
-```
-
-After START, start both clients within ten seconds:
-
-```bash
-# A
-python3 scripts/crosslayer_client.py throughput A --duration 75
-# B
-python3 scripts/crosslayer_client.py throughput B --duration 75
-```
-
-The AP records a common 60-second window after both clients begin. Keep the same
-AP/client settings and positions for the baselines and long run. Create
-`logs/baselines.csv` with header `position,folder` and one row per repetition.
-The folder is relative to the CSV directory (or an absolute path), for example:
-
-```csv
-position,folder
-P1,2026-12-04_1400_X-2_baseline_P1_r1
-P1,2026-12-04_1402_X-2_baseline_P1_r2
-P1,2026-12-04_1404_X-2_baseline_P1_r3
-```
-
-These folder names are examples; use actual folders and add all six positions.
-Then put B at the FIRST position and run on AP:
-
-```bash
-sudo bash scripts/x2_session.sh 1860 positions.txt
-```
-
-After START, start both clients within twenty seconds:
-
-```bash
-# A
-python3 scripts/crosslayer_client.py throughput A --duration 1830
-# B
-python3 scripts/crosslayer_client.py throughput B --duration 1830
-```
-
-The common 1800-second window starts after BOTH clients begin; reminders are
-relative to that window. Every five minutes move B to the next planned position.
-After B actually arrives, record the actual arrival from a second AP terminal:
-
-```bash
-python3 scripts/crosslayer_server.py mark P2
-# Next moves: P3, P4, P5, P6 (or your actual position IDs).
-```
-
-Do not substitute planned times for actual arrivals. Wait for normal completion,
-then analyze (replace the session folder):
-
-```bash
-python3 analysis/week2.py --x2 logs/ACTUAL_X2_SESSION_FOLDER --baselines logs/baselines.csv --plot
-```
-
-`analysis/out/X-2/` contains 1800 one-second aggregate-throughput bins, baseline
-means/variances, detected intervals at **<=80% of the same-position baseline**,
-movement timing deviations, and raw file/line references for layer indicators.
-`x2_anomalies.csv` is written when anomalies exist; the JSON always contains the
-anomaly list. Missing throughput, baseline, or logger coverage is an error, not
-zero throughput. Movement-crossing bins are retained and flagged.
-
-Inspect RSSI/rate, retransmissions, queue drops, IP counters and TCP evidence to
-explain anomalies. Candidate layer labels are correlations, not automatic causal
-conclusions; AP-wide IP/TCP counters may include traffic outside the test flow.
-The reports still need your interpretation and comparison with predictions.
-
-Client monotonic timestamps are calibrated to the AP before and after each phase.
-Iperf interval alignment is estimated from force-flushed output arrival times;
-it is not packet-level timestamping. Calibration RTT/uncertainty is retained.
-The timestamp/result service adds a small amount of control traffic consistently
-across conditions. Preserve `session.json`, client JSON/raw text, `window.json`,
-`moves.txt`, `crosslayer.jsonl`, and all existing logger/controller files.
-
 ## A-1 DNS Response Time and TTL
 
-Use the Ubuntu client for this experiment. Keep its position unchanged.
-Connect it to the AP and install dig if necessary:
+Use the Ubuntu client with `dig` installed (`sudo apt install dnsutils`).
+For cache miss, prepare `domains.txt`: 100 distinct real domains with valid A
+records, one per line. Keep the same client position for every condition.
+
+After uploading the new scripts, run once on the AP:
+```bash
+chmod +x scripts/measure_a1.sh scripts/measure_a2.sh scripts/dns_fetch.sh
+```
+
+### Measuring (3 reps per condition)
+
+On the **AP**, with the normal AP already running:
+```bash
+sudo ./scripts/measure_a1.sh hit <rep> 180
+sudo ./scripts/measure_a1.sh miss <rep> 180
+sudo ./scripts/measure_a1.sh disabled <rep> 180
+```
+
+Run one condition at a time. After START, run the matching command on the
+**Ubuntu client** (replace `example.com` with a suitable real domain):
+```bash
+bash scripts/dns_fetch.sh hit example.com | tee dns_client.txt
+bash scripts/dns_fetch.sh miss domains.txt | tee dns_client.txt
+bash scripts/dns_fetch.sh disabled example.com | tee dns_client.txt
+```
+
+The client makes 100 queries, one second apart, retaining full dig replies.
+Hit mode warms the cache first; choose a domain whose TTL covers the run.
+The AP records the actual cached/forwarded answers and restores the original
+dnsmasq configuration when the session ends. Both scripts must finish normally.
+Copy `dns_client.txt` into the AP session folder before starting the next run.
+
+For **TTL**, identify the actual authoritative server with `dig +trace DOMAIN A`.
+Then repeat with a chosen minimum TTL (600 seconds below):
+```bash
+# AP
+sudo ./scripts/measure_a1.sh ttl <rep> 180 600
+# Ubuntu client: replace DOMAIN and AUTHORITATIVE_IP
+bash scripts/dns_fetch.sh ttl DOMAIN 192.168.50.1 AUTHORITATIVE_IP | tee dns_client.txt
+```
+
+This records the authoritative reply, first AP reply and cached replies.
+Choose a domain with a shorter authoritative TTL to observe extension.
+Use a longer AP duration if the client cannot finish within 180 seconds.
+
+### Analysis
 
 ```bash
-sudo apt install dnsutils
+python3 analysis/week3.py --a1 logs/<session_folder>
 ```
 
-Measure three conditions:
-- Cache hit: repeat the same domain after warming the AP cache.
-- Cache miss: query a different real domain each time.
-- Cache disabled: repeat the same domain with cache-size=0.
-
-For each condition, collect at least 100 valid responses over at least
-60 seconds and repeat three times. Save full dig output, not only averages.
-
-### AP setup for each condition
-
-In `config/dnsmasq.conf`, set:
-
-```text
-cache-size=1000
-```
-
-Use this for cache-hit and cache-miss measurements. Remove any experimental
-`min-cache-ttl` setting for these initial measurements.
-
-For cache-disabled measurements, change it to:
-
-```text
-cache-size=0
-```
-
-Keep only one active cache-size line. Apply the configuration:
-
-```bash
-sudo bash config/start_ap.sh
-```
-
-Reconnect the client if necessary. Restart before each repetition to clear
-the AP cache. This clears the AP cache, not the upstream DNS server's cache.
-
-In another AP terminal, start the existing logger. Replace the condition
-and repetition in the folder name:
-
-```bash
-sudo bash scripts/logger.sh logs/A-1_hit_r1 180
-```
-
-Choose a logging duration that covers the entire measurement. Use a fresh
-session folder for every run. Also retain dnsmasq query logs to distinguish
-cached answers from forwarded queries:
-
-```bash
-sudo journalctl -f _COMM=dnsmasq > logs/A-1_hit_r1/dnsmasq_queries.txt
-```
-
-Stop this journal capture with Ctrl-C after the measurement.
-
-### Cache hit — Ubuntu client
-
-Choose a real domain whose returned A-record TTL is long enough to cover
-the measurement. `example.com` below is an example; inspect its current TTL.
-
-```bash
-AP=192.168.50.1
-DOMAIN=example.com
-RUN=A-1_hit_r1
-mkdir -p "client_logs/$RUN"
-
-# Warm the cache; do not include this query in the hit statistics.
-dig @"$AP" "$DOMAIN" A > "client_logs/$RUN/warmup.txt"
-
-for i in $(seq 1 100); do
-  {
-    echo "# sample=$i time=$(date --iso-8601=ns)"
-    dig @"$AP" "$DOMAIN" A +tries=1 +time=3
-  } >> "client_logs/$RUN/dig.txt"
-  sleep 1
-done
-```
-
-Check the AP query log: measured answers should be cache hits.
-If the record expires during the run, choose a suitable domain and repeat.
-
-### Cache miss — Ubuntu client
-
-Prepare `domains.txt` with at least 100 distinct real domain names,
-one per line, each with a valid A answer. Do not use invented names or
-NXDOMAIN responses. Validate the list before restarting the AP.
-
-After the AP restart, do not pre-query this list through the AP.
-
-```bash
-AP=192.168.50.1
-RUN=A-1_miss_r1
-mkdir -p "client_logs/$RUN"
-
-head -n 100 domains.txt | while IFS= read -r domain; do
-  {
-    echo "# domain=$domain time=$(date --iso-8601=ns)"
-    dig @"$AP" "$domain" A +tries=1 +time=3
-  } >> "client_logs/$RUN/dig.txt"
-  sleep 1
-done
-```
-
-Retain the domain list. Confirm that the measured requests were forwarded
-rather than answered from the AP cache. Avoid domains sharing cached
-CNAME targets when constructing the list.
-
-### Cache disabled — Ubuntu client
-
-On the AP, set `cache-size=0`, restart the AP, and start a new logger session.
-
-Run the cache-hit client command again with:
-
-```bash
-RUN=A-1_disabled_r1
-```
-
-Repeat the same domain 100 times. Do not change cache settings during a run.
-Repeat all three conditions with repetition numbers 1, 2, and 3.
-
-### TTL experiment
-
-Use a real domain and identify its authoritative DNS server:
-
-```bash
-dig +trace YOUR_DOMAIN A
-```
-
-Replace the placeholders below with the actual domain and authoritative
-server IP. Save the full output and confirm the authoritative reply has
-the `aa` flag:
-
-```bash
-dig @AUTHORITATIVE_IP YOUR_DOMAIN A +norecurse > ttl_authoritative.txt
-dig @192.168.50.1 YOUR_DOMAIN A > ttl_ap_default.txt
-```
-
-Then enable caching and add one `min-cache-ttl` line to
-`config/dnsmasq.conf`, for example:
-
-```text
-cache-size=1000
-min-cache-ttl=600
-```
-
-The value is in seconds. Choose a domain whose authoritative TTL is below
-the selected minimum if testing TTL extension.
-
-Restart the AP. Record both the first forwarded answer and subsequent
-cached answers:
-
-```bash
-dig @192.168.50.1 YOUR_DOMAIN A > ttl_ap_first.txt
-sleep 2
-dig @192.168.50.1 YOUR_DOMAIN A > ttl_ap_cached.txt
-```
-
-Compare the TTL of the same record in each answer. Record the configured
-minimum, authoritative TTL, returned TTLs, and elapsed time.
-
-Restore the original cache settings and remove the experimental
-min-cache-ttl line after the experiment. Restart the AP again.
-
-### Results
-
-Copy each client's raw files into the corresponding AP session folder.
-
-Check every query's status and answer. Retain failures, but do not treat
-timeouts, SERVFAIL, or NXDOMAIN as valid successful-response measurements.
-Repeat incomplete runs until each condition has at least 100 valid samples.
-
-Extract Query time in milliseconds:
-
-```bash
-awk '/Query time:/{print $4}' dig.txt > dns_times_ms.txt
-```
-
-Plot the response-time distribution for each condition. Report the mean
-and sample variance, including variation across the three repetitions.
-Keep the authoritative and AP TTL outputs as evidence.
-
+Outputs: DNS samples, mean/sample variance, CDF and (for TTL) record-by-record
+TTL comparisons. Failed queries, expired hit-cache runs and incomplete logs
+are rejected. Preserve all original logs.
 
 ## A-2 HTTP Segment Completion Time
 
-Use the existing scripts:
-- `scripts/http_segments.sh`: generate the files on the AP.
-- `scripts/http_fetch.sh`: download the files sequentially on each client.
-- `scripts/l2_session.sh`: run the existing logger and optional controller.
+A stays within 1 m of the AP; B stays at the selected far position.
+Prepare the existing HTTP files once on the AP:
+```bash
+sudo ./scripts/http_segments.sh 100 2097152
+```
 
-A stays within 1 m of the AP. B stays at the selected far position.
-Keep the same devices and positions for controller OFF and ON.
+The exact existing file size is 2,097,152 bytes (2 MiB); record it in the report.
 
-The existing HTTP script requires Bash and curl. On a Windows client,
-use Git Bash; these Bash commands do not run directly in PowerShell.
+### Measuring (3 reps per condition)
 
-### Prepare the files — AP
+On the **AP**:
+```bash
+sudo ./scripts/measure_a2.sh ctrl_off <rep> 900
+sudo ./scripts/measure_a2.sh ctrl_on <rep> 900
+```
 
-Start the AP normally, then generate the segments:
+After START, run on **A and B simultaneously** (Linux Bash / Windows Git Bash):
+```bash
+# Client A
+bash scripts/http_fetch.sh 100 192.168.50.1:8080 | tee http_A.txt
+# Client B
+bash scripts/http_fetch.sh 100 192.168.50.1:8080 | tee http_B.txt
+```
+
+Each client downloads 100 files sequentially. Do not run iperf3 for A-2.
+Keep the AP session running until both clients finish; increase 900 if needed.
+Both client logs must end with `# COMPLETE`. Copy them into the AP session folder.
+
+### Analysis
 
 ```bash
-sudo bash scripts/http_segments.sh 100 2097152
+python3 analysis/week3.py --a2 logs/<session_folder>
+# After all A-1/A-2 repetitions, generate the combined results and DNS plot:
+python3 analysis/week3.py --logs logs --plot
 ```
 
-This preserves the existing generator's exact file size:
-2,097,152 bytes per segment (2 MiB). Record this size in the report.
+Outputs: each client's HTTP p95 and the mean/sample variance across repetitions
+in `analysis/out/week3/`. Analysis uses curl's request-to-completion duration
+and checks the AP access log for concurrent starts and session coverage.
+The two-second start tolerance reflects access-log resolution; coordinate starts.
+Plotting requires matplotlib (`sudo apt install python3-matplotlib`).
 
-### Controller OFF — AP
+## X-1 Cross-layer Interaction
 
-Reuse the existing L-2 session wrapper:
+Generate HTTP files as shown under A-2. All eight conditions use the same IFB
+path: `above` puts fq_codel under WLAN HTB; `below` puts it before HTB on IFB.
+
+### Measuring (3 reps per combination)
+
+On the **AP**:
+```bash
+sudo ./scripts/x1_session.sh ctrl_off pfifo_fast above <rep> 900
+sudo ./scripts/x1_session.sh ctrl_on  pfifo_fast above <rep> 900
+sudo ./scripts/x1_session.sh ctrl_off fq_codel   above <rep> 900
+sudo ./scripts/x1_session.sh ctrl_on  fq_codel   above <rep> 900
+```
+
+Repeat all four with `below` instead of `above`: 2 placements × 4 conditions × 3 reps.
+Keep A/B positions fixed. Do not mix earlier no-IFB runs into this comparison.
+
+After START, run on **A and B simultaneously**:
+```bash
+# Client A
+python3 scripts/crosslayer_client.py throughput A --duration 70
+# Client B
+python3 scripts/crosslayer_client.py throughput B --duration 70
+```
+
+When BOTH finish, start HTTP measurements together in the same AP session:
+```bash
+# Client A
+python3 scripts/crosslayer_client.py http A
+# Client B
+python3 scripts/crosslayer_client.py http B
+```
+
+Windows: use `python` instead of `python3`. Copy the client script to both devices;
+Python 3, iperf3 and curl must be available. Start HTTP within two seconds.
+Results upload automatically to the AP; retain local `client_logs/` copies.
+Choose an AP duration covering both phases. Overruns/failed downloads are invalid.
+
+### Analysis
 
 ```bash
-sudo bash scripts/l2_session.sh off 1 900
+python3 analysis/week2.py --x1 logs/<session_folder>
+# Full comparison after all repetitions:
+python3 analysis/week2.py --x1 logs --plot
 ```
 
-The wrapper prints an iperf3 instruction because it was written for L-2.
-For A-2, run the HTTP commands below instead; do not start iperf3.
+Outputs: aggregate throughput, loaded RTT, A/B HTTP p95, repeated-run statistics
+and combined-effect comparison in `analysis/out/X-1/`.
+Queue setup must be verified on the actual Ubuntu AP before collecting results.
 
-The output folder still contains `L-2` in its name. Identify this run as
-A-2 in the measurement log, and copy the HTTP results into that folder.
+## X-2 Long-run Measurement
 
-### Start BOTH clients together
+Create `positions.txt` in the repository root with six actual B position IDs,
+one per line: initial position followed by five moves. Keep A fixed.
 
-Client A:
+### Baselines (60 seconds × 3 reps per position)
+
+Put B at each position. On the **AP**:
+```bash
+sudo ./scripts/x2_session.sh --baseline <position_id> <rep> 90
+```
+
+After START, run on **A and B within ten seconds**:
+```bash
+# Client A
+python3 scripts/crosslayer_client.py throughput A --duration 75
+# Client B
+python3 scripts/crosslayer_client.py throughput B --duration 75
+```
+
+Create `logs/baselines.csv` with header `position,folder` and one row per baseline
+run. Folder paths are relative to that CSV, or absolute. Use actual session names.
+
+### Measuring (one 30-minute run)
+
+Put B at the first position. On the **AP**:
+```bash
+sudo ./scripts/x2_session.sh 1860 positions.txt
+```
+
+After START, run on **A and B within twenty seconds**:
+```bash
+# Client A
+python3 scripts/crosslayer_client.py throughput A --duration 1830
+# Client B
+python3 scripts/crosslayer_client.py throughput B --duration 1830
+```
+
+The common 30-minute window starts after both clients begin. At each five-minute
+reminder, move B; after actual arrival, record its position in another AP terminal:
+```bash
+python3 scripts/crosslayer_server.py mark <position_id>
+```
+
+Windows: use `python` instead of `python3`. Client logs upload automatically.
+Wait for normal completion; retain raw logs and actual movement records.
+
+### Analysis
 
 ```bash
-bash scripts/http_fetch.sh 100 192.168.50.1:8080 > http_A.txt
-echo "Exit status: $?"
+python3 analysis/week2.py --x2 logs/<session_folder> --baselines logs/baselines.csv --plot
 ```
 
-Client B:
-
-```bash
-bash scripts/http_fetch.sh 100 192.168.50.1:8080 > http_B.txt
-echo "Exit status: $?"
-```
-
-Each client downloads all 100 segments sequentially. Coordinate the start
-and record actual start/end times. Each command must finish with exit
-status 0 and produce 100 successful segment measurements.
-
-Keep the AP session active until BOTH clients finish. `900` is an example
-duration; use a longer duration if necessary. If the AP session ends during
-the downloads, repeat the run with sufficient time.
-
-### Controller ON — AP
-
-Repeat with:
-
-```bash
-sudo bash scripts/l2_session.sh on 1 900
-```
-
-Run the same HTTP commands on both clients together.
-
-Repeat OFF and ON with repetition numbers 1, 2, and 3:
-two conditions × three repetitions = six runs.
-
-### Results
-
-Copy `http_A.txt` and `http_B.txt` into each AP session folder.
-Retain the logger/controller output and record the measurement conditions.
-
-The HTTP log format is:
-
-```text
-segment_number completion_time_ms
-```
-
-For each client and each repetition, calculate the 95th percentile from
-all 100 successful completion times. For example, use Excel
-`PERCENTILE.INC(range, 0.95)`. Then report the mean and sample variance
-of the three per-run p95 values for each client and controller condition.
-
-Do not pool A and B or combine controller OFF and ON into one percentile.
-Do not include incomplete runs.
-
-The existing script measures elapsed time around the curl process, so
-its values include process-launch overhead. State this timing method
-when reporting the results.
-
-There is currently no standalone `--a1` or `--a2` analysis option in
-`analysis/week2.py`; the calculations above must be performed separately.
-
-The first command tests analysis and the capture protocol using synthetic data;
-the second checks real Linux queue forwarding in isolated namespaces. Neither
-replaces checking the actual Wi-Fi AP, driver, and client setup before measurement.
+Outputs: the full 1800-second series, same-position baselines, intervals at or below
+80% of baseline, and raw-log references in `analysis/out/X-2/`.
+Use the evidence to explain the cause; automatic layer indicators are not causal proof.
