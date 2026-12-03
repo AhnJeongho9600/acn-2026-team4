@@ -283,12 +283,17 @@ python3 analysis/week2.py --x1 logs --plot # Full comparison after all repetitio
 
 ## X-2 Long-run Measurement
 
-Create `positions.txt` with six actual B position IDs, one per line (initial position + five moves).
+Choose two actual B positions, P1 and P2, and alternate every five minutes.
+On the **AP**, create `positions.txt` in visit order (initial position + five moves):
+```bash
+printf 'P1\nP2\nP1\nP2\nP1\nP2\n' > positions.txt
+```
 Keep A fixed. Use Ubuntu Bash / Windows Git Bash for the client commands.
 
 ### Baselines (60 seconds × 3 reps per position)
 
-Put B at each position. On the **AP**, then on **A and B together**:
+Measure P1 three times and P2 three times (six baseline runs total).
+Put B at the matching position. On the **AP**, then on **A and B together**:
 ```bash
 sudo ./scripts/x2_session.sh --baseline <position_id> <rep> 90 # AP
 bash scripts/iperf_fetch.sh A 75 | tee iperf3_A.txt # Client A
@@ -296,12 +301,13 @@ bash scripts/iperf_fetch.sh B 75 | tee iperf3_B.txt # Client B
 ```
 
 Copy both iperf logs and `ping_A.txt` into each AP folder.
-List every baseline in `logs/baselines.csv`: header `position,folder`, then one row per run.
+List the six baselines in `logs/baselines.csv`: header `position,folder`, then one row per run.
+Reuse these P1/P2 baselines for later visits; do not duplicate rows in the CSV.
 Use the actual position ID and folder name; paths are relative to the CSV or absolute.
 
 ### Measuring (one 30-minute run)
 
-Put B at the initial position. On the **AP**, then on **A and B together**:
+Put B at P1. On the **AP**, then on **A and B together**:
 ```bash
 sudo ./scripts/x2_session.sh 1860 positions.txt # AP
 bash scripts/iperf_fetch.sh A 1830 | tee iperf3_A.txt # Client A
@@ -314,7 +320,7 @@ At each five-minute reminder, move B. After arrival, record the ACTUAL time in a
 echo "$(date +%s.%N) P2" >> logs/<session_folder>/moves.txt
 ```
 
-Replace P2 with each actual next position ID; the initial entry is created automatically.
+Record P2, P1, P2, P1, P2 at successive moves; the initial P1 entry is created automatically.
 After normal completion, copy both iperf logs and `ping_A.txt` into the AP folder.
 
 ### Analysis
