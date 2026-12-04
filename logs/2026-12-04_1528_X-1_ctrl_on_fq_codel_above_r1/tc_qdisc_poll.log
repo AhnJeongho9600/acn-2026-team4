@@ -1,0 +1,3206 @@
+=== 2026-12-04T15:28:06.252669260+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:07.261593590+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:08.271793705+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:09.282525279+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 762652 bytes 519 pkt (dropped 0, overlimits 30 requeues 0) 
+ backlog 59046b 5p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1643396 bytes 1116 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:10.294089791+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 5163264 bytes 3454 pkt (dropped 0, overlimits 745 requeues 0) 
+ backlog 183248b 41p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 10693024 bytes 7152 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:11.305406936+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 9552083 bytes 6391 pkt (dropped 0, overlimits 1713 requeues 0) 
+ backlog 89326b 15p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 19282818 bytes 12900 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:12.316294343+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 13930475 bytes 9300 pkt (dropped 0, overlimits 2537 requeues 0) 
+ backlog 516382b 145p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 28893714 bytes 19286 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:13.327074467+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 18597709 bytes 12406 pkt (dropped 0, overlimits 3408 requeues 0) 
+ backlog 388186b 79p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 37971790 bytes 25326 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:14.338288897+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 22168339 bytes 14773 pkt (dropped 0, overlimits 4134 requeues 0) 
+ backlog 450260b 105p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 45237198 bytes 30142 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:15.349223470+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 26864481 bytes 17899 pkt (dropped 0, overlimits 5030 requeues 0) 
+ backlog 422460b 98p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 54573882 bytes 36358 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:16.359696565+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 31499769 bytes 20982 pkt (dropped 0, overlimits 6011 requeues 0) 
+ backlog 323084b 50p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 63645706 bytes 42392 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:17.370815195+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 35472023 bytes 23619 pkt (dropped 0, overlimits 6864 requeues 0) 
+ backlog 51476b 17p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 71046998 bytes 47306 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:18.378624057+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 39215751 bytes 26114 pkt (dropped 0, overlimits 7522 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 78431502 bytes 52228 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:19.386064313+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 43377527 bytes 28878 pkt (dropped 0, overlimits 8212 requeues 0) 
+ backlog 171082b 49p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 87097218 bytes 57982 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:20.396753898+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 47081587 bytes 31343 pkt (dropped 0, overlimits 8810 requeues 0) 
+ backlog 95984b 29p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 94355142 bytes 62814 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:21.406122714+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 50529205 bytes 33634 pkt (dropped 0, overlimits 9492 requeues 0) 
+ backlog 167506b 35p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 101393422 bytes 67490 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:22.416241268+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 54652229 bytes 36382 pkt (dropped 0, overlimits 10128 requeues 0) 
+ backlog 308910b 51p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 109922278 bytes 73174 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:23.427106555+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 59244535 bytes 39436 pkt (dropped 0, overlimits 11042 requeues 0) 
+ backlog 51476b 8p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 118592022 bytes 78940 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:24.438026381+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 63589559 bytes 42322 pkt (dropped 0, overlimits 11940 requeues 0) 
+ backlog 261922b 78p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 127702962 bytes 84990 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:25.449627518+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 67901495 bytes 45183 pkt (dropped 0, overlimits 12857 requeues 0) 
+ backlog 339190b 92p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 136481370 bytes 90816 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:26.460526296+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 72435623 bytes 48197 pkt (dropped 0, overlimits 13874 requeues 0) 
+ backlog 223524b 30p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 145318294 bytes 96690 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:27.468394245+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 76827027 bytes 51119 pkt (dropped 0, overlimits 14663 requeues 0) 
+ backlog 400662b 89p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 154455378 bytes 102768 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:28.476012382+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 81298377 bytes 54095 pkt (dropped 0, overlimits 15545 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 162596754 bytes 108190 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:29.487775956+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 85271109 bytes 56737 pkt (dropped 0, overlimits 16396 requeues 0) 
+ backlog 175624b 51p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 170893466 bytes 113706 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:30.499676169+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 87109293 bytes 57963 pkt (dropped 0, overlimits 16647 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 174218586 bytes 115926 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:31.510427343+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 90657801 bytes 60318 pkt (dropped 0, overlimits 17021 requeues 0) 
+ backlog 54504b 18p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 181424610 bytes 120708 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:32.521948257+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 91517229 bytes 60896 pkt (dropped 0, overlimits 17058 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 183034458 bytes 121792 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:33.533058681+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 92801681 bytes 61760 pkt (dropped 0, overlimits 17313 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 185603362 bytes 123520 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:34.545044250+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 93266379 bytes 62080 pkt (dropped 0, overlimits 17335 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 186532758 bytes 124160 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:35.556990657+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 97365583 bytes 64796 pkt (dropped 0, overlimits 18200 requeues 0) 
+ backlog 410294b 109p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 195551754 bytes 130134 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:36.567822802+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 99182767 bytes 66010 pkt (dropped 0, overlimits 18458 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 198365534 bytes 132020 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:37.579294294+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 100398501 bytes 66827 pkt (dropped 0, overlimits 18522 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 200797002 bytes 133654 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:38.587645093+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 101587047 bytes 67624 pkt (dropped 0, overlimits 18702 requeues 0) 
+ backlog 77214b 24p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 203328522 bytes 135350 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:39.591766740+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 104356753 bytes 69468 pkt (dropped 0, overlimits 19129 requeues 0) 
+ backlog 175624b 41p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 209064754 bytes 139168 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:40.602124477+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 108902955 bytes 72482 pkt (dropped 0, overlimits 19977 requeues 0) 
+ backlog 482966b 129p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 218771842 bytes 145602 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:41.613998331+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 113457775 bytes 75507 pkt (dropped 0, overlimits 20667 requeues 0) 
+ backlog 607006b 106p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 228129562 bytes 151816 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:42.624612277+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 117264473 bytes 78035 pkt (dropped 0, overlimits 21225 requeues 0) 
+ backlog 510218b 142p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 235549382 bytes 156744 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:43.635651448+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 121677545 bytes 80956 pkt (dropped 0, overlimits 22154 requeues 0) 
+ backlog 322482b 72p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 244000054 bytes 162338 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:44.646914854+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 126100331 bytes 83881 pkt (dropped 0, overlimits 23122 requeues 0) 
+ backlog 399696b 95p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 253000054 bytes 168290 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:45.658124470+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 130669607 bytes 86908 pkt (dropped 0, overlimits 23885 requeues 0) 
+ backlog 330052b 61p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 261999318 bytes 174252 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:46.668041552+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 135082312 bytes 89835 pkt (dropped 0, overlimits 24741 requeues 0) 
+ backlog 393694b 90p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 270952012 bytes 180192 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:47.674871770+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 139442934 bytes 92731 pkt (dropped 0, overlimits 25470 requeues 0) 
+ backlog 385158b 71p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 279656184 bytes 185972 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:48.682547461+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 144209844 bytes 95900 pkt (dropped 0, overlimits 26364 requeues 0) 
+ backlog 206870b 64p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 288833428 bytes 192074 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:49.693973149+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 147340512 bytes 97987 pkt (dropped 0, overlimits 26724 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 294681024 bytes 195974 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:50.740901223+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 148781708 bytes 98953 pkt (dropped 0, overlimits 26855 requeues 0) 
+ backlog 22710b 9p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 297608836 bytes 197936 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:51.752884102+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 150222512 bytes 99915 pkt (dropped 0, overlimits 27042 requeues 0) 
+ backlog 127274b 48p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 300699572 bytes 200000 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:52.764029106+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 151810120 bytes 100973 pkt (dropped 0, overlimits 27403 requeues 0) 
+ backlog 389196b 102p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 304398632 bytes 202462 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:53.775360526+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 154282304 bytes 102617 pkt (dropped 0, overlimits 27852 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 308564608 bytes 205234 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:54.787064147+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 156687360 bytes 104219 pkt (dropped 0, overlimits 28075 requeues 0) 
+ backlog 3126b 2p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 313380972 bytes 208444 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:55.834752322+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 158323184 bytes 105326 pkt (dropped 0, overlimits 28283 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 316646368 bytes 210652 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:56.846910013+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 159160252 bytes 105894 pkt (dropped 0, overlimits 28476 requeues 0) 
+ backlog 19682b 8p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 318359868 bytes 211814 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:57.858852365+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 162280948 bytes 107965 pkt (dropped 0, overlimits 28952 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 324561896 bytes 215930 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:58.870453455+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 165287972 bytes 109976 pkt (dropped 0, overlimits 29475 requeues 0) 
+ backlog 113746b 42p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 330803436 bytes 220106 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:28:59.881928718+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 166500260 bytes 110790 pkt (dropped 0, overlimits 29709 requeues 0) 
+ backlog 280482b 103p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 333561484 bytes 221958 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:00.893515743+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 167438491 bytes 111434 pkt (dropped 0, overlimits 29979 requeues 0) 
+ backlog 109008b 37p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 335094998 bytes 223012 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:01.905120304+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 168113367 bytes 111891 pkt (dropped 0, overlimits 30213 requeues 0) 
+ backlog 342458b 124p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 336911650 bytes 224240 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:02.916702202+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 168830336 bytes 112383 pkt (dropped 0, overlimits 30452 requeues 0) 
+ backlog 409270b 151p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 338479212 bytes 225316 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:03.928754522+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 169384926 bytes 112763 pkt (dropped 0, overlimits 30636 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 338769852 bytes 225526 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:04.940868473+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 169609586 bytes 112917 pkt (dropped 0, overlimits 30636 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 339219172 bytes 225834 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:05.987861927+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 170239758 bytes 113337 pkt (dropped 0, overlimits 30675 requeues 0) 
+ backlog 54504b 18p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 340588524 bytes 226746 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:06.998509113+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 174701022 bytes 116290 pkt (dropped 0, overlimits 31403 requeues 0) 
+ backlog 78728b 17p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 349559500 bytes 232684 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:08.008324582+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 179126108 bytes 119218 pkt (dropped 0, overlimits 31985 requeues 0) 
+ backlog 339136b 58p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 358930488 bytes 238884 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:09.019671368+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 182542252 bytes 121486 pkt (dropped 0, overlimits 32598 requeues 0) 
+ backlog 66886b 36p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 365218276 bytes 243066 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:10.030925671+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 183412680 bytes 122073 pkt (dropped 0, overlimits 32763 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 366825360 bytes 244146 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:11.042610308+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 185936006 bytes 123750 pkt (dropped 0, overlimits 33050 requeues 0) 
+ backlog 362140b 127p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 372596292 bytes 247984 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:12.054279011+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 187471146 bytes 124777 pkt (dropped 0, overlimits 33334 requeues 0) 
+ backlog 75700b 28p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 375093692 bytes 249654 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:13.065801264+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 189999118 bytes 126459 pkt (dropped 0, overlimits 33737 requeues 0) 
+ backlog 151498b 59p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 380301232 bytes 253120 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:14.077148255+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 193238224 bytes 128608 pkt (dropped 0, overlimits 34334 requeues 0) 
+ backlog 75700b 27p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 386627848 bytes 257316 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:15.088361609+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 195090420 bytes 129845 pkt (dropped 0, overlimits 34712 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 390180840 bytes 259690 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:16.100233736+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 198613712 bytes 132181 pkt (dropped 0, overlimits 35224 requeues 0) 
+ backlog 315878b 89p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 397859180 bytes 264780 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:17.111787263+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 202292642 bytes 134625 pkt (dropped 0, overlimits 35733 requeues 0) 
+ backlog 395448b 145p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 405376180 bytes 269778 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:18.123685262+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 203954284 bytes 135730 pkt (dropped 0, overlimits 36165 requeues 0) 
+ backlog 253842b 97p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 408416252 bytes 271806 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:19.134092662+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 205280864 bytes 136620 pkt (dropped 0, overlimits 36453 requeues 0) 
+ backlog 404762b 142p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 411371252 bytes 273784 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:20.145751160+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 207554356 bytes 138153 pkt (dropped 0, overlimits 37016 requeues 0) 
+ backlog 130204b 44p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 415369120 bytes 276478 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:21.157799212+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 211156364 bytes 140548 pkt (dropped 0, overlimits 37206 requeues 0) 
+ backlog 3374b 2p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 422319476 bytes 281102 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:22.170064360+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 214525166 bytes 142791 pkt (dropped 0, overlimits 37420 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 429050332 bytes 285582 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:23.181900304+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 218847506 bytes 145668 pkt (dropped 0, overlimits 37903 requeues 0) 
+ backlog 345892b 38p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 438386796 bytes 291796 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:24.191317660+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 221656239 bytes 147556 pkt (dropped 0, overlimits 38030 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 443312478 bytes 295112 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:25.199124544+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 225273586 bytes 149972 pkt (dropped 0, overlimits 38167 requeues 0) 
+ backlog 36810b 5p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 450620792 bytes 299994 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:26.207477472+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 228776857 bytes 152319 pkt (dropped 0, overlimits 38288 requeues 0) 
+ backlog 308856b 12p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 458171426 bytes 305046 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:27.215481277+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 232638637 bytes 154887 pkt (dropped 0, overlimits 38647 requeues 0) 
+ backlog 110522b 14p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 465498318 bytes 309920 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:28.223742957+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 234838215 bytes 156357 pkt (dropped 0, overlimits 38843 requeues 0) 
+ backlog 25836b 11p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 469728102 bytes 312750 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:29.232883644+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 235794959 bytes 157000 pkt (dropped 0, overlimits 39057 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 471589918 bytes 314000 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:30.244304813+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 236670435 bytes 157592 pkt (dropped 0, overlimits 39181 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 473340870 bytes 315184 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:31.255818157+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 239138299 bytes 159231 pkt (dropped 0, overlimits 39582 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 478276598 bytes 318462 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:32.267346830+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 242983363 bytes 161805 pkt (dropped 0, overlimits 39747 requeues 0) 
+ backlog 67710b 5p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 486102146 bytes 323700 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:33.278474900+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 246142645 bytes 163922 pkt (dropped 0, overlimits 39982 requeues 0) 
+ backlog 163708b 59p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 492612706 bytes 328064 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:34.286824138+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 248062357 bytes 165209 pkt (dropped 0, overlimits 40250 requeues 0) 
+ backlog 66616b 26p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 496257946 bytes 330506 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:35.297908908+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 250913379 bytes 167109 pkt (dropped 0, overlimits 40468 requeues 0) 
+ backlog 213474b 13p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 502253706 bytes 334500 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:36.309393502+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 253002679 bytes 168507 pkt (dropped 0, overlimits 40737 requeues 0) 
+ backlog 37850b 13p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 506081058 bytes 337064 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:37.317373210+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 255576908 bytes 170223 pkt (dropped 0, overlimits 40898 requeues 0) 
+ backlog 25738b 10p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 511205292 bytes 340480 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:38.322443732+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 258135201 bytes 171918 pkt (dropped 0, overlimits 41092 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 516270402 bytes 343836 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:39.331642941+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 260384625 bytes 173409 pkt (dropped 0, overlimits 41313 requeues 0) 
+ backlog 315558b 71p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 521400366 bytes 347236 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:40.343087291+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 262662993 bytes 174925 pkt (dropped 0, overlimits 41465 requeues 0) 
+ backlog 658590b 35p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 526643166 bytes 350720 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:41.354679419+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 265059275 bytes 176513 pkt (dropped 0, overlimits 41571 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 530118550 bytes 353026 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:42.365832084+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 266860555 bytes 177708 pkt (dropped 0, overlimits 41692 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 533721110 bytes 355416 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:43.376324804+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 267949175 bytes 178428 pkt (dropped 0, overlimits 41735 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 535898350 bytes 356856 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:44.387604965+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 269730405 bytes 179607 pkt (dropped 0, overlimits 42026 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 539460810 bytes 359214 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:45.398955451+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 272448527 bytes 181410 pkt (dropped 0, overlimits 42169 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 544897054 bytes 362820 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:46.410522268+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 274182437 bytes 182560 pkt (dropped 0, overlimits 42226 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 548364874 bytes 365120 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:47.418775273+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 276647929 bytes 184190 pkt (dropped 0, overlimits 42845 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 553295858 bytes 368380 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:48.426882419+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 277258771 bytes 184595 pkt (dropped 0, overlimits 42868 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 554517542 bytes 369190 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:49.438612021+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 278784873 bytes 185612 pkt (dropped 0, overlimits 43011 requeues 0) 
+ backlog 202876b 51p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 557975498 bytes 371492 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:50.449465271+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 280890467 bytes 187008 pkt (dropped 0, overlimits 43223 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 561780934 bytes 374016 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:51.459526689+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 282410577 bytes 188013 pkt (dropped 0, overlimits 43401 requeues 0) 
+ backlog 364874b 49p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 565550902 bytes 376508 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:52.469263568+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 285494709 bytes 190064 pkt (dropped 0, overlimits 43531 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 570989418 bytes 380128 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:53.479854881+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 287639538 bytes 191490 pkt (dropped 0, overlimits 43565 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 575279076 bytes 382980 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:54.491694568+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 290860238 bytes 193632 pkt (dropped 0, overlimits 43662 requeues 0) 
+ backlog 39364b 1p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 581799204 bytes 387316 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:55.503696796+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 293464530 bytes 195364 pkt (dropped 0, overlimits 43830 requeues 0) 
+ backlog 415482b 66p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 587760024 bytes 391278 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:56.514933847+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 296064900 bytes 197088 pkt (dropped 0, overlimits 44066 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 592129800 bytes 394176 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:57.526689672+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 297521054 bytes 198056 pkt (dropped 0, overlimits 44138 requeues 0) 
+ backlog 470854b 29p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 595983816 bytes 396734 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:58.538275436+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 300243946 bytes 199866 pkt (dropped 0, overlimits 44412 requeues 0) 
+ backlog 316318b 13p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 601120528 bytes 400150 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:29:59.549774467+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 303710692 bytes 202162 pkt (dropped 0, overlimits 44616 requeues 0) 
+ backlog 266464b 26p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 607954312 bytes 404676 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:00.560732124+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 306714489 bytes 204164 pkt (dropped 0, overlimits 44809 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 613428978 bytes 408328 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:01.572172821+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 307204365 bytes 204501 pkt (dropped 0, overlimits 44809 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 614408730 bytes 409002 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:02.582910208+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 309234030 bytes 205847 pkt (dropped 0, overlimits 44998 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 618468060 bytes 411694 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:03.592485587+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 311079692 bytes 207080 pkt (dropped 0, overlimits 45179 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 622159384 bytes 414160 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:04.604045634+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 314225432 bytes 209175 pkt (dropped 0, overlimits 45237 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 628450864 bytes 418350 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:05.616269039+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 316570022 bytes 210733 pkt (dropped 0, overlimits 45332 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 633140044 bytes 421466 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:06.636197090+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 318750446 bytes 212183 pkt (dropped 0, overlimits 45439 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 637500892 bytes 424366 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:07.646982509+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 321955038 bytes 214312 pkt (dropped 0, overlimits 45562 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 643910076 bytes 428624 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:08.658502918+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 324039490 bytes 215695 pkt (dropped 0, overlimits 45636 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 648078980 bytes 431390 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:09.670685799+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 324956974 bytes 216301 pkt (dropped 0, overlimits 45641 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 649913948 bytes 432602 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:10.682034915+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 327328598 bytes 217869 pkt (dropped 0, overlimits 46011 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 654657196 bytes 435738 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:11.728585388+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 329580192 bytes 219387 pkt (dropped 0, overlimits 46276 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 659160384 bytes 438774 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:12.740047513+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 330762582 bytes 220172 pkt (dropped 0, overlimits 46319 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 661525164 bytes 440344 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:13.751886569+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 332229183 bytes 221166 pkt (dropped 0, overlimits 46428 requeues 0) 
+ backlog 172662b 25p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 664803690 bytes 442562 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:14.763874496+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 333943164 bytes 222300 pkt (dropped 0, overlimits 46727 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 667886328 bytes 444600 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:15.775140524+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 335381764 bytes 223262 pkt (dropped 0, overlimits 46766 requeues 0) 
+ backlog 202930b 20p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 671169388 bytes 446794 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:16.786769104+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 338205282 bytes 225138 pkt (dropped 0, overlimits 46957 requeues 0) 
+ backlog 149338b 16p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 676709240 bytes 450474 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:17.798334179+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 339980818 bytes 226314 pkt (dropped 0, overlimits 47099 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 679961636 bytes 452628 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:18.810507991+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 340845972 bytes 226890 pkt (dropped 0, overlimits 47099 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 681691944 bytes 453780 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:19.819847122+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 343231986 bytes 228483 pkt (dropped 0, overlimits 47193 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 686463972 bytes 456966 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:20.829522077+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 346377752 bytes 230567 pkt (dropped 0, overlimits 47433 requeues 0) 
+ backlog 109062b 8p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 692973628 bytes 461280 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:21.840033978+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 348507890 bytes 231978 pkt (dropped 0, overlimits 47554 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 697015780 bytes 463956 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:22.852720875+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 349498600 bytes 232638 pkt (dropped 0, overlimits 47561 requeues 0) 
+ backlog 133232b 44p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 699263664 bytes 465452 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:23.863118801+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 351754226 bytes 234131 pkt (dropped 0, overlimits 47926 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 703508452 bytes 468262 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:24.873765070+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 352828498 bytes 234847 pkt (dropped 0, overlimits 48049 requeues 0) 
+ backlog 15140b 2p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 705687276 bytes 469714 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:25.884614642+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 354770266 bytes 236133 pkt (dropped 0, overlimits 48225 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 709540532 bytes 472266 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:26.895448124+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 357549171 bytes 237972 pkt (dropped 0, overlimits 48699 requeues 0) 
+ backlog 161130b 46p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 715420602 bytes 476158 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:27.907133752+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 359480198 bytes 239257 pkt (dropped 0, overlimits 48986 requeues 0) 
+ backlog 507244b 42p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 719974884 bytes 479186 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:28.917654397+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 361250938 bytes 240431 pkt (dropped 0, overlimits 49230 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 722501876 bytes 480862 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:29.929745841+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 363928004 bytes 242201 pkt (dropped 0, overlimits 49751 requeues 0) 
+ backlog 6056b 2p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 727868120 bytes 484410 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:30.941874814+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 365703492 bytes 243378 pkt (dropped 0, overlimits 49978 requeues 0) 
+ backlog 89840b 11p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 731586664 bytes 486876 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:31.952958859+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 368932782 bytes 245525 pkt (dropped 0, overlimits 50155 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 737865564 bytes 491050 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:32.964859703+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 371064276 bytes 246941 pkt (dropped 0, overlimits 50200 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 742128552 bytes 493882 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:33.976762149+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 375064274 bytes 249595 pkt (dropped 0, overlimits 50437 requeues 0) 
+ backlog 79Kb 15p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 750290324 bytes 499298 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:34.987979979+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 377233096 bytes 251040 pkt (dropped 0, overlimits 50558 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 754466192 bytes 502080 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:35.999481591+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 378787131 bytes 252076 pkt (dropped 0, overlimits 50674 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 757574262 bytes 504152 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:37.011699780+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 381620326 bytes 253953 pkt (dropped 0, overlimits 50930 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 763240652 bytes 507906 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:38.023370899+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 384172212 bytes 255648 pkt (dropped 0, overlimits 51104 requeues 0) 
+ backlog 177784b 41p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 768699992 bytes 511532 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:39.031456335+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 385924522 bytes 256815 pkt (dropped 0, overlimits 51270 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 771849044 bytes 513630 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:40.039139618+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 388349516 bytes 258421 pkt (dropped 0, overlimits 51559 requeues 0) 
+ backlog 428516b 39p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 777556064 bytes 517410 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:41.049614940+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 391118470 bytes 260259 pkt (dropped 0, overlimits 51770 requeues 0) 
+ backlog 98410b 5p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 782433760 bytes 520648 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:42.060277822+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 393969222 bytes 262152 pkt (dropped 0, overlimits 51937 requeues 0) 
+ backlog 123236b 21p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 788184916 bytes 524468 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:43.072379833+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 396193070 bytes 263629 pkt (dropped 0, overlimits 52110 requeues 0) 
+ backlog 330052b 37p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 793046244 bytes 527694 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:44.082665337+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 397517494 bytes 264510 pkt (dropped 0, overlimits 52276 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 795059212 bytes 529036 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:45.093249347+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 399825398 bytes 266047 pkt (dropped 0, overlimits 52580 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 799650796 bytes 532094 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:46.103864784+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 401313324 bytes 267039 pkt (dropped 0, overlimits 52595 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 802626648 bytes 534078 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:47.114647295+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 403107272 bytes 268237 pkt (dropped 0, overlimits 52603 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 806214544 bytes 536474 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:48.126966150+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 403800998 bytes 268697 pkt (dropped 0, overlimits 52607 requeues 0) 
+ backlog 104466b 36p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 807810928 bytes 537532 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:49.138275182+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 406021276 bytes 270166 pkt (dropped 0, overlimits 52865 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 812042552 bytes 540332 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:50.149524961+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 406656634 bytes 270590 pkt (dropped 0, overlimits 52895 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 813313268 bytes 541180 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:51.161538323+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 407355012 bytes 271054 pkt (dropped 0, overlimits 53099 requeues 0) 
+ backlog 131718b 47p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 814973460 bytes 542282 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:52.205715216+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 408132067 bytes 271572 pkt (dropped 0, overlimits 53312 requeues 0) 
+ backlog 202876b 70p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 816669886 bytes 543412 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:53.216590241+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 408923409 bytes 272100 pkt (dropped 0, overlimits 53516 requeues 0) 
+ backlog 93868b 23p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 818034554 bytes 544324 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:54.228411955+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 409743997 bytes 272642 pkt (dropped 0, overlimits 53717 requeues 0) 
+ backlog 113550b 28p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 819715094 bytes 545434 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:55.240438823+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 410532791 bytes 273163 pkt (dropped 0, overlimits 53839 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 821065582 bytes 546326 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:56.252439548+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 410998647 bytes 273476 pkt (dropped 0, overlimits 53848 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 821997294 bytes 546952 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:57.264883520+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 411640649 bytes 273901 pkt (dropped 0, overlimits 53898 requeues 0) 
+ backlog 15140b 6p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 823311578 bytes 547822 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:58.277218376+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 412258427 bytes 274310 pkt (dropped 0, overlimits 54061 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 824516854 bytes 548620 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:30:59.289343366+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 412560356 bytes 274512 pkt (dropped 0, overlimits 54086 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 825120712 bytes 549024 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:00.301136579+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 412855586 bytes 274707 pkt (dropped 0, overlimits 54086 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 825711172 bytes 549414 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:01.313579262+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 413078561 bytes 274874 pkt (dropped 0, overlimits 54086 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 826157122 bytes 549748 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:02.325735663+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 413433530 bytes 275111 pkt (dropped 0, overlimits 54086 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 826867060 bytes 550222 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:03.337461813+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 413806016 bytes 275358 pkt (dropped 0, overlimits 54086 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 827612032 bytes 550716 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:04.348713317+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 414208740 bytes 275624 pkt (dropped 0, overlimits 54086 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 828417480 bytes 551248 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:05.360820363+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 414879442 bytes 276067 pkt (dropped 0, overlimits 54086 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 829758884 bytes 552134 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:06.408674553+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 415638948 bytes 276573 pkt (dropped 0, overlimits 54201 requeues 0) 
+ backlog 109008b 39p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 831495912 bytes 553290 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:07.420479689+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 416405795 bytes 277098 pkt (dropped 0, overlimits 54464 requeues 0) 
+ backlog 72672b 28p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 832956934 bytes 554292 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:08.432552945+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 417189526 bytes 277622 pkt (dropped 0, overlimits 54639 requeues 0) 
+ backlog 68130b 25p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 834515312 bytes 555334 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:09.443881640+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 417603882 bytes 277901 pkt (dropped 0, overlimits 54673 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 835207764 bytes 555802 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:10.455721921+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 417749226 bytes 277997 pkt (dropped 0, overlimits 54673 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 835498452 bytes 555994 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:11.476507476+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 417920374 bytes 278111 pkt (dropped 0, overlimits 54673 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 835840748 bytes 556222 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:12.488035468+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 417967308 bytes 278142 pkt (dropped 0, overlimits 54673 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 835934616 bytes 556284 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:13.500255961+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 418200506 bytes 278297 pkt (dropped 0, overlimits 54673 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 836401012 bytes 556594 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:14.512272279+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 418469998 bytes 278475 pkt (dropped 0, overlimits 54673 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 836939996 bytes 556950 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:15.524284372+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 418798536 bytes 278692 pkt (dropped 0, overlimits 54673 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 837597072 bytes 557384 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:16.535784154+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 419570154 bytes 279206 pkt (dropped 0, overlimits 54886 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 839140308 bytes 558412 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:17.547732514+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 420678402 bytes 279938 pkt (dropped 0, overlimits 55038 requeues 0) 
+ backlog 7570b 3p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 841371944 bytes 559886 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:18.559756541+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 421450542 bytes 280448 pkt (dropped 0, overlimits 55085 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 842901084 bytes 560896 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:19.570234643+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 422344860 bytes 281044 pkt (dropped 0, overlimits 55114 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 844689720 bytes 562088 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:20.580914983+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 423192700 bytes 281604 pkt (dropped 0, overlimits 55179 requeues 0) 
+ backlog 152914b 53p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 846691228 bytes 563410 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:21.593173306+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 423944636 bytes 282105 pkt (dropped 0, overlimits 55427 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 847889272 bytes 564210 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:22.605289557+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 424754626 bytes 282640 pkt (dropped 0, overlimits 55685 requeues 0) 
+ backlog 101438b 35p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 849712128 bytes 565414 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:23.617405919+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 425617672 bytes 283211 pkt (dropped 0, overlimits 55977 requeues 0) 
+ backlog 109008b 38p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 851453360 bytes 566566 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:24.629458634+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 426530224 bytes 283820 pkt (dropped 0, overlimits 56186 requeues 0) 
+ backlog 199848b 70p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 853460144 bytes 567904 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:25.641883865+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 427370494 bytes 284375 pkt (dropped 0, overlimits 56468 requeues 0) 
+ backlog 31794b 11p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 854804576 bytes 568792 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:26.688778761+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 428156938 bytes 284897 pkt (dropped 0, overlimits 56674 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 856313876 bytes 569794 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:27.700555110+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 428951266 bytes 285426 pkt (dropped 0, overlimits 56690 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 857902532 bytes 570852 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:28.712332484+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 429956562 bytes 286090 pkt (dropped 0, overlimits 56779 requeues 0) 
+ backlog 3028b 1p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 859919180 bytes 572184 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:29.724422594+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 430778274 bytes 286639 pkt (dropped 0, overlimits 56888 requeues 0) 
+ backlog 43906b 8p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 861644360 bytes 573336 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:30.736539112+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 431553442 bytes 287151 pkt (dropped 0, overlimits 57048 requeues 0) 
+ backlog 113550b 40p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 863333984 bytes 574452 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:31.756469166+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 432261994 bytes 287619 pkt (dropped 0, overlimits 57261 requeues 0) 
+ backlog 243754b 81p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 865011496 bytes 575560 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:32.768519857+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 433110826 bytes 288184 pkt (dropped 0, overlimits 57485 requeues 0) 
+ backlog 90840b 23p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 866403332 bytes 576488 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:33.780447385+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 434160028 bytes 288877 pkt (dropped 0, overlimits 57739 requeues 0) 
+ backlog 78728b 22p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 868477512 bytes 577858 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:34.790504654+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 435184550 bytes 289559 pkt (dropped 0, overlimits 57900 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 870369100 bytes 579118 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:35.801058382+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 436203472 bytes 290232 pkt (dropped 0, overlimits 58235 requeues 0) 
+ backlog 205904b 71p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 872818752 bytes 580736 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:36.821615024+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 437346020 bytes 290991 pkt (dropped 0, overlimits 58569 requeues 0) 
+ backlog 36336b 6p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 874764712 bytes 582030 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:37.833366446+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 438134947 bytes 291514 pkt (dropped 0, overlimits 58592 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 876269894 bytes 583028 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:38.845231338+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 439246289 bytes 292249 pkt (dropped 0, overlimits 58672 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 878492578 bytes 584498 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:39.856840801+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 440190503 bytes 292877 pkt (dropped 0, overlimits 58673 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 880381006 bytes 585754 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:40.868517975+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 441324489 bytes 293626 pkt (dropped 0, overlimits 58804 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 882648978 bytes 587252 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:41.915432398+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 442399196 bytes 294343 pkt (dropped 0, overlimits 58927 requeues 0) 
+ backlog 40878b 15p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 884880148 bytes 588740 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:42.927248860+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 443113202 bytes 294826 pkt (dropped 0, overlimits 59007 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 886226404 bytes 589652 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:43.939093798+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 443661312 bytes 295189 pkt (dropped 0, overlimits 59007 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 887322624 bytes 590378 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:44.949765588+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 444540478 bytes 295775 pkt (dropped 0, overlimits 59163 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 889080956 bytes 591550 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:45.961402185+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 445194592 bytes 296208 pkt (dropped 0, overlimits 59173 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 890389184 bytes 592416 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:47.007226390+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 446113068 bytes 296819 pkt (dropped 0, overlimits 59285 requeues 0) 
+ backlog 30280b 11p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 892286696 bytes 593678 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:48.017851599+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 446894292 bytes 297335 pkt (dropped 0, overlimits 59357 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 893788584 bytes 594670 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:49.029296802+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 447545312 bytes 297765 pkt (dropped 0, overlimits 59357 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 895090624 bytes 595530 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:50.040592688+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 448189754 bytes 298195 pkt (dropped 0, overlimits 59357 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 896379508 bytes 596390 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:51.052265873+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 448733280 bytes 298554 pkt (dropped 0, overlimits 59357 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 897466560 bytes 597108 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:52.099302003+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 449537214 bytes 299085 pkt (dropped 0, overlimits 59436 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 899074428 bytes 598170 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:53.111205488+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 450201860 bytes 299524 pkt (dropped 0, overlimits 59436 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 900403720 bytes 599048 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:54.123495646+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 450987170 bytes 300048 pkt (dropped 0, overlimits 59623 requeues 0) 
+ backlog 186222b 68p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 902346784 bytes 600342 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:55.136142377+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 452040914 bytes 300744 pkt (dropped 0, overlimits 59994 requeues 0) 
+ backlog 216502b 76p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 904514832 bytes 601774 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:56.148265653+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 453165294 bytes 301491 pkt (dropped 0, overlimits 60250 requeues 0) 
+ backlog 107494b 37p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 906545576 bytes 603124 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:57.178229463+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 454362934 bytes 302283 pkt (dropped 0, overlimits 60629 requeues 0) 
+ backlog 31794b 11p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 908789456 bytes 604608 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:58.189032919+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 454755052 bytes 302547 pkt (dropped 0, overlimits 60684 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 909510104 bytes 605094 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:31:59.197480533+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 455539304 bytes 303065 pkt (dropped 0, overlimits 60684 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 911078608 bytes 606130 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:00.206849397+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 456310328 bytes 303577 pkt (dropped 0, overlimits 60743 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 912620656 bytes 607154 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:01.218366998+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 456940956 bytes 304027 pkt (dropped 0, overlimits 60882 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 913881912 bytes 608054 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:02.229190198+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 457679808 bytes 304521 pkt (dropped 0, overlimits 60885 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 915359616 bytes 609042 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:03.239807237+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 458412584 bytes 305005 pkt (dropped 0, overlimits 60950 requeues 0) 
+ backlog 101438b 37p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 917028044 bytes 610144 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:04.248191375+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 459114714 bytes 305475 pkt (dropped 0, overlimits 61188 requeues 0) 
+ backlog 12112b 2p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 918253652 bytes 610966 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:05.256613633+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 459994348 bytes 306056 pkt (dropped 0, overlimits 61440 requeues 0) 
+ backlog 21196b 7p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 920031088 bytes 612140 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:06.269151122+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 460728638 bytes 306541 pkt (dropped 0, overlimits 61520 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 921457276 bytes 613082 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:07.281410233+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 461160170 bytes 306827 pkt (dropped 0, overlimits 61537 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 922320340 bytes 613654 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:08.292964686+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 461333758 bytes 306946 pkt (dropped 0, overlimits 61537 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 922667516 bytes 613892 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:09.305285504+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 461553288 bytes 307091 pkt (dropped 0, overlimits 61537 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 923106576 bytes 614182 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:10.316215120+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 461822780 bytes 307269 pkt (dropped 0, overlimits 61537 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 923645560 bytes 614538 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:11.327391015+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 461992414 bytes 307382 pkt (dropped 0, overlimits 61537 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 923984828 bytes 614764 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:12.339199404+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 462165010 bytes 307496 pkt (dropped 0, overlimits 61537 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 924330020 bytes 614992 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:13.352328915+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 462861450 bytes 307956 pkt (dropped 0, overlimits 61574 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 925722900 bytes 615912 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:14.364843271+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 463524060 bytes 308398 pkt (dropped 0, overlimits 61578 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 927048120 bytes 616796 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:15.378039148+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 464196342 bytes 308843 pkt (dropped 0, overlimits 61705 requeues 0) 
+ backlog 6056b 2p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 928404796 bytes 617694 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:16.389802450+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 464877322 bytes 309303 pkt (dropped 0, overlimits 61879 requeues 0) 
+ backlog 154428b 37p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 930063500 bytes 618810 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:17.401236775+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 465560178 bytes 309755 pkt (dropped 0, overlimits 62055 requeues 0) 
+ backlog 109522b 28p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 931339400 bytes 619656 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:18.414323526+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 466331838 bytes 310270 pkt (dropped 0, overlimits 62200 requeues 0) 
+ backlog 115064b 32p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 932893804 bytes 620692 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:19.427974117+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 466789066 bytes 310572 pkt (dropped 0, overlimits 62306 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 933578132 bytes 621144 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:20.441708451+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 467252350 bytes 310878 pkt (dropped 0, overlimits 62333 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 934504700 bytes 621756 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:21.456243345+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 467868548 bytes 311285 pkt (dropped 0, overlimits 62384 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 935737096 bytes 622570 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:22.470095506+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 468314386 bytes 311585 pkt (dropped 0, overlimits 62408 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 936628772 bytes 623170 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:23.483050525+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 469060788 bytes 312078 pkt (dropped 0, overlimits 62497 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 938121576 bytes 624156 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:24.496167215+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 469531708 bytes 312390 pkt (dropped 0, overlimits 62514 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 939063416 bytes 624780 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:25.509005163+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 470074787 bytes 312754 pkt (dropped 0, overlimits 62592 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 940149574 bytes 625508 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:26.521855702+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 470461863 bytes 313028 pkt (dropped 0, overlimits 62592 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 940923726 bytes 626056 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:27.534995679+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 470906093 bytes 313324 pkt (dropped 0, overlimits 62592 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 941812186 bytes 626648 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:28.547581071+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 471357265 bytes 313622 pkt (dropped 0, overlimits 62592 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 942714530 bytes 627244 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:29.559565565+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 471661579 bytes 313823 pkt (dropped 0, overlimits 62592 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 943323158 bytes 627646 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:30.571711315+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 472261123 bytes 314219 pkt (dropped 0, overlimits 62592 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 944522246 bytes 628438 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:31.585264997+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 472772375 bytes 314562 pkt (dropped 0, overlimits 62592 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 945544750 bytes 629124 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:32.598594317+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 473567225 bytes 315087 pkt (dropped 0, overlimits 62687 requeues 0) 
+ backlog 46934b 16p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 947228318 bytes 630236 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:33.613338604+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 474269721 bytes 315551 pkt (dropped 0, overlimits 62933 requeues 0) 
+ backlog 142316b 49p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 948824074 bytes 631290 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:34.627025585+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 475029227 bytes 316057 pkt (dropped 0, overlimits 63107 requeues 0) 
+ backlog 66616b 24p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 950191686 bytes 632202 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:35.640866517+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 475883123 bytes 316621 pkt (dropped 0, overlimits 63393 requeues 0) 
+ backlog 75700b 28p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 951917646 bytes 633342 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:36.655272098+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 476247997 bytes 316862 pkt (dropped 0, overlimits 63432 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 952495994 bytes 633724 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:37.668867673+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 476643284 bytes 317125 pkt (dropped 0, overlimits 63432 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 953286568 bytes 634250 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:38.681855718+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 477149952 bytes 317464 pkt (dropped 0, overlimits 63432 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 954299904 bytes 634928 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:39.696119982+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 477263502 bytes 317539 pkt (dropped 0, overlimits 63432 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 954527004 bytes 635078 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:40.707678749+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 477532994 bytes 317717 pkt (dropped 0, overlimits 63432 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 955065988 bytes 635434 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:41.721267626+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 477710132 bytes 317834 pkt (dropped 0, overlimits 63432 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 955420264 bytes 635668 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:42.735067463+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 477956914 bytes 317997 pkt (dropped 0, overlimits 63432 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 955913828 bytes 635994 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:43.748851282+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 478064408 bytes 318068 pkt (dropped 0, overlimits 63432 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 956128816 bytes 636136 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:44.762879652+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 478262742 bytes 318199 pkt (dropped 0, overlimits 63432 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 956525484 bytes 636398 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:45.776480412+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 478415656 bytes 318300 pkt (dropped 0, overlimits 63432 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 956831312 bytes 636600 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:46.789672326+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 478517160 bytes 318368 pkt (dropped 0, overlimits 63432 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 957034320 bytes 636736 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:47.803120525+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 478963790 bytes 318663 pkt (dropped 0, overlimits 63432 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 957927580 bytes 637326 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:48.817360326+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 479302404 bytes 318891 pkt (dropped 0, overlimits 63432 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 958604808 bytes 637782 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:49.830832148+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 479914126 bytes 319296 pkt (dropped 0, overlimits 63432 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 959828252 bytes 638592 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:50.845101940+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 480450082 bytes 319650 pkt (dropped 0, overlimits 63432 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 960900164 bytes 639300 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:51.859155984+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 481166204 bytes 320123 pkt (dropped 0, overlimits 63490 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 962332408 bytes 640246 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:52.873118517+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 481822824 bytes 320562 pkt (dropped 0, overlimits 63661 requeues 0) 
+ backlog 187736b 65p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 964021120 bytes 641372 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:53.886093607+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 482457190 bytes 320981 pkt (dropped 0, overlimits 63878 requeues 0) 
+ backlog 228614b 82p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 965371608 bytes 642264 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:54.899324778+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 483141518 bytes 321433 pkt (dropped 0, overlimits 64102 requeues 0) 
+ backlog 104466b 38p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 966491968 bytes 643004 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:55.912872152+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 483581570 bytes 321728 pkt (dropped 0, overlimits 64169 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 967163140 bytes 643456 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:56.925132625+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 483916296 bytes 321951 pkt (dropped 0, overlimits 64169 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 967832592 bytes 643902 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:57.939110187+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 484125228 bytes 322089 pkt (dropped 0, overlimits 64169 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 968250456 bytes 644178 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:58.952630144+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 484291768 bytes 322199 pkt (dropped 0, overlimits 64169 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 968583536 bytes 644398 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:32:59.966049040+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 484527952 bytes 322355 pkt (dropped 0, overlimits 64169 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 969055904 bytes 644710 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:00.980338074+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 484858959 bytes 322593 pkt (dropped 0, overlimits 64169 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 969717918 bytes 645186 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:01.993106976+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 485208801 bytes 322826 pkt (dropped 0, overlimits 64169 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 970417602 bytes 645652 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:03.006880833+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 485930457 bytes 323307 pkt (dropped 0, overlimits 64169 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 971860914 bytes 646614 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:04.021019263+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 486617813 bytes 323761 pkt (dropped 0, overlimits 64223 requeues 0) 
+ backlog 87812b 31p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 973411250 bytes 647638 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:05.035493595+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 487503503 bytes 324346 pkt (dropped 0, overlimits 64531 requeues 0) 
+ backlog 172596b 63p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 975352198 bytes 648920 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:06.049078177+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 488390251 bytes 324937 pkt (dropped 0, overlimits 64730 requeues 0) 
+ backlog 52990b 10p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 976886482 bytes 649944 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:07.062253515+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 489168447 bytes 325451 pkt (dropped 0, overlimits 64865 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 978336894 bytes 650902 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:08.076299095+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 489733169 bytes 325824 pkt (dropped 0, overlimits 64944 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 979466338 bytes 651648 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:09.089015783+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 490158081 bytes 326109 pkt (dropped 0, overlimits 64944 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 980316162 bytes 652218 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:10.102244477+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 490642561 bytes 326429 pkt (dropped 0, overlimits 64944 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 981285122 bytes 652858 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:11.115904266+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 491264815 bytes 326840 pkt (dropped 0, overlimits 64944 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 982529630 bytes 653680 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:12.128736789+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 491791753 bytes 327189 pkt (dropped 0, overlimits 64951 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 983583506 bytes 654378 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:13.141676026+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 492574035 bytes 327711 pkt (dropped 0, overlimits 65000 requeues 0) 
+ backlog 7570b 3p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 985163210 bytes 655432 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:14.155540583+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 493240195 bytes 328151 pkt (dropped 0, overlimits 65050 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 986480390 bytes 656302 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:15.168470915+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 493754955 bytes 328491 pkt (dropped 0, overlimits 65050 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 987509910 bytes 656982 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:16.180435627+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 494309143 bytes 328858 pkt (dropped 0, overlimits 65086 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 988618286 bytes 657716 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:17.192243541+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 494774999 bytes 329171 pkt (dropped 0, overlimits 65086 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 989549998 bytes 658342 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:18.203787269+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 495495663 bytes 329647 pkt (dropped 0, overlimits 65092 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 990991326 bytes 659294 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:19.216460118+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 496251149 bytes 330146 pkt (dropped 0, overlimits 65249 requeues 0) 
+ backlog 178652b 60p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 992859602 bytes 660528 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:20.230038349+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 496882031 bytes 330568 pkt (dropped 0, overlimits 65379 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 993764062 bytes 661136 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:21.241648526+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 497333203 bytes 330866 pkt (dropped 0, overlimits 65379 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 994666406 bytes 661732 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:22.254727874+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 498055381 bytes 331343 pkt (dropped 0, overlimits 65379 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 996110762 bytes 662686 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:23.267522516+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 498789737 bytes 331829 pkt (dropped 0, overlimits 65379 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 997579474 bytes 663658 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:24.280539919+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 499270667 bytes 332151 pkt (dropped 0, overlimits 65379 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 998541334 bytes 664302 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:25.294582009+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 499858099 bytes 332539 pkt (dropped 0, overlimits 65379 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 999716198 bytes 665078 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:26.307715313+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 500244169 bytes 332794 pkt (dropped 0, overlimits 65379 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1000488338 bytes 665588 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:27.321632736+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 500917581 bytes 333253 pkt (dropped 0, overlimits 65379 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1001835162 bytes 666506 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:28.335361057+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 501555345 bytes 333685 pkt (dropped 0, overlimits 65379 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1003110690 bytes 667370 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:29.349215651+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 502083773 bytes 334035 pkt (dropped 0, overlimits 65379 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1004167546 bytes 668070 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:30.363144358+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 502683317 bytes 334431 pkt (dropped 0, overlimits 65379 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1005366634 bytes 668862 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:31.376970282+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 503355011 bytes 334879 pkt (dropped 0, overlimits 65405 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1006710022 bytes 669758 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:32.391220189+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 503784987 bytes 335163 pkt (dropped 0, overlimits 65405 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1007569974 bytes 670326 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:33.405257210+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 504098439 bytes 335371 pkt (dropped 0, overlimits 65405 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1008196878 bytes 670742 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:34.418909019+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 504381557 bytes 335558 pkt (dropped 0, overlimits 65405 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1008763114 bytes 671116 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:35.432198826+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 504573901 bytes 335686 pkt (dropped 0, overlimits 65405 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1009147802 bytes 671372 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:36.445876676+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 504691993 bytes 335764 pkt (dropped 0, overlimits 65405 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1009383986 bytes 671528 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:37.459101529+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 504729977 bytes 335791 pkt (dropped 0, overlimits 65405 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1009459954 bytes 671582 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:38.505987972+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 505010067 bytes 335976 pkt (dropped 0, overlimits 65405 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1010020134 bytes 671952 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:39.519166671+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 505464781 bytes 336277 pkt (dropped 0, overlimits 65405 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1010929562 bytes 672554 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:40.532844163+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 506288875 bytes 336825 pkt (dropped 0, overlimits 65405 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1012577750 bytes 673650 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:41.546884799+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 507061081 bytes 337336 pkt (dropped 0, overlimits 65405 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1014122162 bytes 674672 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:42.560923332+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 507658111 bytes 337731 pkt (dropped 0, overlimits 65405 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1015316222 bytes 675462 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:43.607898438+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 508200601 bytes 338093 pkt (dropped 0, overlimits 65405 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1016401202 bytes 676186 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:44.620137491+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 509001507 bytes 338622 pkt (dropped 0, overlimits 65417 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1018003014 bytes 677244 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:45.632291234+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 509731321 bytes 339105 pkt (dropped 0, overlimits 65417 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1019462642 bytes 678210 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:46.646241865+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 510374789 bytes 339541 pkt (dropped 0, overlimits 65417 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1020749578 bytes 679082 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:47.660042184+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 510869867 bytes 339868 pkt (dropped 0, overlimits 65417 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1021739734 bytes 679736 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:48.674725511+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 511398253 bytes 340217 pkt (dropped 0, overlimits 65417 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1022796506 bytes 680434 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:49.687689483+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 511869107 bytes 340528 pkt (dropped 0, overlimits 65417 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1023738214 bytes 681056 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:50.701130506+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 512003853 bytes 340617 pkt (dropped 0, overlimits 65417 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1024007706 bytes 681234 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:51.714542632+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 512350037 bytes 340850 pkt (dropped 0, overlimits 65417 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1024700074 bytes 681700 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:52.726525253+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 512636183 bytes 341039 pkt (dropped 0, overlimits 65417 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1025272366 bytes 682078 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:53.752832261+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 513332623 bytes 341499 pkt (dropped 0, overlimits 65418 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1026665246 bytes 682998 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:54.767105797+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 514056315 bytes 341977 pkt (dropped 0, overlimits 65592 requeues 0) 
+ backlog 52990b 18p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1028218610 bytes 684024 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:55.780874509+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 514496367 bytes 342272 pkt (dropped 0, overlimits 65618 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1028992734 bytes 684544 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:56.795129131+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 514794982 bytes 342474 pkt (dropped 0, overlimits 65618 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1029589964 bytes 684948 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:57.807125573+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 515373330 bytes 342856 pkt (dropped 0, overlimits 65618 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1030746660 bytes 685712 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:58.853340033+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 515730766 bytes 343094 pkt (dropped 0, overlimits 65618 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1031461532 bytes 686188 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:33:59.867559150+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 515974520 bytes 343255 pkt (dropped 0, overlimits 65618 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1031949040 bytes 686510 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:00.881282936+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 516498339 bytes 343620 pkt (dropped 0, overlimits 65618 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1032996678 bytes 687240 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:01.895491378+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 516862470 bytes 343864 pkt (dropped 0, overlimits 65618 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1033724940 bytes 687728 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:02.908994701+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 517316906 bytes 344167 pkt (dropped 0, overlimits 65618 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1034633812 bytes 688334 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:03.956054814+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 517783218 bytes 344475 pkt (dropped 0, overlimits 65618 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1035566436 bytes 688950 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:04.968987410+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 518064822 bytes 344661 pkt (dropped 0, overlimits 65618 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1036129644 bytes 689322 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:05.983482028+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 518288894 bytes 344809 pkt (dropped 0, overlimits 65618 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1036577788 bytes 689618 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:06.996855481+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 518669689 bytes 345076 pkt (dropped 0, overlimits 65618 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1037339378 bytes 690152 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:08.009338610+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 519372771 bytes 345546 pkt (dropped 0, overlimits 65747 requeues 0) 
+ backlog 49962b 17p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1038845466 bytes 691158 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:09.023734372+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 520004151 bytes 345964 pkt (dropped 0, overlimits 65864 requeues 0) 
+ backlog 210446b 73p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1040429194 bytes 692206 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:10.036930375+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 520658199 bytes 346396 pkt (dropped 0, overlimits 66090 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1041316398 bytes 692792 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:11.050113330+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 520864617 bytes 346533 pkt (dropped 0, overlimits 66130 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1041729234 bytes 693066 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:12.062880016+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 520881749 bytes 346548 pkt (dropped 0, overlimits 66130 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1041763498 bytes 693096 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:13.077413496+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 520981673 bytes 346614 pkt (dropped 0, overlimits 66130 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1041963346 bytes 693228 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:14.097232681+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 521078569 bytes 346678 pkt (dropped 0, overlimits 66130 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1042157138 bytes 693356 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:15.110016168+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 521272361 bytes 346806 pkt (dropped 0, overlimits 66130 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1042544722 bytes 693612 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:16.122678460+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 521591815 bytes 347017 pkt (dropped 0, overlimits 66130 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1043183630 bytes 694034 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:17.136754642+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 522453281 bytes 347586 pkt (dropped 0, overlimits 66130 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1044906562 bytes 695172 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:18.150981462+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 523438373 bytes 348241 pkt (dropped 0, overlimits 66209 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1046876746 bytes 696482 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:19.170784462+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 524423987 bytes 348892 pkt (dropped 0, overlimits 66266 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1048847974 bytes 697784 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:20.184177945+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 525332437 bytes 349499 pkt (dropped 0, overlimits 66411 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1050664874 bytes 698998 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:21.195734925+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 526177291 bytes 350058 pkt (dropped 0, overlimits 66442 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1052354582 bytes 700116 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:22.207652458+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 526993379 bytes 350598 pkt (dropped 0, overlimits 66451 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1053986758 bytes 701196 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:23.221060525+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 527789287 bytes 351129 pkt (dropped 0, overlimits 66480 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1055584630 bytes 702262 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:24.233902215+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 528549315 bytes 351631 pkt (dropped 0, overlimits 66480 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1057098630 bytes 703262 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:25.247148207+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 529483453 bytes 352248 pkt (dropped 0, overlimits 66480 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1058966906 bytes 704496 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:26.261904091+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 529865973 bytes 352505 pkt (dropped 0, overlimits 66480 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1059731946 bytes 705010 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:27.274630141+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 530008525 bytes 352603 pkt (dropped 0, overlimits 66480 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1060017050 bytes 705206 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:28.287962238+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 530744371 bytes 353090 pkt (dropped 0, overlimits 66505 requeues 0) 
+ backlog 15140b 5p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1061519022 bytes 706200 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:29.301266562+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 531374195 bytes 353506 pkt (dropped 0, overlimits 66570 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1062748390 bytes 707012 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:30.315004666+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 531836097 bytes 353813 pkt (dropped 0, overlimits 66570 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1063672194 bytes 707626 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:31.328925187+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 532597117 bytes 354320 pkt (dropped 0, overlimits 66649 requeues 0) 
+ backlog 22710b 8p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1065239654 bytes 708670 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:32.342975259+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 532931711 bytes 354541 pkt (dropped 0, overlimits 66714 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1065863422 bytes 709082 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:33.356294252+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 533620581 bytes 354996 pkt (dropped 0, overlimits 66784 requeues 0) 
+ backlog 105980b 35p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1067453122 bytes 710132 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:34.376693375+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 534258967 bytes 355422 pkt (dropped 0, overlimits 66935 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1068517934 bytes 710844 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:35.390420646+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 534711653 bytes 355721 pkt (dropped 0, overlimits 66935 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1069423306 bytes 711442 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:36.403980489+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 535182507 bytes 356032 pkt (dropped 0, overlimits 66935 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1070365014 bytes 712064 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:37.416998918+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 535527779 bytes 356261 pkt (dropped 0, overlimits 66935 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1071055558 bytes 712522 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:38.429365315+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 536268259 bytes 356752 pkt (dropped 0, overlimits 67046 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1072536518 bytes 713504 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:39.441043884+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 536659863 bytes 357015 pkt (dropped 0, overlimits 67046 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1073319726 bytes 714030 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:40.452207430+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 537306341 bytes 357442 pkt (dropped 0, overlimits 67046 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1074612682 bytes 714884 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:41.465860428+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 538117845 bytes 357978 pkt (dropped 0, overlimits 67187 requeues 0) 
+ backlog 105980b 39p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1076447650 bytes 716096 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:42.479976726+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 538892491 bytes 358494 pkt (dropped 0, overlimits 67315 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1077784982 bytes 716988 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:43.492927911+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 539790293 bytes 359087 pkt (dropped 0, overlimits 67315 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1079580586 bytes 718174 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:44.544520822+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 540495817 bytes 359553 pkt (dropped 0, overlimits 67315 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1080991634 bytes 719106 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:45.558458162+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 541125119 bytes 359973 pkt (dropped 0, overlimits 67315 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1082250238 bytes 719946 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:46.570617856+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 541786803 bytes 360411 pkt (dropped 0, overlimits 67315 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1083573606 bytes 720822 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:47.582529691+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 542032071 bytes 360573 pkt (dropped 0, overlimits 67315 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1084064142 bytes 721146 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:48.596098587+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 542263917 bytes 360734 pkt (dropped 0, overlimits 67315 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1084527834 bytes 721468 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:49.642610878+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 542441097 bytes 360852 pkt (dropped 0, overlimits 67315 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1084882194 bytes 721704 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:50.655995517+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 542587997 bytes 360950 pkt (dropped 0, overlimits 67315 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1085175994 bytes 721900 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:51.670057349+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 542680351 bytes 361011 pkt (dropped 0, overlimits 67315 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1085360702 bytes 722022 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:52.682988367+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 542852947 bytes 361125 pkt (dropped 0, overlimits 67315 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1085705894 bytes 722250 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:53.697273535+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 543147721 bytes 361325 pkt (dropped 0, overlimits 67315 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1086295442 bytes 722650 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:54.717671552+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 543668537 bytes 361669 pkt (dropped 0, overlimits 67315 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1087337074 bytes 723338 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:55.730931084+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 543954683 bytes 361858 pkt (dropped 0, overlimits 67315 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1087909366 bytes 723716 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:56.744825885+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 544192381 bytes 362015 pkt (dropped 0, overlimits 67315 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1088384762 bytes 724030 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:57.758898267+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 544416519 bytes 362164 pkt (dropped 0, overlimits 67315 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1088833038 bytes 724328 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:58.772831159+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 544639293 bytes 362315 pkt (dropped 0, overlimits 67315 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1089278586 bytes 724630 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:34:59.819907463+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 545195923 bytes 362687 pkt (dropped 0, overlimits 67315 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1090391846 bytes 725374 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:00.833656932+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 545884824 bytes 363154 pkt (dropped 0, overlimits 67417 requeues 0) 
+ backlog 57532b 21p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1091884712 bytes 726384 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:01.847395392+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 546535083 bytes 363586 pkt (dropped 0, overlimits 67583 requeues 0) 
+ backlog 12112b 4p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1093094390 bytes 727188 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:02.861013656+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 547142197 bytes 363987 pkt (dropped 0, overlimits 67624 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1094284394 bytes 727974 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:03.874019108+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 547756425 bytes 364398 pkt (dropped 0, overlimits 67649 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1095512850 bytes 728796 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:04.920943496+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 548290933 bytes 364752 pkt (dropped 0, overlimits 67649 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1096581866 bytes 729504 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:05.935580754+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 548852627 bytes 365123 pkt (dropped 0, overlimits 67649 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1097705254 bytes 730246 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:06.949549266+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 549517927 bytes 365565 pkt (dropped 0, overlimits 67771 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1099035854 bytes 731130 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:07.962902268+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 550126959 bytes 365970 pkt (dropped 0, overlimits 67867 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1100256946 bytes 731942 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:08.976987732+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 550973285 bytes 366529 pkt (dropped 0, overlimits 67984 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1101946570 bytes 733058 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:10.023955582+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 551648529 bytes 366975 pkt (dropped 0, overlimits 68134 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1103297058 bytes 733950 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:11.038207851+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 551930025 bytes 367174 pkt (dropped 0, overlimits 68134 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1103860050 bytes 734348 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:12.052123190+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 552305604 bytes 367424 pkt (dropped 0, overlimits 68134 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1104611208 bytes 734848 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:13.066368092+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 552656960 bytes 367658 pkt (dropped 0, overlimits 68134 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1105313920 bytes 735316 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:14.078255350+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 552825080 bytes 367770 pkt (dropped 0, overlimits 68134 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1105650160 bytes 735540 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:15.099088701+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 553130908 bytes 367972 pkt (dropped 0, overlimits 68134 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1106261816 bytes 735944 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:16.112074294+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 553592678 bytes 368277 pkt (dropped 0, overlimits 68137 requeues 0) 
+ backlog 16654b 6p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1107218664 bytes 736576 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:17.126059405+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 554314334 bytes 368758 pkt (dropped 0, overlimits 68296 requeues 0) 
+ backlog 45420b 16p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1108719508 bytes 737576 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:18.139917039+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 554791244 bytes 369073 pkt (dropped 0, overlimits 68312 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1109582488 bytes 738146 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:19.153177963+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 555225762 bytes 369360 pkt (dropped 0, overlimits 68312 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1110451524 bytes 738720 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:20.196850953+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 555957024 bytes 369843 pkt (dropped 0, overlimits 68312 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1111914048 bytes 739686 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:21.208477789+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 556615092 bytes 370282 pkt (dropped 0, overlimits 68312 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1113230184 bytes 740564 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:22.222656171+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 557506838 bytes 370871 pkt (dropped 0, overlimits 68466 requeues 0) 
+ backlog 109008b 38p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1115231692 bytes 741886 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:23.236624042+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 558253306 bytes 371365 pkt (dropped 0, overlimits 68596 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1116506612 bytes 742730 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:24.250617291+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 558900776 bytes 371797 pkt (dropped 0, overlimits 68596 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1117801552 bytes 743594 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:25.263825814+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 559662318 bytes 372300 pkt (dropped 0, overlimits 68607 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1119324636 bytes 744600 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:26.276829357+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 560199788 bytes 372655 pkt (dropped 0, overlimits 68607 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1120399576 bytes 745310 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:27.290589868+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 560841296 bytes 373085 pkt (dropped 0, overlimits 68607 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1121682592 bytes 746170 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:28.303490482+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 561584670 bytes 373576 pkt (dropped 0, overlimits 68607 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1123169340 bytes 747152 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:29.316094322+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 562334100 bytes 374071 pkt (dropped 0, overlimits 68654 requeues 0) 
+ backlog 93868b 33p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1124855936 bytes 748266 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:30.330403660+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 563142120 bytes 374610 pkt (dropped 0, overlimits 68879 requeues 0) 
+ backlog 15140b 5p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1126314520 bytes 749240 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:31.343635816+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 563883980 bytes 375100 pkt (dropped 0, overlimits 68932 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1127767960 bytes 750200 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:32.357451039+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 564541056 bytes 375534 pkt (dropped 0, overlimits 68932 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1129082112 bytes 751068 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:33.370844153+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 565138564 bytes 375933 pkt (dropped 0, overlimits 68932 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1130277128 bytes 751866 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:34.384094955+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 565835004 bytes 376393 pkt (dropped 0, overlimits 68932 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1131670008 bytes 752786 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:35.397790003+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 566782768 bytes 377019 pkt (dropped 0, overlimits 69145 requeues 0) 
+ backlog 134746b 47p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1133835028 bytes 754216 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:36.411227753+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 567785003 bytes 377691 pkt (dropped 0, overlimits 69275 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1135570006 bytes 755382 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:37.424908352+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 568601129 bytes 378231 pkt (dropped 0, overlimits 69279 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1137202258 bytes 756462 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:38.437929151+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 569237129 bytes 378653 pkt (dropped 0, overlimits 69293 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1138474258 bytes 757306 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:39.450846244+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 569990645 bytes 379156 pkt (dropped 0, overlimits 69404 requeues 0) 
+ backlog 90840b 31p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1140162970 bytes 758432 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:40.473378362+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 570381257 bytes 379414 pkt (dropped 0, overlimits 69435 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1140762514 bytes 758828 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:41.486728212+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 571226069 bytes 379972 pkt (dropped 0, overlimits 69574 requeues 0) 
+ backlog 3028b 1p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1142458194 bytes 759948 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:42.500444496+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 571864455 bytes 380398 pkt (dropped 0, overlimits 69617 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1143728910 bytes 760796 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:43.512376250+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 572276263 bytes 380670 pkt (dropped 0, overlimits 69617 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1144552526 bytes 761340 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:44.524155234+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 573090795 bytes 381208 pkt (dropped 0, overlimits 69795 requeues 0) 
+ backlog 81756b 29p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1146345102 bytes 762524 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:45.537846158+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 573628265 bytes 381563 pkt (dropped 0, overlimits 69936 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1147256530 bytes 763126 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:46.551122602+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 573746229 bytes 381647 pkt (dropped 0, overlimits 69936 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1147492458 bytes 763294 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:47.564976359+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 573746229 bytes 381647 pkt (dropped 0, overlimits 69936 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1147492458 bytes 763294 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:48.578294529+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 573746229 bytes 381647 pkt (dropped 0, overlimits 69936 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1147492458 bytes 763294 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+=== 2026-12-04T15:35:49.591816035+0900 ===
+qdisc htb 1: root refcnt 2 r2q 10 default 0x30 direct_packets_stat 0 direct_qlen 1000
+ Sent 573746229 bytes 381647 pkt (dropped 0, overlimits 69936 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc clsact ffff: parent ffff:fff1 
+ Sent 1147492458 bytes 763294 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0

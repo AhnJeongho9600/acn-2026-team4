@@ -1,0 +1,1914 @@
+=== 2026-12-04T15:40:21.001682631+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 0 drop_overlimit 0 new_flow_count 0 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:22.013414210+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 0 drop_overlimit 0 new_flow_count 0 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:23.025772044+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 66 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 0 drop_overlimit 0 new_flow_count 0 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:24.039478153+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 66 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 0 drop_overlimit 0 new_flow_count 0 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:25.052095330+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 66 bytes 1 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 0 drop_overlimit 0 new_flow_count 0 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:26.063323030+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 3619642 bytes 2414 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 16 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:27.076105009+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 11138591 bytes 7417 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 22 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:28.088857549+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 19234643 bytes 12788 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 36 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:29.102991544+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 24035140 bytes 15996 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 45 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:30.116817472+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 31239111 bytes 20780 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 54 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:31.128914416+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 38557159 bytes 25639 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 66 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:32.141538080+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 45358707 bytes 30152 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 77 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:33.154884412+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 51636525 bytes 34323 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 81 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:34.169033018+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 59148577 bytes 39304 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 95 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:35.181598110+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 64622559 bytes 42934 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 100 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:36.193519526+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 69646119 bytes 46268 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 107 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:37.206962487+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 73485720 bytes 48823 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 114 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:38.220262360+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 76912776 bytes 51100 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 121 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:39.234042296+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 80239456 bytes 53304 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 125 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:40.245400028+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 83660412 bytes 55577 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 132 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:41.256161036+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 88273414 bytes 58633 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 138 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:42.268165840+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 88916374 bytes 59075 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 139 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:43.281103153+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 91501588 bytes 60792 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 143 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:44.293849783+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 95809688 bytes 63648 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 152 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:45.306279603+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 99704346 bytes 66240 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 162 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:46.320288916+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 101227830 bytes 67260 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 164 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:47.366111194+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 102698784 bytes 68241 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 165 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:48.379393301+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 105780946 bytes 70292 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 171 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:49.391901355+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 107714348 bytes 71577 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 174 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:50.405819161+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 110719118 bytes 73575 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 179 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:51.418239825+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 117124830 bytes 77820 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 188 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:52.429882375+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 120952532 bytes 80357 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 190 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:53.442378973+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 124436450 bytes 82674 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 193 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:54.454165702+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 126280575 bytes 83899 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 194 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:55.467456363+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 130142353 bytes 86467 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 201 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:56.479857579+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 135731549 bytes 90180 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 208 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:57.492102372+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 141587507 bytes 94070 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 209 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:58.503328507+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 145423905 bytes 96617 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 209 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:40:59.515989145+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 151604001 bytes 100718 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 217 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:00.528766232+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 155984782 bytes 103650 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 225 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:01.541347288+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 162552496 bytes 108014 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 232 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:02.554423003+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 166500396 bytes 110643 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 240 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:03.567944710+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 170483968 bytes 113288 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 246 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:04.582674053+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 175979912 bytes 116935 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 255 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:05.595867741+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 181420816 bytes 120546 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 265 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:06.608567314+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 188148491 bytes 125018 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 275 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:07.620012456+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 194114795 bytes 128977 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 286 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:08.631634748+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 197409869 bytes 131169 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 292 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:09.644063179+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 199065585 bytes 132273 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 294 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:10.657489595+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 202148645 bytes 134324 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 298 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:11.669982617+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 202937983 bytes 134851 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 299 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:12.680762354+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 205597067 bytes 136613 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 303 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:13.693738958+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 209506271 bytes 139216 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 305 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:14.707445906+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 212640859 bytes 141294 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 305 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:15.719678125+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 216974371 bytes 144173 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 308 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:16.734265971+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 218422549 bytes 145138 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 310 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:17.748134013+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 221438691 bytes 147139 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 311 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:18.761175630+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 225058989 bytes 149545 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 314 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:19.773041347+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 228895831 bytes 152095 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 319 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:20.786643461+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 231253913 bytes 153659 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 323 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:21.798056115+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 236009869 bytes 156810 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 328 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:22.809554318+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 243789135 bytes 161966 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 340 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:23.820995371+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 248611875 bytes 165171 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 344 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:24.831955105+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 251129075 bytes 166849 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 347 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:25.842682175+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 252263845 bytes 167606 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 350 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:26.852736783+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 254977784 bytes 169412 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 351 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:27.864048978+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 258354326 bytes 171651 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 352 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:28.874589981+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 265031672 bytes 176078 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 358 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:29.886155568+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 269925940 bytes 179319 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 364 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:30.897824272+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 276371138 bytes 183595 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 375 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:31.908961750+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 281469204 bytes 186981 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 388 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:32.919650584+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 288543078 bytes 191673 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 398 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:33.930825763+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 293837374 bytes 195186 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 408 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:34.942610434+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 298967064 bytes 198590 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 413 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:35.950390014+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 303142557 bytes 201360 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 416 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:36.955514997+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 307539160 bytes 204280 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 420 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:37.962877001+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 311093380 bytes 206640 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 422 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:38.973941017+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 314284728 bytes 208757 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 422 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:39.983114890+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 316587450 bytes 210297 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 425 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:40.990473589+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 320091724 bytes 212650 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 428 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:42.000867380+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 321663387 bytes 213710 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 429 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:43.012854452+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 322842080 bytes 214509 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 430 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:44.024841135+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 325636115 bytes 216384 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 430 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:45.036675964+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 330881455 bytes 219882 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 434 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:46.048917530+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 333781266 bytes 221818 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 435 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:47.060157565+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 337771330 bytes 224482 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 438 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:48.071933564+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 341320946 bytes 226837 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 438 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:49.083977177+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 342753644 bytes 227803 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 439 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:50.096064744+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 345285110 bytes 229502 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 441 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:51.107797032+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 348363340 bytes 231552 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 442 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:52.119274761+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 351235918 bytes 233470 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 442 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:53.126923053+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 354034490 bytes 235340 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 443 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:54.134757899+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 358492928 bytes 238302 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 445 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:55.146056754+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 360937124 bytes 239933 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 448 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:56.158140865+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 362477668 bytes 240966 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 448 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:57.168815164+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 364604076 bytes 242389 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 448 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:58.180706736+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 366152728 bytes 243428 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 448 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:41:59.190969704+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 369924408 bytes 245931 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 448 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:00.198594231+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 373753606 bytes 248489 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 448 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:01.205921215+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 376324556 bytes 250219 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 450 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:02.217466320+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 378886908 bytes 251928 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 451 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:03.228935581+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 380353232 bytes 252915 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 451 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:04.240338240+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 382028414 bytes 254037 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 451 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:05.251769899+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 385550218 bytes 256385 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 453 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:06.263821065+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 387572796 bytes 257737 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 454 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:07.275173414+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 390303632 bytes 259554 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 455 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:08.286576269+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 393574260 bytes 261731 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 457 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:09.297264494+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 397285194 bytes 264204 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 459 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:10.309003247+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 400949256 bytes 266651 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 459 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:11.318971771+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 404630660 bytes 269102 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 459 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:12.329473227+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 408890438 bytes 271939 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 463 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:13.341173138+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 411571762 bytes 273726 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 464 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:14.352159808+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 414528375 bytes 275697 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 464 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:15.363786629+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 416697745 bytes 277154 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 465 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:16.374810935+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 419978002 bytes 279346 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 466 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:17.385780797+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 423046571 bytes 281401 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 469 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:18.396525115+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 426184231 bytes 283501 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 470 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:19.407773623+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 427619457 bytes 284463 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 472 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:20.419374700+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 430706651 bytes 286517 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 473 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:21.430789645+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 435001819 bytes 289380 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 474 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:22.442539997+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 438483747 bytes 291687 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 476 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:23.453822374+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 440355365 bytes 292928 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 477 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:24.466203132+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 441348093 bytes 293589 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 477 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:25.477739677+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 442123261 bytes 294101 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 477 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:26.490307343+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 443028633 bytes 294699 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 477 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:27.502068340+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 444059363 bytes 295399 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 479 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:28.514094779+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 444925413 bytes 295972 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 479 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:29.525321913+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 445766783 bytes 296534 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 479 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:30.536901965+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 446641875 bytes 297112 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 479 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:31.548808188+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 447524669 bytes 297697 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 479 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:32.595830976+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 448005665 bytes 298020 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 479 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:33.606661685+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 448600667 bytes 298413 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 479 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:34.614697759+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 449257743 bytes 298847 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 479 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:35.625825387+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 450026333 bytes 299359 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 479 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:36.637056145+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 451081657 bytes 300057 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 479 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:37.648717911+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 452343811 bytes 300895 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 479 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:38.659543255+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 453262809 bytes 301502 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 479 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:39.670117692+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 454006183 bytes 301993 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 479 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:40.680926081+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 455080473 bytes 302707 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 479 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:41.692374218+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 455778427 bytes 303168 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 479 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:42.740341785+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 456874810 bytes 303912 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 479 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:43.751230604+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 457848963 bytes 304557 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 479 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:44.762144786+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 458734653 bytes 305142 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 479 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:45.773708659+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 459614032 bytes 305731 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:46.781938308+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 460935754 bytes 306604 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:47.802139532+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 461878454 bytes 307231 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:48.813939063+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 463135588 bytes 308062 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:49.824889509+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 463876412 bytes 308555 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:50.835597075+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 464674290 bytes 309082 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:51.847514114+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 465594346 bytes 309695 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:52.894749907+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 466567848 bytes 310338 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:53.905921210+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 467518640 bytes 310966 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:54.917121009+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 468547704 bytes 311651 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:55.928767316+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 469363750 bytes 312190 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:56.939874074+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 470206658 bytes 312753 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:57.986439709+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 471080302 bytes 313331 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:42:58.997852373+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 471906946 bytes 313877 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:00.006357984+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 472580884 bytes 314329 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:01.015624639+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 473222820 bytes 314753 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:02.026748997+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 473789122 bytes 315128 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:03.072007202+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 474622946 bytes 315685 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:04.083832349+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 475794782 bytes 316459 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:05.094906895+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 476910078 bytes 317200 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:06.107046532+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 478304472 bytes 318121 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:07.115329366+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 479385012 bytes 318840 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:08.124263236+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 480284370 bytes 319435 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:09.136422857+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 481443572 bytes 320205 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:10.144923329+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 482757724 bytes 321073 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:11.152672475+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 484319716 bytes 322110 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:12.163635720+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 485663758 bytes 323004 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:13.173066783+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 487493728 bytes 324218 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:14.182814351+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 488932028 bytes 325168 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:15.194162899+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 489906588 bytes 325817 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:16.206273116+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 491373654 bytes 326786 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:17.217878366+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 492178646 bytes 327323 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:18.228885777+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 493261156 bytes 328038 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:19.240472706+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 494051378 bytes 328566 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:20.251554947+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 494897704 bytes 329125 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:21.262479732+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 495797020 bytes 329719 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:22.273902070+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 496464172 bytes 330164 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:23.285575112+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 497071286 bytes 330565 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:24.297072034+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 497613298 bytes 330923 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:25.308810491+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 498336520 bytes 331419 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:26.320354747+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 498936829 bytes 331818 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:27.332282349+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 499971475 bytes 332504 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:28.379476265+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 500903643 bytes 333125 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:29.391073312+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 502016433 bytes 333860 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:30.399666490+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 502763893 bytes 334359 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:31.409504750+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 503560389 bytes 334887 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:32.419971852+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 504963345 bytes 335818 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:33.431250322+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 506428963 bytes 336787 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:34.442513928+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 507356589 bytes 337405 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:35.453617159+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 508140841 bytes 337923 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:36.465243874+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 509239005 bytes 338649 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:37.476620627+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 510602149 bytes 339554 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:38.496566921+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 512065731 bytes 340526 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:39.508076022+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 513113419 bytes 341218 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:40.519715043+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 514304481 bytes 342010 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:41.530388174+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 515141723 bytes 342563 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:42.541374849+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 515936051 bytes 343092 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:43.567927909+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 516734298 bytes 343624 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:44.575870469+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 517746553 bytes 344300 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:45.584791365+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 518607618 bytes 344875 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:46.596151392+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 519903935 bytes 345736 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:47.607794045+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 520424532 bytes 346088 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:48.652650603+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 521458594 bytes 346771 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:49.663800114+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 522262528 bytes 347302 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:50.674799381+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 523271910 bytes 347974 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:51.686113885+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 524784628 bytes 348978 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:52.697242076+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 525787722 bytes 349641 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:53.744568034+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 526732458 bytes 350265 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:54.756311534+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 527348134 bytes 350676 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:55.767870353+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 528662286 bytes 351544 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:56.779082711+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 529661241 bytes 352211 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:57.790549919+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 530864925 bytes 353007 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:58.802411757+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 532256003 bytes 353931 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:43:59.814031715+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 533848041 bytes 354987 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:00.825927835+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 534986636 bytes 355773 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 480 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:01.837275055+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 535814011 bytes 356327 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:02.849332011+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 537038921 bytes 357138 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:03.895633811+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 538391915 bytes 358036 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:04.907132561+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 539254895 bytes 358606 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:05.918674580+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 540294491 bytes 359297 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:06.930471840+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 541546635 bytes 360125 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:07.942675382+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 542857303 bytes 360996 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:08.989453529+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 544233529 bytes 361905 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:10.001350695+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 545266399 bytes 362593 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:11.012585145+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 546153603 bytes 363179 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:12.024004877+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 547659643 bytes 364180 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:13.035094537+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 549279101 bytes 365254 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:14.083446704+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 550939959 bytes 366351 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:15.094428194+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 552223309 bytes 367203 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:16.106042103+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 553288815 bytes 367913 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:17.118221653+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 554236539 bytes 368539 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:18.129685693+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 555636467 bytes 369468 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:19.142470428+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 556791649 bytes 370231 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:20.154629733+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 558183065 bytes 371157 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:21.166567701+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 559420045 bytes 371975 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:22.178202154+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 560714035 bytes 372835 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:23.187735167+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 562465277 bytes 373997 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:24.225526017+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 563553843 bytes 374716 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:25.237771872+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 564478441 bytes 375332 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:26.248485577+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 565588857 bytes 376070 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:27.259018307+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 566405945 bytes 376617 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:28.270748188+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 566982223 bytes 377000 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:29.282285067+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 567516665 bytes 377353 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:30.293826376+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 568204021 bytes 377807 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:31.305654234+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 568783361 bytes 378194 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:32.317335705+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 569139217 bytes 378430 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:33.327874752+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 569826573 bytes 378884 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:34.339002585+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 570763217 bytes 379507 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:35.351261337+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 571544441 bytes 380023 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:36.362509364+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 572148593 bytes 380423 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:37.374284254+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 572711801 bytes 380795 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:38.386620354+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 573359337 bytes 381228 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:39.430674901+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 574237523 bytes 381809 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:40.440165880+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 575003607 bytes 382315 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 481 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:41.451594591+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 575682871 bytes 382768 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:42.463400687+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 576279387 bytes 383162 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:43.475411157+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 576838053 bytes 383531 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:44.522270161+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 577549064 bytes 384015 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:45.534277395+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 578531352 bytes 384671 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:46.546042837+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 579327878 bytes 385200 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:47.557842167+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 579649102 bytes 385417 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:48.569331419+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 579811902 bytes 385525 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:49.615402667+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 580113230 bytes 385725 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:50.626070878+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 580517468 bytes 385992 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:51.637615049+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 581101872 bytes 386378 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:52.649313351+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 581540932 bytes 386668 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:53.661250160+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 583089232 bytes 387695 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:54.673204643+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 583911326 bytes 388243 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:55.685226171+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 584716840 bytes 388776 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:56.697292477+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 585470812 bytes 389274 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:57.709248078+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 586795172 bytes 390155 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:58.718319051+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 587662694 bytes 390728 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:44:59.727620392+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 588328332 bytes 391172 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:00.736743133+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 589108742 bytes 391703 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:01.746345024+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 590129962 bytes 392381 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:02.758382662+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 590565472 bytes 392673 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:03.770249692+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 590907636 bytes 392899 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:04.781576216+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 591646468 bytes 393387 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:05.793378530+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 592583634 bytes 394006 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:06.805223457+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 593761004 bytes 394788 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:07.817268735+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 594977738 bytes 395596 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:08.829158802+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 595854344 bytes 396175 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:09.841172618+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 597066124 bytes 396977 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:10.850003970+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 598438597 bytes 397889 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:11.858630592+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 599075970 bytes 398370 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:12.869093210+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 599924266 bytes 398949 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:13.881136640+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 600946153 bytes 399628 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:14.909283058+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 601876687 bytes 400271 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:15.921377995+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 603354767 bytes 401259 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:16.933031416+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 604627627 bytes 402106 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:17.945127430+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 605751015 bytes 402848 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:18.957069455+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 607387127 bytes 403933 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:19.969079617+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 608973343 bytes 404986 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:20.981253698+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 610201197 bytes 405797 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:21.992897959+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 611174177 bytes 406444 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:23.003819053+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 612238519 bytes 407147 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:24.015327285+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 612830037 bytes 407543 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:25.047503787+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 613090445 bytes 407715 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:26.059198633+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 613440179 bytes 407946 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:27.070947336+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 613667950 bytes 408109 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:28.083119963+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 614104254 bytes 408400 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:29.095242061+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 614485798 bytes 408656 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:30.142084151+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 614900112 bytes 408934 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:31.154405783+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 616152190 bytes 409761 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:32.165395147+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 617587138 bytes 410716 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:33.176557434+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 618946710 bytes 411614 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:34.188057656+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 620360264 bytes 412552 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:35.200170061+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 621643680 bytes 413405 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:36.211606103+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 622577986 bytes 414023 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:37.223163714+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 623394140 bytes 414564 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:38.235374793+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 624302018 bytes 415168 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:39.247351953+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 625168026 bytes 415740 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:40.281044129+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 625696218 bytes 416094 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:41.293061667+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 625696218 bytes 416094 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:42.304954829+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 625696218 bytes 416094 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
+=== 2026-12-04T15:45:43.316821967+0900 ===
+qdisc fq_codel 800b: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 625696218 bytes 416094 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 66616 drop_overlimit 0 new_flow_count 482 ecn_mark 0
+  new_flows_len 0 old_flows_len 0
