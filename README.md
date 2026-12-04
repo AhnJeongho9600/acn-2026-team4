@@ -245,19 +245,21 @@ python3 analysis/week3.py --logs logs --plot # Summary after all A-1/A-2 repetit
 ## X-1 Cross-layer Interaction
 
 Prepare HTTP files as shown under A-2. Keep the same A/B positions.
-`above`: fq_codel under HTB; `below`: fq_codel before HTB on IFB.
+`under`: fq_codel under HTB (as the HTB leaves); `above`: fq_codel above HTB (on an IFB in front of HTB).
+The placement only matters when the controller (HTB) and fq_codel are both on, so it is given only for those runs.
 
-### Measuring (3 reps per combination)
+### Measuring (5 conditions × 3 reps = 15 runs)
 
 On the **AP**:
 ```bash
-sudo ./scripts/x1_session.sh ctrl_off pfifo_fast above <rep> 900
-sudo ./scripts/x1_session.sh ctrl_on  pfifo_fast above <rep> 900
-sudo ./scripts/x1_session.sh ctrl_off fq_codel   above <rep> 900
+sudo ./scripts/x1_session.sh ctrl_off pfifo_fast       <rep> 900
+sudo ./scripts/x1_session.sh ctrl_on  pfifo_fast       <rep> 900
+sudo ./scripts/x1_session.sh ctrl_off fq_codel         <rep> 900
+sudo ./scripts/x1_session.sh ctrl_on  fq_codel   under <rep> 900
 sudo ./scripts/x1_session.sh ctrl_on  fq_codel   above <rep> 900
 ```
 
-Repeat all four with `below`: 2 placements × 4 conditions × 3 reps.
+The interaction (joint effect vs. sum of single effects) is computed for each placement from the first three conditions plus the `under` or `above` run.
 After START, run on **A and B simultaneously** (Ubuntu Bash / Windows Git Bash):
 ```bash
 bash scripts/iperf_fetch.sh A 70 | tee iperf3_A.txt # Client A; also saves ping_A.txt
@@ -277,8 +279,8 @@ All conditions use IFB. Do not mix these text-log sessions with earlier Python-c
 ### Analysis
 
 ```bash
-python3 analysis/week2.py --x1 logs/<session_folder>
-python3 analysis/week2.py --x1 logs --plot # Full comparison after all repetitions
+python3 -B analysis/week2.py --x1 logs/<session_folder>
+python3 -B analysis/week2.py --x1 logs --plot # Full comparison after all repetitions (prints under - above RTT)
 ```
 
 ## X-2 Long-run Measurement

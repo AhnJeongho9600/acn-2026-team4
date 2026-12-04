@@ -120,7 +120,8 @@ def x1_session(folder,output):
     """Validate one X-1 run and save aggregate rate, loaded RTT and A/B HTTP p95."""
     folder=Path(folder); output=Path(output); output.mkdir(parents=True,exist_ok=True)
     meta=metadata(folder,'X-1')
-    if meta.get('topology')!='ifb-egress-v1': raise ValueError('X-1 requires the same IFB hop in every condition')
+    # v2 = placement names under/above/none (v1 runs used the old, reversed names).
+    if meta.get('topology')!='ifb-egress-v2': raise ValueError('X-1 requires the same IFB hop in every condition (v2 naming)')
     counters=[int(n) for n in re.findall(r'\bSent (\d+) bytes',read(folder/'ifb_qdisc.txt'))]
     if len(counters)<2 or max(counters)-min(counters)<1048576:
         raise ValueError('IFB counters do not confirm that measurement traffic used the queue path')
@@ -152,8 +153,14 @@ def x1_session(folder,output):
     return result
 
 
+# Five X-1 conditions (ctrl, qdisc, placement). Placement only matters when HTB and
+# fq_codel are both present, so the first three are shared by both placements.
+X1_CONDITIONS=(('ctrl_off','pfifo_fast','none'),('ctrl_on','pfifo_fast','none'),
+               ('ctrl_off','fq_codel','none'),('ctrl_on','fq_codel','under'),('ctrl_on','fq_codel','above'))
+
+
 def analyze_x1(path,output,plot=False):
-    """Analyze one run or all 2 placements x 4 conditions, with >=3 runs per condition."""
+    """Analyze one run or all 5 conditions (X1_CONDITIONS), with >=3 runs per condition."""
     path=Path(path); output=Path(output); output.mkdir(parents=True,exist_ok=True)
     if (path/'session.txt').exists():
         result=x1_session(path,output); print(result); return result
@@ -162,28 +169,37 @@ def analyze_x1(path,output,plot=False):
     for p in sorted(path.iterdir()):
         if p.is_dir() and '_X-1_' in p.name and (p/'session.txt').exists():
             m=fields(p/'session.txt')
-            latest[(m['placement'],m['ctrl'],m['qdisc'],int(m['rep']))]=p
+            latest[(m['ctrl'],m['qdisc'],m['placement'],int(m['rep']))]=p
     runs=[x1_session(p,output/p.name) for p in latest.values()]
-    groups={}; summary=[]; interactions=[]
-    for placement in ('above','below'):
-        for ctrl in ('ctrl_off','ctrl_on'):
-            for qdisc in ('pfifo_fast','fq_codel'):
-                rows=[r for r in runs if (r['placement'],r['ctrl'],r['qdisc'])==(placement,ctrl,qdisc)]
-                if len(rows)<3: raise ValueError(f'Need three valid runs: {placement}, {ctrl}, {qdisc}')
-                for metric in METRICS:
-                    s=mv([r[metric] for r in rows]); groups[(placement,ctrl,qdisc,metric)]=s['mean']
-                    summary.append(dict(placement=placement,ctrl=ctrl,qdisc=qdisc,metric=metric,**s))
+    groups={}; summary=[]; interactions=[]; placement_diff=[]
+    for ctrl,qdisc,placement in X1_CONDITIONS:
+        rows=[r for r in runs if (r['ctrl'],r['qdisc'],r['placement'])==(ctrl,qdisc,placement)]
+        if len(rows)<3: raise ValueError(f'Need three valid runs: {ctrl}, {qdisc}, {placement}')
         for metric in METRICS:
-            y00=groups[(placement,'ctrl_off','pfifo_fast',metric)]
-            y10=groups[(placement,'ctrl_on','pfifo_fast',metric)]
-            y01=groups[(placement,'ctrl_off','fq_codel',metric)]
-            y11=groups[(placement,'ctrl_on','fq_codel',metric)]
+            s=mv([r[metric] for r in rows]); groups[(ctrl,qdisc,placement,metric)]=s['mean']
+            summary.append(dict(ctrl=ctrl,qdisc=qdisc,placement=placement,metric=metric,**s))
+    for placement in ('under','above'):
+        for metric in METRICS:
+            y00=groups[('ctrl_off','pfifo_fast','none',metric)]
+            y10=groups[('ctrl_on','pfifo_fast','none',metric)]
+            y01=groups[('ctrl_off','fq_codel','none',metric)]
+            y11=groups[('ctrl_on','fq_codel',placement,metric)]
             # Interaction = joint change - controller-only change - fq-only change.
             # Zero means additive effects; interpret the sign in the metric's own units.
             interactions.append(dict(placement=placement,metric=metric,controller_effect=y10-y00,
                                      fq_effect=y01-y00,joint_effect=y11-y00,interaction=y11-y10-y01+y00))
+    # 4_results X-1 "RTT difference: fq_codel under HTB vs above HTB" = under - above (both on).
+    for metric in METRICS:
+        placement_diff.append(dict(metric=metric,under=groups[('ctrl_on','fq_codel','under',metric)],
+                                   above=groups[('ctrl_on','fq_codel','above',metric)],
+                                   under_minus_above=groups[('ctrl_on','fq_codel','under',metric)]
+                                   -groups[('ctrl_on','fq_codel','above',metric)]))
     table(output/'x1_runs.csv',runs); table(output/'x1_summary.csv',summary); table(output/'x1_interactions.csv',interactions)
-    write_json(output/'x1_results.json',dict(summary=summary,interactions=interactions))
+    table(output/'x1_placement.csv',placement_diff)
+    write_json(output/'x1_results.json',dict(summary=summary,interactions=interactions,placement_diff=placement_diff))
+    rtt=next(d for d in placement_diff if d['metric']=='loaded_rtt_ms')
+    print(f'X-1 loaded RTT, both on: under {rtt["under"]:.2f} ms, above {rtt["above"]:.2f} ms, '
+          f'under - above = {rtt["under_minus_above"]:.2f} ms')
     if plot:
         import matplotlib
         matplotlib.use('Agg')
@@ -192,7 +208,7 @@ def analyze_x1(path,output,plot=False):
         for ax,metric in zip(axes.flat,METRICS):
             rows=[r for r in summary if r['metric']==metric]
             ax.bar(range(len(rows)),[r['mean'] for r in rows])
-            ax.set_xticks(range(len(rows)),[f'{r["placement"]}\n{r["ctrl"]}\n{r["qdisc"]}' for r in rows],fontsize=6)
+            ax.set_xticks(range(len(rows)),[f'{r["ctrl"]}\n{r["qdisc"]}\n{r["placement"]}' for r in rows],fontsize=6)
             ax.set_title(metric)
         fig.tight_layout(); fig.savefig(output/'x1.png',dpi=160); plt.close(fig)
     print(f'X-1 full comparison: {output}'); return dict(summary=summary,interactions=interactions)

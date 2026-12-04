@@ -90,7 +90,7 @@ x_snapshot() {
   if [ "${ITEM:-}" = X-1 ]; then
     leaf_expected=pfifo_fast; upstream_expected=pfifo_fast
     if [ "$QDISC" = fq_codel ]; then
-      if [ "$PLACEMENT" = above ]; then leaf_expected=fq_codel; else upstream_expected=fq_codel; fi
+      if [ "$PLACEMENT" = above ]; then upstream_expected=fq_codel; else leaf_expected=fq_codel; fi
     fi
     root_expected=$leaf_expected; [ "$CTRL" != ctrl_on ] || root_expected=htb
     grep -Eq "^qdisc $root_expected .* root" <<< "$q" || { echo "Wrong WLAN root queue"; return 1; }

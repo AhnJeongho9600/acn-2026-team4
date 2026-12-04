@@ -1,16 +1,19 @@
 #!/bin/bash
 # X-1 queue placement helpers, sourced by x1_session.sh (not a new controller).
-# Legacy CLI names are retained: above = fq_codel UNDER HTB; below = fq_codel
-# BEFORE/ABOVE HTB. fq_codel cannot contain an HTB child on one interface.
+# Placement names follow the PDF: under = fq_codel UNDER HTB (as HTB leaves);
+# above = fq_codel ABOVE HTB (before it, on an IFB). fq_codel cannot contain an
+# HTB child on one interface, so "above" needs the separate IFB stage.
 #
-# Both placements therefore use the SAME IFB diversion before the WLAN root:
-#   above: WLAN egress hook -> IFB pfifo_fast -> WLAN HTB -> fq_codel leaves
-#   below: WLAN egress hook -> IFB fq_codel  -> WLAN HTB -> pfifo_fast leaves
+# Every run uses the SAME IFB diversion before the WLAN root:
+#   under: WLAN egress hook -> IFB pfifo_fast -> WLAN HTB -> fq_codel leaves
+#   above: WLAN egress hook -> IFB fq_codel  -> WLAN HTB -> pfifo_fast leaves
+#   none : placement does not apply (fq_codel off, or controller off). With
+#          ctrl_off + fq_codel, fq_codel is the WLAN root, as in T-1.
 # The IFB driver reinjects egress traffic through the original WLAN qdisc and
 # sets skb_iif to the IFB. An explicit pass rule for that input device prevents
 # redirecting the returned packet again. No IP address or server changes.
 # Keep this extra hop in control-off/fq-off runs too; do not mix old no-IFB runs
-# into the factorial comparison. The packet paths above describe controller-ON runs.
+# into the factorial comparison.
 
 X1_IFB_CREATED=0
 X1_CLSACT_CREATED=0
@@ -33,7 +36,7 @@ x1_preflight() {
 x1_install_queues() {
   local dev=$1 ifb=$2 ctrl=$3 qdisc=$4 placement=$5 leaf=pfifo_fast upstream=pfifo_fast
   if [ "$qdisc" = fq_codel ]; then
-    if [ "$placement" = above ]; then leaf=fq_codel; else upstream=fq_codel; fi
+    if [ "$placement" = above ]; then upstream=fq_codel; else leaf=fq_codel; fi
   fi
   # The existing L-2 controller creates HTB and keeps updating the same WLAN
   # classes. Its bitrate reading, cap calculation, and MAC/IP matching are intact.
