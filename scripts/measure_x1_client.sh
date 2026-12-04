@@ -50,10 +50,18 @@ if [ "$ROLE" = "B" ]; then
 fi
 
 # 3. A-2 HTTP 100 x 2 MB sequential segments
+# One completion time (s) per line. -f: an HTTP error or a partial download fails
+# instead of being recorded as a normal time; the run then stops and has no "# COMPLETE".
 (
   for i in $(seq -w 1 100); do
-    curl -s -o /dev/null -w "%{time_total}\n" "http://${AP_IP}:8080/seg_${i}.bin"
+    if t=$(curl -f -s -o /dev/null -w "%{time_total}" "http://${AP_IP}:8080/seg_${i}.bin"); then
+      echo "$t"
+    else
+      echo "# ERROR: seg_${i}.bin failed (curl exit $?); run incomplete"
+      exit 1
+    fi
   done
+  echo "# COMPLETE"
 ) > "$OUT/http_times_${ROLE}.txt" 2>&1 &
 PIDS+=($!)
 

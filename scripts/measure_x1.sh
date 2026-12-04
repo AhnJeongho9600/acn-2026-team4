@@ -2,7 +2,10 @@
 # X-1  Cross-layer interaction: L-2 controller x fq_codel (under HTB & above HTB).
 #
 # Usage:
-#   sudo ./scripts/measure_x1.sh <ctrl_on|ctrl_off> <fq_codel_off|fq_codel_above|fq_codel_under> <rep> [duration_s=85]
+#   sudo ./scripts/measure_x1.sh <ctrl_on|ctrl_off> <fq_codel_off|fq_codel_above|fq_codel_under> <rep> [duration_s=600]
+# The duration must cover the clients' iperf3 AND all 100 HTTP downloads: the queue
+# setup and controller are removed when it ends.
+# state.txt: COMPLETE after a full run, ABORTED after Ctrl-C (missing = failed early).
 set -e
 BASE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 [ -f "$BASE_DIR/config/general.conf" ] && source "$BASE_DIR/config/general.conf"
@@ -10,7 +13,7 @@ WLAN_IF=${WLAN_IF:-wlp0s20f3}
 AP_IP=${AP_IP:-192.168.50.1}
 HTTP_ROOT=${HTTP_ROOT:-/tmp/http_root}
 
-CTRL=$1; FQ=$2; REP=$3; DUR=${4:-85}
+CTRL=$1; FQ=$2; REP=$3; DUR=${4:-600}
 if [[ ! "$CTRL" =~ ^(ctrl_on|ctrl_off)$ ]] || [[ ! "$FQ" =~ ^(fq_codel_off|fq_codel_above|fq_codel_under)$ ]] || ! [[ "$REP" =~ ^[0-9]+$ ]]; then
   echo "Usage: sudo $0 <ctrl_on|ctrl_off> <fq_codel_off|fq_codel_above|fq_codel_under> <rep> [duration_s]"
   exit 1
@@ -19,6 +22,8 @@ fi
 
 D="$BASE_DIR/logs/$(date +%Y-%m-%d_%H%M)_X-1_${CTRL}_${FQ}_r${REP}"
 mkdir -p "$D"
+printf 'item=X-1\nctrl=%s\nfq=%s\nrep=%s\nduration_s=%s\nutc_offset=%s\n' \
+  "$CTRL" "$FQ" "$REP" "$DUR" "$(date +%z)" > "$D/session.txt"
 
 # Ensure iperf3 servers (5201 for A, 5202 for B) and HTTP server (8080, 100 x 2 MB segments)
 for p in 5201 5202; do
@@ -59,7 +64,7 @@ cleanup() {
   ip link del ifb0 2>/dev/null || true
   if [ -n "$SUDO_USER" ]; then chown -R "$SUDO_USER": "$D" || true; fi
 }
-trap 'cleanup; exit 130' INT TERM
+trap 'echo ABORTED > "$D/state.txt"; cleanup; exit 130' INT TERM
 
 # Configure qdisc / controller for the selected combination
 if [ "$CTRL" = "ctrl_off" ]; then
@@ -111,6 +116,7 @@ PID_TC_POLL=$!
 
 "$BASE_DIR/scripts/logger.sh" "$D" "$DUR" &
 LOG_PID=$!
+echo "started_epoch=$(date +%s.%N)" >> "$D/session.txt"
 sleep 2
 
 echo "=================================================================="
@@ -121,6 +127,8 @@ echo " (logging for $DUR s; Ctrl-C aborts)"
 echo "=================================================================="
 
 wait "$LOG_PID" || true
+echo "ended_epoch=$(date +%s.%N)" >> "$D/session.txt"
+echo COMPLETE > "$D/state.txt"
 cleanup
 
 echo
