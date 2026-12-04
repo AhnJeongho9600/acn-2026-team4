@@ -1,0 +1,36 @@
+class htb 1:1 root rate 1Gbit ceil 1Gbit burst 131000b cburst 131000b 
+ Sent 576046318 bytes 383020 pkt (dropped 0, overlimits 6 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: 16359 ctokens: 16359
+
+class htb 1:10 parent 1:1 leaf 10: prio 0 rate 17420Kbit ceil 17420Kbit burst 128Kb cburst 128Kb 
+ Sent 327362736 bytes 217598 pkt (dropped 0, overlimits 8563 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 16052 borrowed: 0 giants: 0
+ tokens: 939309 ctokens: 939309
+
+class htb 1:20 parent 1:1 leaf 20: prio 0 rate 15640Kbit ceil 15640Kbit burst 128Kb cburst 128Kb 
+ Sent 248681894 bytes 165408 pkt (dropped 0, overlimits 9108 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 17833 borrowed: 0 giants: 0
+ tokens: 94319 ctokens: 94319
+
+class htb 1:30 parent 1:1 leaf 30: prio 0 rate 500Mbit ceil 500Mbit burst 131000b cburst 131000b 
+ Sent 1688 bytes 14 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 14 borrowed: 0 giants: 0
+ tokens: 32751 ctokens: 32751
+
+class fq_codel 30:30c parent 30: 
+ (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  deficit 720 count 0 lastcount 0 ldelay 5us
+class fq_codel 10:1f8 parent 10: 
+ (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  deficit 1254 count 0 lastcount 0 ldelay 0us
+class fq_codel 20:1c7 parent 20: 
+ (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  deficit 522 count 0 lastcount 0 ldelay 5us
