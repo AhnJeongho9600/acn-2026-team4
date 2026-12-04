@@ -23,8 +23,8 @@ for ((i=1; i<=100; i++)); do
     echo "Generate files first: sudo bash scripts/http_segments.sh 100 2097152"; exit 1;
   }
 done
-D="$BASE_DIR/logs/$(date +%Y-%m-%d_%H%M%S)_A-2_${MODE}_r${REP}"
-mkdir "$D"
+D="$BASE_DIR/logs/$(date +%Y-%m-%d_%H%M)_A-2_${MODE}_r${REP}"
+mkdir "$D" || { echo "$D already exists; wait one minute and retry"; exit 1; }
 tc qdisc del dev "$WLAN_IF" root 2>/dev/null || true
 CTRL_PID=""; LOG_PID=""; HTTP_PID=""
 # Stop owned processes and remove the controller's queue on any exit.

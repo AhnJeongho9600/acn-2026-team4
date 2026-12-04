@@ -25,8 +25,8 @@ OLD_PID=$(cat "$PIDFILE")
 tr '\0' '\n' < "/proc/$OLD_PID/cmdline" | grep -Fxq "$RUNTIME" || {
   echo "PID does not belong to the expected AP configuration."; exit 1;
 }
-D="$BASE_DIR/logs/$(date +%Y-%m-%d_%H%M%S)_A-1_${MODE}_r${REP}"
-mkdir "$D"
+D="$BASE_DIR/logs/$(date +%Y-%m-%d_%H%M)_A-1_${MODE}_r${REP}"
+mkdir "$D" || { echo "$D already exists; wait one minute and retry"; exit 1; }
 cp "$RUNTIME" "$D/dnsmasq_original.conf"
 # Keep DHCP, fixed IPs and upstream DNS unchanged. Only this session's copy
 # changes; restore the original daemon on normal completion or interruption.

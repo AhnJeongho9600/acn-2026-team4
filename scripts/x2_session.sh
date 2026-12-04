@@ -35,11 +35,11 @@ fi
 [ "$(id -u)" = 0 ] || { echo "run with sudo"; exit 1; }
 [ -n "${CLIENT_A_IP:-}" ] && [ -n "${CLIENT_B_IP:-}" ] || { echo "Set A/B IPs in general.conf"; exit 1; }
 if [ "$MODE" = baseline ]; then
-  D="$BASE_DIR/logs/$(date +%Y-%m-%d_%H%M%S)_X-2_baseline_${POSITION}_r${REP}"
+  D="$BASE_DIR/logs/$(date +%Y-%m-%d_%H%M)_X-2_baseline_${POSITION}_r${REP}"
 else
-  D="$BASE_DIR/logs/$(date +%Y-%m-%d_%H%M%S)_X-2_longrun"
+  D="$BASE_DIR/logs/$(date +%Y-%m-%d_%H%M)_X-2_longrun_r${REP}"
 fi
-mkdir "$D"
+mkdir "$D" || { echo "$D already exists; wait one minute and retry"; exit 1; }
 CTRL_PID=""; LOG_PID=""
 # Stop the session logger/controller and restore the AP's iperf listeners.
 cleanup() {

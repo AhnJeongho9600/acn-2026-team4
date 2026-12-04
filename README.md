@@ -173,10 +173,6 @@ Copy iperf3_A.txt from Client A and iperf3_B.txt from Client B into the session 
 Use **Client B (Ubuntu)** for all A-1 conditions; only the AP and Client B participate.
 Connect B to the AP Wi-Fi and install `dig` on B (`sudo apt install dnsutils`).
 For cache miss, prepare `domains.txt` on B with 100 distinct real domains that return A records.
-After uploading the new files, run once on the AP:
-```bash
-chmod +x scripts/measure_a1.sh scripts/measure_a2.sh
-```
 
 ### Measuring (3 reps per condition)
 
