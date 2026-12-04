@@ -5,6 +5,8 @@
 #   sudo ./scripts/measure_x1.sh <ctrl_on|ctrl_off> <fq_codel_off|fq_codel_above|fq_codel_under> <rep> [duration_s=600]
 # The duration must cover the clients' iperf3 AND all 100 HTTP downloads: the queue
 # setup and controller are removed when it ends.
+# Press Enter on the AP after BOTH clients print "Done!" to end the session early;
+# session.txt then has ended_by=enter (otherwise ended_by=duration).
 # state.txt: COMPLETE after a full run, ABORTED after Ctrl-C (missing = failed early).
 set -e
 BASE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -123,11 +125,28 @@ echo "=================================================================="
 echo " X-1 [$CTRL / $FQ] r$REP  ->  $D"
 echo " START NOW on Client A and Client B:"
 echo "   bash ./scripts/measure_x1_client.sh <A/B>"
-echo " (logging for $DUR s; Ctrl-C aborts)"
+echo " Logging for up to $DUR s. Press Enter here after BOTH clients print 'Done!'"
+echo " to end the session early (Ctrl-C aborts)."
 echo "=================================================================="
 
+# Enter stops logger.sh with TERM; it then finishes the frame capture and its
+# busy summary as at a normal end. Read status >128 = timeout; 1..128 = no
+# usable stdin, so just wait for the duration.
+ENDED_BY=duration
+while kill -0 "$LOG_PID" 2>/dev/null; do
+  rc=0; read -r -t 1 _ || rc=$?
+  if [ "$rc" = 0 ]; then
+    ENDED_BY=enter
+    echo "Ending session early..."
+    kill -TERM "$LOG_PID" 2>/dev/null || true
+    break
+  elif [ "$rc" -le 128 ]; then
+    sleep 1
+  fi
+done
 wait "$LOG_PID" || true
 echo "ended_epoch=$(date +%s.%N)" >> "$D/session.txt"
+echo "ended_by=$ENDED_BY" >> "$D/session.txt"
 echo COMPLETE > "$D/state.txt"
 cleanup
 
