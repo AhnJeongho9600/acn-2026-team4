@@ -71,8 +71,12 @@ cp "$RUNTIME_CONF" "$SESSION_DIR/dnsmasq_original.conf"
 
 # Preserve DHCP, static leases, interface binding, and upstream DNS settings;
 # override only caching and query-logging directives for this measurement.
+# no-resolv: forward only to the server= line (8.8.8.8). Without it dnsmasq also
+# reads /etc/resolv.conf and forwards to systemd-resolved (127.0.0.53), whose own
+# cache would answer "miss" and "disabled" queries like cache hits.
 {
-  grep -vE '^[[:space:]]*(cache-size|min-cache-ttl|log-facility|log-queries)(=|[[:space:]]*$)' "$RUNTIME_CONF"
+  grep -vE '^[[:space:]]*(cache-size|min-cache-ttl|log-facility|log-queries|no-resolv)(=|[[:space:]]*$)' "$RUNTIME_CONF"
+  echo "no-resolv"
   echo "cache-size=$CACHE_SIZE"
   echo "log-queries=extra"
   echo "log-facility=-"

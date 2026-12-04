@@ -132,16 +132,18 @@ def analyze_a1(folder, output):
     if mode=='ttl':
         if 'authority' not in blocks or not re.search(r'flags:[^;]*\baa\b',blocks['authority'][1]):
             raise ValueError('TTL comparison needs the actual authoritative aa answer')
-        # Compare the same owner/address; TTL difference = AP reply - authoritative reply.
-        reference={(name,addr):ttl for name,ttl,addr in answers(blocks['authority'][1])}
+        # TTL belongs to the RRset (owner name + type A), not to one address: geo-DNS
+        # names (e.g. google.com) return different addresses to the AP's upstream and to B.
+        # TTL difference = AP reply - authoritative reply.
+        reference={name:ttl for name,ttl,_ in answers(blocks['authority'][1])}
         for label in expected:
             for name,ttl,addr in answers(blocks[label][1]):
-                if (name,addr) in reference:
+                if name in reference:
                     ttl_rows.append(dict(sample=label,name=name,address=addr,
-                                         authoritative_ttl_s=reference[(name,addr)],ap_ttl_s=ttl,
-                                         difference_s=ttl-reference[(name,addr)],min_cache_ttl_s=int(meta['min_ttl'])))
+                                         authoritative_ttl_s=reference[name],ap_ttl_s=ttl,
+                                         difference_s=ttl-reference[name],min_cache_ttl_s=int(meta['min_ttl'])))
         if {r['sample'] for r in ttl_rows}!=set(expected):
-            raise ValueError('Authoritative/AP answers have no matching A record in some samples')
+            raise ValueError('Authoritative/AP answers have no matching A record name in some samples')
         table(output/'ttl_comparison.csv',ttl_rows)
     table(output/'dns_summary.csv',[dict(condition=mode,**result)])
     print(f'A-1 {mode}: {result}; output: {output}')

@@ -1,0 +1,11 @@
+item=A-1
+condition=ttl
+rep=2
+duration_s=120
+cache_size=1000
+min_ttl=600
+ap_ip=192.168.50.1
+wlan_if=wlp0s20f3
+utc_offset=+0900
+started_epoch=1796348871.450876792
+ended_epoch=1796348994.997304526

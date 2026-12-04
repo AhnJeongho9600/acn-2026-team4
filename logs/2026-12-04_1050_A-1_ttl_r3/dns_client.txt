@@ -1,0 +1,2758 @@
+# condition=ttl client_ip=192.168.50.12 server=192.168.50.1 count=100
+# BEGIN authority domain=google.com epoch=1796349019.673542524
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @216.239.32.10 google.com A +tries=1 +time=3 +norecurse
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 13141
+;; flags: qr aa; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 512
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		300	IN	A	142.251.118.139
+google.com.		300	IN	A	142.251.118.101
+google.com.		300	IN	A	142.251.118.100
+google.com.		300	IN	A	142.251.118.102
+google.com.		300	IN	A	142.251.118.113
+google.com.		300	IN	A	142.251.118.138
+
+;; Query time: 190 msec
+;; SERVER: 216.239.32.10#53(216.239.32.10) (UDP)
+;; WHEN: Fri Dec 04 10:50:19 KST 2026
+;; MSG SIZE  rcvd: 135
+# END authority status=0 epoch=1796349019.893026970
+# BEGIN warmup domain=google.com epoch=1796349019.908005920
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 36926
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 512
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		252	IN	A	172.217.213.102
+google.com.		252	IN	A	172.217.213.139
+google.com.		252	IN	A	172.217.213.101
+google.com.		252	IN	A	172.217.213.113
+google.com.		252	IN	A	172.217.213.138
+google.com.		252	IN	A	172.217.213.100
+
+;; Query time: 46 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:19 KST 2026
+;; MSG SIZE  rcvd: 135
+# END warmup status=0 epoch=1796349020.002036623
+# measurement_start=1796349020.012783006
+# BEGIN 1 domain=google.com epoch=1796349020.016437136
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 43306
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		600	IN	A	172.217.213.102
+google.com.		600	IN	A	172.217.213.139
+google.com.		600	IN	A	172.217.213.101
+google.com.		600	IN	A	172.217.213.113
+google.com.		600	IN	A	172.217.213.138
+google.com.		600	IN	A	172.217.213.100
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:20 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 1 status=0 epoch=1796349020.065202880
+# BEGIN 2 domain=google.com epoch=1796349021.073668286
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 21528
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		599	IN	A	172.217.213.100
+google.com.		599	IN	A	172.217.213.102
+google.com.		599	IN	A	172.217.213.139
+google.com.		599	IN	A	172.217.213.101
+google.com.		599	IN	A	172.217.213.113
+google.com.		599	IN	A	172.217.213.138
+
+;; Query time: 8 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:21 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 2 status=0 epoch=1796349021.109753250
+# BEGIN 3 domain=google.com epoch=1796349022.117954130
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 42984
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		598	IN	A	172.217.213.138
+google.com.		598	IN	A	172.217.213.100
+google.com.		598	IN	A	172.217.213.102
+google.com.		598	IN	A	172.217.213.139
+google.com.		598	IN	A	172.217.213.101
+google.com.		598	IN	A	172.217.213.113
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:22 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 3 status=0 epoch=1796349022.152044732
+# BEGIN 4 domain=google.com epoch=1796349023.160080258
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 16694
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		597	IN	A	172.217.213.113
+google.com.		597	IN	A	172.217.213.138
+google.com.		597	IN	A	172.217.213.100
+google.com.		597	IN	A	172.217.213.102
+google.com.		597	IN	A	172.217.213.139
+google.com.		597	IN	A	172.217.213.101
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:23 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 4 status=0 epoch=1796349023.193481340
+# BEGIN 5 domain=google.com epoch=1796349024.201698836
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 17786
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		596	IN	A	172.217.213.101
+google.com.		596	IN	A	172.217.213.113
+google.com.		596	IN	A	172.217.213.138
+google.com.		596	IN	A	172.217.213.100
+google.com.		596	IN	A	172.217.213.102
+google.com.		596	IN	A	172.217.213.139
+
+;; Query time: 4 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:24 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 5 status=0 epoch=1796349024.235463245
+# BEGIN 6 domain=google.com epoch=1796349025.244721987
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 55321
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		595	IN	A	172.217.213.139
+google.com.		595	IN	A	172.217.213.101
+google.com.		595	IN	A	172.217.213.113
+google.com.		595	IN	A	172.217.213.138
+google.com.		595	IN	A	172.217.213.100
+google.com.		595	IN	A	172.217.213.102
+
+;; Query time: 4 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:25 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 6 status=0 epoch=1796349025.267342561
+# BEGIN 7 domain=google.com epoch=1796349026.275090495
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 51347
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		594	IN	A	172.217.213.102
+google.com.		594	IN	A	172.217.213.139
+google.com.		594	IN	A	172.217.213.101
+google.com.		594	IN	A	172.217.213.113
+google.com.		594	IN	A	172.217.213.138
+google.com.		594	IN	A	172.217.213.100
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:26 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 7 status=0 epoch=1796349026.309944777
+# BEGIN 8 domain=google.com epoch=1796349027.317674400
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 63191
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		593	IN	A	172.217.213.100
+google.com.		593	IN	A	172.217.213.102
+google.com.		593	IN	A	172.217.213.139
+google.com.		593	IN	A	172.217.213.101
+google.com.		593	IN	A	172.217.213.113
+google.com.		593	IN	A	172.217.213.138
+
+;; Query time: 4 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:27 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 8 status=0 epoch=1796349027.351911107
+# BEGIN 9 domain=google.com epoch=1796349028.361265348
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 21797
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		592	IN	A	172.217.213.138
+google.com.		592	IN	A	172.217.213.100
+google.com.		592	IN	A	172.217.213.102
+google.com.		592	IN	A	172.217.213.139
+google.com.		592	IN	A	172.217.213.101
+google.com.		592	IN	A	172.217.213.113
+
+;; Query time: 4 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:28 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 9 status=0 epoch=1796349028.394738028
+# BEGIN 10 domain=google.com epoch=1796349029.402262959
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 50429
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		591	IN	A	172.217.213.113
+google.com.		591	IN	A	172.217.213.138
+google.com.		591	IN	A	172.217.213.100
+google.com.		591	IN	A	172.217.213.102
+google.com.		591	IN	A	172.217.213.139
+google.com.		591	IN	A	172.217.213.101
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:29 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 10 status=0 epoch=1796349029.436174595
+# BEGIN 11 domain=google.com epoch=1796349030.444737135
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 57752
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		590	IN	A	172.217.213.101
+google.com.		590	IN	A	172.217.213.113
+google.com.		590	IN	A	172.217.213.138
+google.com.		590	IN	A	172.217.213.100
+google.com.		590	IN	A	172.217.213.102
+google.com.		590	IN	A	172.217.213.139
+
+;; Query time: 4 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:30 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 11 status=0 epoch=1796349030.478911976
+# BEGIN 12 domain=google.com epoch=1796349031.487215662
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 41130
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		589	IN	A	172.217.213.139
+google.com.		589	IN	A	172.217.213.101
+google.com.		589	IN	A	172.217.213.113
+google.com.		589	IN	A	172.217.213.138
+google.com.		589	IN	A	172.217.213.100
+google.com.		589	IN	A	172.217.213.102
+
+;; Query time: 4 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:31 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 12 status=0 epoch=1796349031.520361768
+# BEGIN 13 domain=google.com epoch=1796349032.527367069
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 58217
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		588	IN	A	172.217.213.102
+google.com.		588	IN	A	172.217.213.139
+google.com.		588	IN	A	172.217.213.101
+google.com.		588	IN	A	172.217.213.113
+google.com.		588	IN	A	172.217.213.138
+google.com.		588	IN	A	172.217.213.100
+
+;; Query time: 4 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:32 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 13 status=0 epoch=1796349032.560002030
+# BEGIN 14 domain=google.com epoch=1796349033.567328265
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 58755
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		587	IN	A	172.217.213.100
+google.com.		587	IN	A	172.217.213.102
+google.com.		587	IN	A	172.217.213.139
+google.com.		587	IN	A	172.217.213.101
+google.com.		587	IN	A	172.217.213.113
+google.com.		587	IN	A	172.217.213.138
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:33 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 14 status=0 epoch=1796349033.602050340
+# BEGIN 15 domain=google.com epoch=1796349034.609231443
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 35821
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		586	IN	A	172.217.213.138
+google.com.		586	IN	A	172.217.213.100
+google.com.		586	IN	A	172.217.213.102
+google.com.		586	IN	A	172.217.213.139
+google.com.		586	IN	A	172.217.213.101
+google.com.		586	IN	A	172.217.213.113
+
+;; Query time: 4 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:34 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 15 status=0 epoch=1796349034.642486504
+# BEGIN 16 domain=google.com epoch=1796349035.650288602
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 47217
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		585	IN	A	172.217.213.113
+google.com.		585	IN	A	172.217.213.138
+google.com.		585	IN	A	172.217.213.100
+google.com.		585	IN	A	172.217.213.102
+google.com.		585	IN	A	172.217.213.139
+google.com.		585	IN	A	172.217.213.101
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:35 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 16 status=0 epoch=1796349035.683195185
+# BEGIN 17 domain=google.com epoch=1796349036.690236003
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 25270
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		583	IN	A	172.217.213.101
+google.com.		583	IN	A	172.217.213.113
+google.com.		583	IN	A	172.217.213.138
+google.com.		583	IN	A	172.217.213.100
+google.com.		583	IN	A	172.217.213.102
+google.com.		583	IN	A	172.217.213.139
+
+;; Query time: 4 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:36 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 17 status=0 epoch=1796349036.723715334
+# BEGIN 18 domain=google.com epoch=1796349037.731415567
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 58989
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		582	IN	A	172.217.213.139
+google.com.		582	IN	A	172.217.213.101
+google.com.		582	IN	A	172.217.213.113
+google.com.		582	IN	A	172.217.213.138
+google.com.		582	IN	A	172.217.213.100
+google.com.		582	IN	A	172.217.213.102
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:37 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 18 status=0 epoch=1796349037.781177145
+# BEGIN 19 domain=google.com epoch=1796349038.788769059
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 46668
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		581	IN	A	172.217.213.102
+google.com.		581	IN	A	172.217.213.139
+google.com.		581	IN	A	172.217.213.101
+google.com.		581	IN	A	172.217.213.113
+google.com.		581	IN	A	172.217.213.138
+google.com.		581	IN	A	172.217.213.100
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:38 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 19 status=0 epoch=1796349038.821385242
+# BEGIN 20 domain=google.com epoch=1796349039.829057346
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 27314
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		580	IN	A	172.217.213.100
+google.com.		580	IN	A	172.217.213.102
+google.com.		580	IN	A	172.217.213.139
+google.com.		580	IN	A	172.217.213.101
+google.com.		580	IN	A	172.217.213.113
+google.com.		580	IN	A	172.217.213.138
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:39 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 20 status=0 epoch=1796349039.862706260
+# BEGIN 21 domain=google.com epoch=1796349040.871965622
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 49051
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		579	IN	A	172.217.213.138
+google.com.		579	IN	A	172.217.213.100
+google.com.		579	IN	A	172.217.213.102
+google.com.		579	IN	A	172.217.213.139
+google.com.		579	IN	A	172.217.213.101
+google.com.		579	IN	A	172.217.213.113
+
+;; Query time: 4 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:40 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 21 status=0 epoch=1796349040.905505151
+# BEGIN 22 domain=google.com epoch=1796349041.913311164
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 29510
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		578	IN	A	172.217.213.113
+google.com.		578	IN	A	172.217.213.138
+google.com.		578	IN	A	172.217.213.100
+google.com.		578	IN	A	172.217.213.102
+google.com.		578	IN	A	172.217.213.139
+google.com.		578	IN	A	172.217.213.101
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:41 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 22 status=0 epoch=1796349041.946773675
+# BEGIN 23 domain=google.com epoch=1796349042.954787727
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 23581
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		577	IN	A	172.217.213.101
+google.com.		577	IN	A	172.217.213.113
+google.com.		577	IN	A	172.217.213.138
+google.com.		577	IN	A	172.217.213.100
+google.com.		577	IN	A	172.217.213.102
+google.com.		577	IN	A	172.217.213.139
+
+;; Query time: 8 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:42 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 23 status=0 epoch=1796349042.990002990
+# BEGIN 24 domain=google.com epoch=1796349043.997710389
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 54144
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		576	IN	A	172.217.213.139
+google.com.		576	IN	A	172.217.213.101
+google.com.		576	IN	A	172.217.213.113
+google.com.		576	IN	A	172.217.213.138
+google.com.		576	IN	A	172.217.213.100
+google.com.		576	IN	A	172.217.213.102
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:44 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 24 status=0 epoch=1796349044.031518604
+# BEGIN 25 domain=google.com epoch=1796349045.039997313
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 64583
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		575	IN	A	172.217.213.102
+google.com.		575	IN	A	172.217.213.139
+google.com.		575	IN	A	172.217.213.101
+google.com.		575	IN	A	172.217.213.113
+google.com.		575	IN	A	172.217.213.138
+google.com.		575	IN	A	172.217.213.100
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:45 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 25 status=0 epoch=1796349045.073488817
+# BEGIN 26 domain=google.com epoch=1796349046.081705834
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 57482
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		574	IN	A	172.217.213.100
+google.com.		574	IN	A	172.217.213.102
+google.com.		574	IN	A	172.217.213.139
+google.com.		574	IN	A	172.217.213.101
+google.com.		574	IN	A	172.217.213.113
+google.com.		574	IN	A	172.217.213.138
+
+;; Query time: 4 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:46 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 26 status=0 epoch=1796349046.115717693
+# BEGIN 27 domain=google.com epoch=1796349047.123827749
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 6638
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		573	IN	A	172.217.213.138
+google.com.		573	IN	A	172.217.213.100
+google.com.		573	IN	A	172.217.213.102
+google.com.		573	IN	A	172.217.213.139
+google.com.		573	IN	A	172.217.213.101
+google.com.		573	IN	A	172.217.213.113
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:47 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 27 status=0 epoch=1796349047.157889669
+# BEGIN 28 domain=google.com epoch=1796349048.166436940
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 13343
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		572	IN	A	172.217.213.113
+google.com.		572	IN	A	172.217.213.138
+google.com.		572	IN	A	172.217.213.100
+google.com.		572	IN	A	172.217.213.102
+google.com.		572	IN	A	172.217.213.139
+google.com.		572	IN	A	172.217.213.101
+
+;; Query time: 2 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:48 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 28 status=0 epoch=1796349048.198404954
+# BEGIN 29 domain=google.com epoch=1796349049.207643155
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 48122
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		571	IN	A	172.217.213.101
+google.com.		571	IN	A	172.217.213.113
+google.com.		571	IN	A	172.217.213.138
+google.com.		571	IN	A	172.217.213.100
+google.com.		571	IN	A	172.217.213.102
+google.com.		571	IN	A	172.217.213.139
+
+;; Query time: 13 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:49 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 29 status=0 epoch=1796349049.240720758
+# BEGIN 30 domain=google.com epoch=1796349050.248486667
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 42617
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		570	IN	A	172.217.213.139
+google.com.		570	IN	A	172.217.213.101
+google.com.		570	IN	A	172.217.213.113
+google.com.		570	IN	A	172.217.213.138
+google.com.		570	IN	A	172.217.213.100
+google.com.		570	IN	A	172.217.213.102
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:50 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 30 status=0 epoch=1796349050.283037171
+# BEGIN 31 domain=google.com epoch=1796349051.294158898
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 53669
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		569	IN	A	172.217.213.102
+google.com.		569	IN	A	172.217.213.139
+google.com.		569	IN	A	172.217.213.101
+google.com.		569	IN	A	172.217.213.113
+google.com.		569	IN	A	172.217.213.138
+google.com.		569	IN	A	172.217.213.100
+
+;; Query time: 10 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:51 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 31 status=0 epoch=1796349051.333174762
+# BEGIN 32 domain=google.com epoch=1796349052.341480375
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 30842
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		568	IN	A	172.217.213.100
+google.com.		568	IN	A	172.217.213.102
+google.com.		568	IN	A	172.217.213.139
+google.com.		568	IN	A	172.217.213.101
+google.com.		568	IN	A	172.217.213.113
+google.com.		568	IN	A	172.217.213.138
+
+;; Query time: 11 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:52 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 32 status=0 epoch=1796349052.381296724
+# BEGIN 33 domain=google.com epoch=1796349053.392625136
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 57830
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		567	IN	A	172.217.213.138
+google.com.		567	IN	A	172.217.213.100
+google.com.		567	IN	A	172.217.213.102
+google.com.		567	IN	A	172.217.213.139
+google.com.		567	IN	A	172.217.213.101
+google.com.		567	IN	A	172.217.213.113
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:53 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 33 status=0 epoch=1796349053.426572307
+# BEGIN 34 domain=google.com epoch=1796349054.434782660
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 18346
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		566	IN	A	172.217.213.113
+google.com.		566	IN	A	172.217.213.138
+google.com.		566	IN	A	172.217.213.100
+google.com.		566	IN	A	172.217.213.102
+google.com.		566	IN	A	172.217.213.139
+google.com.		566	IN	A	172.217.213.101
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:54 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 34 status=0 epoch=1796349054.457562169
+# BEGIN 35 domain=google.com epoch=1796349055.467109542
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 21633
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		565	IN	A	172.217.213.101
+google.com.		565	IN	A	172.217.213.113
+google.com.		565	IN	A	172.217.213.138
+google.com.		565	IN	A	172.217.213.100
+google.com.		565	IN	A	172.217.213.102
+google.com.		565	IN	A	172.217.213.139
+
+;; Query time: 10 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:55 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 35 status=0 epoch=1796349055.504912960
+# BEGIN 36 domain=google.com epoch=1796349056.513441871
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 11363
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		564	IN	A	172.217.213.139
+google.com.		564	IN	A	172.217.213.101
+google.com.		564	IN	A	172.217.213.113
+google.com.		564	IN	A	172.217.213.138
+google.com.		564	IN	A	172.217.213.100
+google.com.		564	IN	A	172.217.213.102
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:56 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 36 status=0 epoch=1796349056.548577828
+# BEGIN 37 domain=google.com epoch=1796349057.557075685
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 44159
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		563	IN	A	172.217.213.102
+google.com.		563	IN	A	172.217.213.139
+google.com.		563	IN	A	172.217.213.101
+google.com.		563	IN	A	172.217.213.113
+google.com.		563	IN	A	172.217.213.138
+google.com.		563	IN	A	172.217.213.100
+
+;; Query time: 15 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:57 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 37 status=0 epoch=1796349057.600821177
+# BEGIN 38 domain=google.com epoch=1796349058.610287696
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 60182
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		562	IN	A	172.217.213.100
+google.com.		562	IN	A	172.217.213.102
+google.com.		562	IN	A	172.217.213.139
+google.com.		562	IN	A	172.217.213.101
+google.com.		562	IN	A	172.217.213.113
+google.com.		562	IN	A	172.217.213.138
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:58 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 38 status=0 epoch=1796349058.643919006
+# BEGIN 39 domain=google.com epoch=1796349059.651427933
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 8655
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		561	IN	A	172.217.213.138
+google.com.		561	IN	A	172.217.213.100
+google.com.		561	IN	A	172.217.213.102
+google.com.		561	IN	A	172.217.213.139
+google.com.		561	IN	A	172.217.213.101
+google.com.		561	IN	A	172.217.213.113
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:50:59 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 39 status=0 epoch=1796349059.684141419
+# BEGIN 40 domain=google.com epoch=1796349060.692089621
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 2171
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		560	IN	A	172.217.213.113
+google.com.		560	IN	A	172.217.213.138
+google.com.		560	IN	A	172.217.213.100
+google.com.		560	IN	A	172.217.213.102
+google.com.		560	IN	A	172.217.213.139
+google.com.		560	IN	A	172.217.213.101
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:00 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 40 status=0 epoch=1796349060.725810947
+# BEGIN 41 domain=google.com epoch=1796349061.734231145
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 7524
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		559	IN	A	172.217.213.101
+google.com.		559	IN	A	172.217.213.113
+google.com.		559	IN	A	172.217.213.138
+google.com.		559	IN	A	172.217.213.100
+google.com.		559	IN	A	172.217.213.102
+google.com.		559	IN	A	172.217.213.139
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:01 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 41 status=0 epoch=1796349061.767834460
+# BEGIN 42 domain=google.com epoch=1796349062.775746702
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 21714
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		558	IN	A	172.217.213.139
+google.com.		558	IN	A	172.217.213.101
+google.com.		558	IN	A	172.217.213.113
+google.com.		558	IN	A	172.217.213.138
+google.com.		558	IN	A	172.217.213.100
+google.com.		558	IN	A	172.217.213.102
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:02 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 42 status=0 epoch=1796349062.809152864
+# BEGIN 43 domain=google.com epoch=1796349063.817073503
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 17919
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		557	IN	A	172.217.213.102
+google.com.		557	IN	A	172.217.213.139
+google.com.		557	IN	A	172.217.213.101
+google.com.		557	IN	A	172.217.213.113
+google.com.		557	IN	A	172.217.213.138
+google.com.		557	IN	A	172.217.213.100
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:03 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 43 status=0 epoch=1796349063.851479983
+# BEGIN 44 domain=google.com epoch=1796349064.861059167
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 27870
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		556	IN	A	172.217.213.100
+google.com.		556	IN	A	172.217.213.102
+google.com.		556	IN	A	172.217.213.139
+google.com.		556	IN	A	172.217.213.101
+google.com.		556	IN	A	172.217.213.113
+google.com.		556	IN	A	172.217.213.138
+
+;; Query time: 14 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:04 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 44 status=0 epoch=1796349064.903376246
+# BEGIN 45 domain=google.com epoch=1796349065.910985468
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 54526
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		554	IN	A	172.217.213.138
+google.com.		554	IN	A	172.217.213.100
+google.com.		554	IN	A	172.217.213.102
+google.com.		554	IN	A	172.217.213.139
+google.com.		554	IN	A	172.217.213.101
+google.com.		554	IN	A	172.217.213.113
+
+;; Query time: 10 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:05 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 45 status=0 epoch=1796349065.947821622
+# BEGIN 46 domain=google.com epoch=1796349066.957309180
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 58711
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		553	IN	A	172.217.213.113
+google.com.		553	IN	A	172.217.213.138
+google.com.		553	IN	A	172.217.213.100
+google.com.		553	IN	A	172.217.213.102
+google.com.		553	IN	A	172.217.213.139
+google.com.		553	IN	A	172.217.213.101
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:06 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 46 status=0 epoch=1796349066.991886430
+# BEGIN 47 domain=google.com epoch=1796349068.000495099
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 23900
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		552	IN	A	172.217.213.101
+google.com.		552	IN	A	172.217.213.113
+google.com.		552	IN	A	172.217.213.138
+google.com.		552	IN	A	172.217.213.100
+google.com.		552	IN	A	172.217.213.102
+google.com.		552	IN	A	172.217.213.139
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:08 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 47 status=0 epoch=1796349068.034500335
+# BEGIN 48 domain=google.com epoch=1796349069.042344470
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 2936
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		551	IN	A	172.217.213.139
+google.com.		551	IN	A	172.217.213.101
+google.com.		551	IN	A	172.217.213.113
+google.com.		551	IN	A	172.217.213.138
+google.com.		551	IN	A	172.217.213.100
+google.com.		551	IN	A	172.217.213.102
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:09 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 48 status=0 epoch=1796349069.075600942
+# BEGIN 49 domain=google.com epoch=1796349070.084165832
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 15183
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		550	IN	A	172.217.213.102
+google.com.		550	IN	A	172.217.213.139
+google.com.		550	IN	A	172.217.213.101
+google.com.		550	IN	A	172.217.213.113
+google.com.		550	IN	A	172.217.213.138
+google.com.		550	IN	A	172.217.213.100
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:10 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 49 status=0 epoch=1796349070.118296706
+# BEGIN 50 domain=google.com epoch=1796349071.126030185
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 43220
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		549	IN	A	172.217.213.100
+google.com.		549	IN	A	172.217.213.102
+google.com.		549	IN	A	172.217.213.139
+google.com.		549	IN	A	172.217.213.101
+google.com.		549	IN	A	172.217.213.113
+google.com.		549	IN	A	172.217.213.138
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:11 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 50 status=0 epoch=1796349071.158897886
+# BEGIN 51 domain=google.com epoch=1796349072.167065214
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 62375
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		548	IN	A	172.217.213.138
+google.com.		548	IN	A	172.217.213.100
+google.com.		548	IN	A	172.217.213.102
+google.com.		548	IN	A	172.217.213.139
+google.com.		548	IN	A	172.217.213.101
+google.com.		548	IN	A	172.217.213.113
+
+;; Query time: 7 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:12 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 51 status=0 epoch=1796349072.201154493
+# BEGIN 52 domain=google.com epoch=1796349073.210375973
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 11201
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		547	IN	A	172.217.213.113
+google.com.		547	IN	A	172.217.213.138
+google.com.		547	IN	A	172.217.213.100
+google.com.		547	IN	A	172.217.213.102
+google.com.		547	IN	A	172.217.213.139
+google.com.		547	IN	A	172.217.213.101
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:13 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 52 status=0 epoch=1796349073.244391078
+# BEGIN 53 domain=google.com epoch=1796349074.252537252
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 53898
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		546	IN	A	172.217.213.101
+google.com.		546	IN	A	172.217.213.113
+google.com.		546	IN	A	172.217.213.138
+google.com.		546	IN	A	172.217.213.100
+google.com.		546	IN	A	172.217.213.102
+google.com.		546	IN	A	172.217.213.139
+
+;; Query time: 9 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:14 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 53 status=0 epoch=1796349074.291161956
+# BEGIN 54 domain=google.com epoch=1796349075.299401010
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 43508
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		545	IN	A	172.217.213.139
+google.com.		545	IN	A	172.217.213.101
+google.com.		545	IN	A	172.217.213.113
+google.com.		545	IN	A	172.217.213.138
+google.com.		545	IN	A	172.217.213.100
+google.com.		545	IN	A	172.217.213.102
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:15 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 54 status=0 epoch=1796349075.333701537
+# BEGIN 55 domain=google.com epoch=1796349076.342606814
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 62617
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		544	IN	A	172.217.213.102
+google.com.		544	IN	A	172.217.213.139
+google.com.		544	IN	A	172.217.213.101
+google.com.		544	IN	A	172.217.213.113
+google.com.		544	IN	A	172.217.213.138
+google.com.		544	IN	A	172.217.213.100
+
+;; Query time: 7 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:16 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 55 status=0 epoch=1796349076.377755466
+# BEGIN 56 domain=google.com epoch=1796349077.386148317
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 63917
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		543	IN	A	172.217.213.100
+google.com.		543	IN	A	172.217.213.102
+google.com.		543	IN	A	172.217.213.139
+google.com.		543	IN	A	172.217.213.101
+google.com.		543	IN	A	172.217.213.113
+google.com.		543	IN	A	172.217.213.138
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:17 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 56 status=0 epoch=1796349077.419505153
+# BEGIN 57 domain=google.com epoch=1796349078.427452388
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 39738
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		542	IN	A	172.217.213.138
+google.com.		542	IN	A	172.217.213.100
+google.com.		542	IN	A	172.217.213.102
+google.com.		542	IN	A	172.217.213.139
+google.com.		542	IN	A	172.217.213.101
+google.com.		542	IN	A	172.217.213.113
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:18 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 57 status=0 epoch=1796349078.460905042
+# BEGIN 58 domain=google.com epoch=1796349079.469770600
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 58190
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		541	IN	A	172.217.213.113
+google.com.		541	IN	A	172.217.213.138
+google.com.		541	IN	A	172.217.213.100
+google.com.		541	IN	A	172.217.213.102
+google.com.		541	IN	A	172.217.213.139
+google.com.		541	IN	A	172.217.213.101
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:19 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 58 status=0 epoch=1796349079.503184115
+# BEGIN 59 domain=google.com epoch=1796349080.509955315
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 4866
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		540	IN	A	172.217.213.101
+google.com.		540	IN	A	172.217.213.113
+google.com.		540	IN	A	172.217.213.138
+google.com.		540	IN	A	172.217.213.100
+google.com.		540	IN	A	172.217.213.102
+google.com.		540	IN	A	172.217.213.139
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:20 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 59 status=0 epoch=1796349080.542492563
+# BEGIN 60 domain=google.com epoch=1796349081.550095866
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 26279
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		539	IN	A	172.217.213.139
+google.com.		539	IN	A	172.217.213.101
+google.com.		539	IN	A	172.217.213.113
+google.com.		539	IN	A	172.217.213.138
+google.com.		539	IN	A	172.217.213.100
+google.com.		539	IN	A	172.217.213.102
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:21 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 60 status=0 epoch=1796349081.583474037
+# BEGIN 61 domain=google.com epoch=1796349082.592438008
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 18056
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		538	IN	A	172.217.213.102
+google.com.		538	IN	A	172.217.213.139
+google.com.		538	IN	A	172.217.213.101
+google.com.		538	IN	A	172.217.213.113
+google.com.		538	IN	A	172.217.213.138
+google.com.		538	IN	A	172.217.213.100
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:22 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 61 status=0 epoch=1796349082.625808161
+# BEGIN 62 domain=google.com epoch=1796349083.634124610
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 28579
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		537	IN	A	172.217.213.100
+google.com.		537	IN	A	172.217.213.102
+google.com.		537	IN	A	172.217.213.139
+google.com.		537	IN	A	172.217.213.101
+google.com.		537	IN	A	172.217.213.113
+google.com.		537	IN	A	172.217.213.138
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:23 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 62 status=0 epoch=1796349083.667969666
+# BEGIN 63 domain=google.com epoch=1796349084.676960411
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 39912
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		536	IN	A	172.217.213.138
+google.com.		536	IN	A	172.217.213.100
+google.com.		536	IN	A	172.217.213.102
+google.com.		536	IN	A	172.217.213.139
+google.com.		536	IN	A	172.217.213.101
+google.com.		536	IN	A	172.217.213.113
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:24 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 63 status=0 epoch=1796349084.710189527
+# BEGIN 64 domain=google.com epoch=1796349085.718505755
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 59737
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		535	IN	A	172.217.213.113
+google.com.		535	IN	A	172.217.213.138
+google.com.		535	IN	A	172.217.213.100
+google.com.		535	IN	A	172.217.213.102
+google.com.		535	IN	A	172.217.213.139
+google.com.		535	IN	A	172.217.213.101
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:25 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 64 status=0 epoch=1796349085.752354789
+# BEGIN 65 domain=google.com epoch=1796349086.760405533
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 9231
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		534	IN	A	172.217.213.101
+google.com.		534	IN	A	172.217.213.113
+google.com.		534	IN	A	172.217.213.138
+google.com.		534	IN	A	172.217.213.100
+google.com.		534	IN	A	172.217.213.102
+google.com.		534	IN	A	172.217.213.139
+
+;; Query time: 7 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:26 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 65 status=0 epoch=1796349086.785208297
+# BEGIN 66 domain=google.com epoch=1796349087.792643398
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 17686
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		533	IN	A	172.217.213.139
+google.com.		533	IN	A	172.217.213.101
+google.com.		533	IN	A	172.217.213.113
+google.com.		533	IN	A	172.217.213.138
+google.com.		533	IN	A	172.217.213.100
+google.com.		533	IN	A	172.217.213.102
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:27 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 66 status=0 epoch=1796349087.826186091
+# BEGIN 67 domain=google.com epoch=1796349088.833044255
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 48492
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		532	IN	A	172.217.213.102
+google.com.		532	IN	A	172.217.213.139
+google.com.		532	IN	A	172.217.213.101
+google.com.		532	IN	A	172.217.213.113
+google.com.		532	IN	A	172.217.213.138
+google.com.		532	IN	A	172.217.213.100
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:28 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 67 status=0 epoch=1796349088.866042588
+# BEGIN 68 domain=google.com epoch=1796349089.873071847
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 19900
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		531	IN	A	172.217.213.100
+google.com.		531	IN	A	172.217.213.102
+google.com.		531	IN	A	172.217.213.139
+google.com.		531	IN	A	172.217.213.101
+google.com.		531	IN	A	172.217.213.113
+google.com.		531	IN	A	172.217.213.138
+
+;; Query time: 36 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:29 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 68 status=0 epoch=1796349089.938632198
+# BEGIN 69 domain=google.com epoch=1796349090.946233736
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 28158
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		530	IN	A	172.217.213.138
+google.com.		530	IN	A	172.217.213.100
+google.com.		530	IN	A	172.217.213.102
+google.com.		530	IN	A	172.217.213.139
+google.com.		530	IN	A	172.217.213.101
+google.com.		530	IN	A	172.217.213.113
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:30 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 69 status=0 epoch=1796349090.980036467
+# BEGIN 70 domain=google.com epoch=1796349091.988763532
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 45199
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		528	IN	A	172.217.213.113
+google.com.		528	IN	A	172.217.213.138
+google.com.		528	IN	A	172.217.213.100
+google.com.		528	IN	A	172.217.213.102
+google.com.		528	IN	A	172.217.213.139
+google.com.		528	IN	A	172.217.213.101
+
+;; Query time: 7 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:32 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 70 status=0 epoch=1796349092.023330182
+# BEGIN 71 domain=google.com epoch=1796349093.032271956
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 40461
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		527	IN	A	172.217.213.101
+google.com.		527	IN	A	172.217.213.113
+google.com.		527	IN	A	172.217.213.138
+google.com.		527	IN	A	172.217.213.100
+google.com.		527	IN	A	172.217.213.102
+google.com.		527	IN	A	172.217.213.139
+
+;; Query time: 7 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:33 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 71 status=0 epoch=1796349093.067218474
+# BEGIN 72 domain=google.com epoch=1796349094.075895161
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 14247
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		526	IN	A	172.217.213.139
+google.com.		526	IN	A	172.217.213.101
+google.com.		526	IN	A	172.217.213.113
+google.com.		526	IN	A	172.217.213.138
+google.com.		526	IN	A	172.217.213.100
+google.com.		526	IN	A	172.217.213.102
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:34 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 72 status=0 epoch=1796349094.109557737
+# BEGIN 73 domain=google.com epoch=1796349095.117643897
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 38028
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		525	IN	A	172.217.213.102
+google.com.		525	IN	A	172.217.213.139
+google.com.		525	IN	A	172.217.213.101
+google.com.		525	IN	A	172.217.213.113
+google.com.		525	IN	A	172.217.213.138
+google.com.		525	IN	A	172.217.213.100
+
+;; Query time: 31 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:35 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 73 status=0 epoch=1796349095.180337259
+# BEGIN 74 domain=google.com epoch=1796349096.195559788
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 10320
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		524	IN	A	172.217.213.100
+google.com.		524	IN	A	172.217.213.102
+google.com.		524	IN	A	172.217.213.139
+google.com.		524	IN	A	172.217.213.101
+google.com.		524	IN	A	172.217.213.113
+google.com.		524	IN	A	172.217.213.138
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:36 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 74 status=0 epoch=1796349096.229046570
+# BEGIN 75 domain=google.com epoch=1796349097.236910712
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 2350
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		523	IN	A	172.217.213.138
+google.com.		523	IN	A	172.217.213.100
+google.com.		523	IN	A	172.217.213.102
+google.com.		523	IN	A	172.217.213.139
+google.com.		523	IN	A	172.217.213.101
+google.com.		523	IN	A	172.217.213.113
+
+;; Query time: 7 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:37 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 75 status=0 epoch=1796349097.270477558
+# BEGIN 76 domain=google.com epoch=1796349098.278136874
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 60657
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		522	IN	A	172.217.213.113
+google.com.		522	IN	A	172.217.213.138
+google.com.		522	IN	A	172.217.213.100
+google.com.		522	IN	A	172.217.213.102
+google.com.		522	IN	A	172.217.213.139
+google.com.		522	IN	A	172.217.213.101
+
+;; Query time: 8 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:38 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 76 status=0 epoch=1796349098.312458160
+# BEGIN 77 domain=google.com epoch=1796349099.320044529
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 105
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		521	IN	A	172.217.213.101
+google.com.		521	IN	A	172.217.213.113
+google.com.		521	IN	A	172.217.213.138
+google.com.		521	IN	A	172.217.213.100
+google.com.		521	IN	A	172.217.213.102
+google.com.		521	IN	A	172.217.213.139
+
+;; Query time: 7 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:39 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 77 status=0 epoch=1796349099.356146688
+# BEGIN 78 domain=google.com epoch=1796349100.365581020
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 62034
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		520	IN	A	172.217.213.139
+google.com.		520	IN	A	172.217.213.101
+google.com.		520	IN	A	172.217.213.113
+google.com.		520	IN	A	172.217.213.138
+google.com.		520	IN	A	172.217.213.100
+google.com.		520	IN	A	172.217.213.102
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:40 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 78 status=0 epoch=1796349100.399676810
+# BEGIN 79 domain=google.com epoch=1796349101.408023251
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 15344
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		519	IN	A	172.217.213.102
+google.com.		519	IN	A	172.217.213.139
+google.com.		519	IN	A	172.217.213.101
+google.com.		519	IN	A	172.217.213.113
+google.com.		519	IN	A	172.217.213.138
+google.com.		519	IN	A	172.217.213.100
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:41 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 79 status=0 epoch=1796349101.441429980
+# BEGIN 80 domain=google.com epoch=1796349102.448330719
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 50725
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		518	IN	A	172.217.213.100
+google.com.		518	IN	A	172.217.213.102
+google.com.		518	IN	A	172.217.213.139
+google.com.		518	IN	A	172.217.213.101
+google.com.		518	IN	A	172.217.213.113
+google.com.		518	IN	A	172.217.213.138
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:42 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 80 status=0 epoch=1796349102.482503793
+# BEGIN 81 domain=google.com epoch=1796349103.490304175
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 49710
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		517	IN	A	172.217.213.138
+google.com.		517	IN	A	172.217.213.100
+google.com.		517	IN	A	172.217.213.102
+google.com.		517	IN	A	172.217.213.139
+google.com.		517	IN	A	172.217.213.101
+google.com.		517	IN	A	172.217.213.113
+
+;; Query time: 9 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:43 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 81 status=0 epoch=1796349103.526534370
+# BEGIN 82 domain=google.com epoch=1796349104.534589896
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 35863
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		516	IN	A	172.217.213.113
+google.com.		516	IN	A	172.217.213.138
+google.com.		516	IN	A	172.217.213.100
+google.com.		516	IN	A	172.217.213.102
+google.com.		516	IN	A	172.217.213.139
+google.com.		516	IN	A	172.217.213.101
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:44 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 82 status=0 epoch=1796349104.568821928
+# BEGIN 83 domain=google.com epoch=1796349105.577363035
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 36776
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		515	IN	A	172.217.213.101
+google.com.		515	IN	A	172.217.213.113
+google.com.		515	IN	A	172.217.213.138
+google.com.		515	IN	A	172.217.213.100
+google.com.		515	IN	A	172.217.213.102
+google.com.		515	IN	A	172.217.213.139
+
+;; Query time: 10 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:45 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 83 status=0 epoch=1796349105.615818659
+# BEGIN 84 domain=google.com epoch=1796349106.626144953
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 43690
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		514	IN	A	172.217.213.139
+google.com.		514	IN	A	172.217.213.101
+google.com.		514	IN	A	172.217.213.113
+google.com.		514	IN	A	172.217.213.138
+google.com.		514	IN	A	172.217.213.100
+google.com.		514	IN	A	172.217.213.102
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:46 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 84 status=0 epoch=1796349106.658966526
+# BEGIN 85 domain=google.com epoch=1796349107.666572761
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 65223
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		513	IN	A	172.217.213.102
+google.com.		513	IN	A	172.217.213.139
+google.com.		513	IN	A	172.217.213.101
+google.com.		513	IN	A	172.217.213.113
+google.com.		513	IN	A	172.217.213.138
+google.com.		513	IN	A	172.217.213.100
+
+;; Query time: 7 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:47 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 85 status=0 epoch=1796349107.701754629
+# BEGIN 86 domain=google.com epoch=1796349108.711720336
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 7877
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		512	IN	A	172.217.213.100
+google.com.		512	IN	A	172.217.213.102
+google.com.		512	IN	A	172.217.213.139
+google.com.		512	IN	A	172.217.213.101
+google.com.		512	IN	A	172.217.213.113
+google.com.		512	IN	A	172.217.213.138
+
+;; Query time: 7 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:48 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 86 status=0 epoch=1796349108.746492938
+# BEGIN 87 domain=google.com epoch=1796349109.752927245
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 28867
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		511	IN	A	172.217.213.138
+google.com.		511	IN	A	172.217.213.100
+google.com.		511	IN	A	172.217.213.102
+google.com.		511	IN	A	172.217.213.139
+google.com.		511	IN	A	172.217.213.101
+google.com.		511	IN	A	172.217.213.113
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:49 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 87 status=0 epoch=1796349109.785783148
+# BEGIN 88 domain=google.com epoch=1796349110.793231274
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 26862
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		510	IN	A	172.217.213.113
+google.com.		510	IN	A	172.217.213.138
+google.com.		510	IN	A	172.217.213.100
+google.com.		510	IN	A	172.217.213.102
+google.com.		510	IN	A	172.217.213.139
+google.com.		510	IN	A	172.217.213.101
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:50 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 88 status=0 epoch=1796349110.826956517
+# BEGIN 89 domain=google.com epoch=1796349111.834738500
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 31428
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		509	IN	A	172.217.213.101
+google.com.		509	IN	A	172.217.213.113
+google.com.		509	IN	A	172.217.213.138
+google.com.		509	IN	A	172.217.213.100
+google.com.		509	IN	A	172.217.213.102
+google.com.		509	IN	A	172.217.213.139
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:51 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 89 status=0 epoch=1796349111.867159532
+# BEGIN 90 domain=google.com epoch=1796349112.873916172
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 37318
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		508	IN	A	172.217.213.139
+google.com.		508	IN	A	172.217.213.101
+google.com.		508	IN	A	172.217.213.113
+google.com.		508	IN	A	172.217.213.138
+google.com.		508	IN	A	172.217.213.100
+google.com.		508	IN	A	172.217.213.102
+
+;; Query time: 7 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:52 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 90 status=0 epoch=1796349112.908707888
+# BEGIN 91 domain=google.com epoch=1796349113.917681035
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 36137
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		507	IN	A	172.217.213.102
+google.com.		507	IN	A	172.217.213.139
+google.com.		507	IN	A	172.217.213.101
+google.com.		507	IN	A	172.217.213.113
+google.com.		507	IN	A	172.217.213.138
+google.com.		507	IN	A	172.217.213.100
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:53 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 91 status=0 epoch=1796349113.952531444
+# BEGIN 92 domain=google.com epoch=1796349114.959306963
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 50401
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		506	IN	A	172.217.213.100
+google.com.		506	IN	A	172.217.213.102
+google.com.		506	IN	A	172.217.213.139
+google.com.		506	IN	A	172.217.213.101
+google.com.		506	IN	A	172.217.213.113
+google.com.		506	IN	A	172.217.213.138
+
+;; Query time: 9 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:54 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 92 status=0 epoch=1796349114.984782030
+# BEGIN 93 domain=google.com epoch=1796349115.993479174
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 42572
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		505	IN	A	172.217.213.138
+google.com.		505	IN	A	172.217.213.100
+google.com.		505	IN	A	172.217.213.102
+google.com.		505	IN	A	172.217.213.139
+google.com.		505	IN	A	172.217.213.101
+google.com.		505	IN	A	172.217.213.113
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:56 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 93 status=0 epoch=1796349116.026696106
+# BEGIN 94 domain=google.com epoch=1796349117.035681646
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 63690
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		503	IN	A	172.217.213.113
+google.com.		503	IN	A	172.217.213.138
+google.com.		503	IN	A	172.217.213.100
+google.com.		503	IN	A	172.217.213.102
+google.com.		503	IN	A	172.217.213.139
+google.com.		503	IN	A	172.217.213.101
+
+;; Query time: 7 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:57 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 94 status=0 epoch=1796349117.069893498
+# BEGIN 95 domain=google.com epoch=1796349118.077757145
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 56627
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		502	IN	A	172.217.213.101
+google.com.		502	IN	A	172.217.213.113
+google.com.		502	IN	A	172.217.213.138
+google.com.		502	IN	A	172.217.213.100
+google.com.		502	IN	A	172.217.213.102
+google.com.		502	IN	A	172.217.213.139
+
+;; Query time: 8 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:58 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 95 status=0 epoch=1796349118.113330224
+# BEGIN 96 domain=google.com epoch=1796349119.122343245
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 16314
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		501	IN	A	172.217.213.139
+google.com.		501	IN	A	172.217.213.101
+google.com.		501	IN	A	172.217.213.113
+google.com.		501	IN	A	172.217.213.138
+google.com.		501	IN	A	172.217.213.100
+google.com.		501	IN	A	172.217.213.102
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:51:59 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 96 status=0 epoch=1796349119.155845133
+# BEGIN 97 domain=google.com epoch=1796349120.162640100
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 56841
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		500	IN	A	172.217.213.102
+google.com.		500	IN	A	172.217.213.139
+google.com.		500	IN	A	172.217.213.101
+google.com.		500	IN	A	172.217.213.113
+google.com.		500	IN	A	172.217.213.138
+google.com.		500	IN	A	172.217.213.100
+
+;; Query time: 5 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:52:00 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 97 status=0 epoch=1796349120.195971329
+# BEGIN 98 domain=google.com epoch=1796349121.203463322
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 25634
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		499	IN	A	172.217.213.100
+google.com.		499	IN	A	172.217.213.102
+google.com.		499	IN	A	172.217.213.139
+google.com.		499	IN	A	172.217.213.101
+google.com.		499	IN	A	172.217.213.113
+google.com.		499	IN	A	172.217.213.138
+
+;; Query time: 8 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:52:01 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 98 status=0 epoch=1796349121.239521303
+# BEGIN 99 domain=google.com epoch=1796349122.248183908
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 50888
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		498	IN	A	172.217.213.138
+google.com.		498	IN	A	172.217.213.100
+google.com.		498	IN	A	172.217.213.102
+google.com.		498	IN	A	172.217.213.139
+google.com.		498	IN	A	172.217.213.101
+google.com.		498	IN	A	172.217.213.113
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:52:02 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 99 status=0 epoch=1796349122.282459529
+# BEGIN 100 domain=google.com epoch=1796349123.290293727
+
+; <<>> DiG 9.18.39-0ubuntu0.22.04.2-Ubuntu <<>> -b 192.168.50.12 @192.168.50.1 google.com A +tries=1 +time=3
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 40029
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;google.com.			IN	A
+
+;; ANSWER SECTION:
+google.com.		497	IN	A	172.217.213.113
+google.com.		497	IN	A	172.217.213.138
+google.com.		497	IN	A	172.217.213.100
+google.com.		497	IN	A	172.217.213.102
+google.com.		497	IN	A	172.217.213.139
+google.com.		497	IN	A	172.217.213.101
+
+;; Query time: 6 msec
+;; SERVER: 192.168.50.1#53(192.168.50.1) (UDP)
+;; WHEN: Fri Dec 04 10:52:03 KST 2026
+;; MSG SIZE  rcvd: 135
+# END 100 status=0 epoch=1796349123.324552662
+# measurement_end=1796349124.332871080
+# COMPLETE
