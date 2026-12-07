@@ -15,6 +15,8 @@ Mean and sample variance (n-1) are taken over the repetitions r1..rN.
 If a session was repeated, the latest folder of that (item, condition, rep) is used.
 """
 import argparse
+import bisect
+from datetime import datetime
 import os
 import re
 import statistics
@@ -179,12 +181,30 @@ def parse_icmp_replies(path):
     return by_id_seq, by_seq
 
 
+def station_rates_at_time(path, mac):
+    """Positive PHY rates with AP-local seconds of day, on the tcpdump clock."""
+    result=[]; stamp=None; station=None
+    with open(path, encoding="utf-8", errors="replace") as f:
+        for line in f:
+            if line.startswith("=== TIMESTAMP "):
+                date=datetime.fromisoformat(line.strip().removeprefix("=== TIMESTAMP ").removesuffix(" ==="))
+                stamp=date.hour*3600+date.minute*60+date.second+date.microsecond/1e6
+                station=None
+            elif line.startswith("Station "):
+                station=line.split()[1].lower()
+            elif stamp is not None and station==mac and line.strip().startswith("tx bitrate:"):
+                rate=float(line.split(":",1)[1].split()[0])
+                if rate>0: result.append((stamp,rate))
+    # A capture can cross midnight. Copies on either side keep nearest-time matching local.
+    return sorted((t+day,r) for t,r in result for day in (-86400,0,86400))
+
+
 def analyze_n1_session(folder):
     wan_id_seq, wan_seq = parse_icmp_replies(os.path.join(folder, "tcpdump_wan.log"))
     wlan_id_seq, wlan_seq = parse_icmp_replies(os.path.join(folder, "tcpdump_wlan.log"))
 
     delays_us = []
-    lengths = []
+    packets = []
     # Prefer (id, seq) matching; fallback to seq if NAT rewrote id
     common_keys = set(wan_id_seq.keys()) & set(wlan_id_seq.keys())
     if common_keys:
@@ -196,7 +216,7 @@ def analyze_n1_session(folder):
                 dt += 86400
             if dt >= 0:
                 delays_us.append(dt * 1e6)
-                lengths.append(pkt_len)
+                packets.append((t_wlan,pkt_len))
     else:
         for seq in sorted(set(wan_seq.keys()) & set(wlan_seq.keys())):
             t_wan, pkt_len = wan_seq[seq]
@@ -206,13 +226,26 @@ def analyze_n1_session(folder):
                 dt += 86400
             if dt >= 0:
                 delays_us.append(dt * 1e6)
-                lengths.append(pkt_len)
+                packets.append((t_wlan,pkt_len))
 
     delays_us.sort()
-    samples = read_station_dump(os.path.join(folder, "station_dump.txt"))
-    rate_mbps = mean_bitrate(samples, MAC_A)
-    mean_len = statistics.mean(lengths) if lengths else 60.0
-    tx_delay_us = (mean_len * 8.0 / (rate_mbps * 1e6)) * 1e6 if rate_mbps else None
+    # PDF N-1: packet length / bitrate at that time, not length / a session mean.
+    # The logger samples about once a second; use the nearest sample within 2 s.
+    # Missing rate samples stay missing and do not change the measured forwarding delays.
+    samples=station_rates_at_time(os.path.join(folder,"station_dump.txt"),MAC_A)
+    times=[t for t,_ in samples]; rates=[]; transmissions=[]
+    for stamp,length in packets:
+        i=bisect.bisect_left(times,stamp)
+        choices=[j for j in (i-1,i) if 0<=j<len(samples)]
+        if not choices: continue
+        j=min(choices,key=lambda j:abs(times[j]-stamp))
+        if abs(times[j]-stamp)<=2:
+            rates.append(samples[j][1])
+            transmissions.append(length*8.0/samples[j][1]) # bits / Mbit/s = microseconds
+    if not transmissions:
+        raise ValueError(f"{folder}: no bitrate samples near matched ICMP replies")
+    rate_mbps=statistics.mean(rates)
+    tx_delay_us=statistics.mean(transmissions)
 
     return {
         "n_matched": len(delays_us),
@@ -220,6 +253,7 @@ def analyze_n1_session(folder):
         "p99_us": percentile(delays_us, 99) if delays_us else None,
         "rate_mbps": rate_mbps,
         "tx_delay_us": tx_delay_us,
+        "n_tx_matched": len(transmissions),
     }
 
 
@@ -235,6 +269,10 @@ def analyze_n1(sessions):
         print(f"  idle r{rep}: matched={r['n_matched']}, median={r['median_us']:.2f} us, p99={r['p99_us']:.2f} us, bitrate={r['rate_mbps']:.1f} Mbps, tx_delay={r['tx_delay_us']:.2f} us")
     for rep, r in dl_res.items():
         print(f"  dl   r{rep}: matched={r['n_matched']}, median={r['median_us']/1000:.4f} ms ({r['median_us']:.2f} us), p99={r['p99_us']/1000:.4f} ms ({r['p99_us']:.2f} us), bitrate={r['rate_mbps']:.1f} Mbps, tx_delay={r['tx_delay_us']:.2f} us")
+    for mode,results in (("idle",idle_res),("download",dl_res)):
+        for rep,r in results.items():
+            if r['n_tx_matched']!=r['n_matched']:
+                print(f"  Note: {mode} r{rep} has bitrate samples for {r['n_tx_matched']}/{r['n_matched']} matched replies")
 
     idle_meds_us = [r["median_us"] for r in idle_res.values()]
     dl_meds_ms = [r["median_us"] / 1000.0 for r in dl_res.values()]
@@ -433,7 +471,8 @@ def analyze_t1(sessions):
                 rep_backlogs.append(bl)
                 extra = f", iperf={mbps:.2f} Mbps, backlog={bl:.1f} B" if mode == "download" else ""
                 print(f"  {cond} r{rep}: n={len(rtts)}, mean_rtt={mean_rtt:.2f} ms{extra}")
-            data[(qdisc, mode)] = {"rtts": rep_rtts, "mbps": rep_mbps, "backlogs": rep_backlogs}
+            data[(qdisc, mode)] = {"rtts": rep_rtts, "mbps": rep_mbps, "backlogs": rep_backlogs,
+                                   "reps": [rep for rep,_ in reps]}
 
     idle_pfifo = data[("pfifo_fast", "idle")]["rtts"]
     dl_pfifo = data[("pfifo_fast", "download")]["rtts"]
@@ -444,6 +483,8 @@ def analyze_t1(sessions):
     # Send-buffer size (pfifo_fast) per rep: (rtt_dl - rtt_idle)/1000 * (mbps * 1e6 / 8) / 1024 KB
     buf_kb_reps = []
     qdisc_share_reps = []
+    driver_kb_reps = []
+    delay_ms_reps = []
     mean_idle = statistics.mean(idle_pfifo) if idle_pfifo else 0.0
     for i in range(len(dl_pfifo)):
         r_idle = idle_pfifo[i] if i < len(idle_pfifo) else mean_idle
@@ -454,12 +495,38 @@ def analyze_t1(sessions):
             buf_bytes = ((r_dl - r_idle) / 1000.0) * (bw * 1e6 / 8.0)
             buf_kb_reps.append(buf_bytes / 1024.0)
             qdisc_share_reps.append((100.0 * bl / buf_bytes) if buf_bytes > 0 else 0.0)
+            delay_ms_reps.append(r_dl-r_idle)
+            driver_kb_reps.append((buf_bytes-bl)/1024.0)
+
+    # PDF T-1 repeats the same buffer / qdisc / driver estimate with fq_codel.
+    # Pair idle and download by repetition, as for the baseline. Preserve signed
+    # estimates: a negative residual means the delay/backlog model needs explaining.
+    idle_fq=data[("fq_codel","idle")]
+    download_fq=data[("fq_codel","download")]
+    idle_by_rep=dict(zip(idle_fq["reps"],idle_fq["rtts"]))
+    fq_delay_ms=[]; fq_buf_kb=[]; fq_qdisc_share=[]; fq_driver_kb=[]
+    for rep,r_dl,bw,bl in zip(download_fq["reps"],dl_fq,download_fq["mbps"],download_fq["backlogs"]):
+        r_idle=idle_by_rep.get(rep)
+        if r_idle is None or r_dl is None or bw is None:
+            raise ValueError(f"T-1 fq_codel r{rep}: need matching idle/download RTT and throughput")
+        delay=r_dl-r_idle
+        buf_bytes=delay/1000.0*(bw*1e6/8.0)
+        fq_delay_ms.append(delay); fq_buf_kb.append(buf_bytes/1024.0)
+        fq_qdisc_share.append(100.0*bl/buf_bytes if buf_bytes>0 else None)
+        fq_driver_kb.append((buf_bytes-bl)/1024.0)
 
     print(f"  -> Idle RTT (pfifo_fast, ms):               {fmt_mv(idle_pfifo, 2)}")
     print(f"  -> RTT during download (pfifo_fast, ms):    {fmt_mv(dl_pfifo, 2)}")
     print(f"  -> Send-buffer size (pfifo_fast, KB):       {fmt_mv(buf_kb_reps, 2)}")
     print(f"  -> qdisc share of total buffer (%):         {fmt_mv(qdisc_share_reps, 2)}")
+    print(f"  -> Buffer delay (pfifo_fast, ms):          {fmt_mv(delay_ms_reps, 2)}")
+    print(f"  -> Driver/firmware queues (pfifo_fast, KB): {fmt_mv(driver_kb_reps, 2)}")
+    print(f"  -> Idle RTT (fq_codel, ms):                {fmt_mv(idle_fq['rtts'], 2)}")
     print(f"  -> RTT during download (fq_codel, ms):      {fmt_mv(dl_fq, 2)}")
+    print(f"  -> Buffer delay (fq_codel, ms):            {fmt_mv(fq_delay_ms, 2)}")
+    print(f"  -> Send-buffer size (fq_codel, KB):        {fmt_mv(fq_buf_kb, 2)}")
+    print(f"  -> qdisc share (fq_codel, %):              {fmt_mv(fq_qdisc_share, 2)}")
+    print(f"  -> Driver/firmware queues (fq_codel, KB):   {fmt_mv(fq_driver_kb, 2)}")
 
     return {
         "idle_rtt": idle_pfifo,
@@ -467,6 +534,10 @@ def analyze_t1(sessions):
         "buf_kb": buf_kb_reps,
         "qdisc_share": qdisc_share_reps,
         "dl_rtt_fq": dl_fq,
+        "driver_kb": driver_kb_reps,
+        "fq_buf_kb": fq_buf_kb,
+        "fq_qdisc_share": fq_qdisc_share,
+        "fq_driver_kb": fq_driver_kb,
     }
 
 
@@ -534,7 +605,11 @@ def print_summary_table(n1, n2, t1, t3):
         ("T-1", "RTT during download (pfifo_fast)", "ms", t1["dl_rtt_pfifo"], 2),
         ("T-1", "Send-buffer size (pfifo_fast)", "KB", t1["buf_kb"], 2),
         ("T-1", "qdisc share of total buffer (pfifo_fast)", "%", t1["qdisc_share"], 2),
+        ("T-1", "Driver/firmware queues (pfifo_fast)", "KB", t1["driver_kb"], 2),
         ("T-1", "RTT during download (fq_codel)", "ms", t1["dl_rtt_fq"], 2),
+        ("T-1", "Send-buffer size (fq_codel)", "KB", t1["fq_buf_kb"], 2),
+        ("T-1", "qdisc share of total buffer (fq_codel)", "%", t1["fq_qdisc_share"], 2),
+        ("T-1", "Driver/firmware queues (fq_codel)", "KB", t1["fq_driver_kb"], 2),
         ("T-3", "Jain's index, controller off", "-", t3["ctrl_off"]["jain"], 4),
         ("T-3", "Jain's index, controller on", "-", t3["ctrl_on"]["jain"], 4),
         ("T-3", "Airtime share difference |A-B|, controller on", "%p", t3["ctrl_on"]["diff_pp"], 2),
@@ -561,13 +636,12 @@ def main():
     ap.add_argument("--t3", metavar="DIR", help="Analyze a single T-3 session folder")
     ap.add_argument("--x1", metavar="DIR", help="Analyze one X-1 session, or a logs directory containing the full comparison")
     ap.add_argument("--x2", metavar="DIR", help="Analyze the full X-2 30-minute session")
-    ap.add_argument("--baselines", metavar="CSV", help="X-2 position,folder baseline mapping")
+    ap.add_argument("--baselines", metavar="CSV", help="X-2 position,folder mapping (default: matching baseline folders beside the long run)")
     ap.add_argument("--output", metavar="DIR", help="Directory for cross-layer CSV/JSON/plots")
     ap.add_argument("--plot", action="store_true", help="Also plot X-1/X-2 results (requires matplotlib)")
     args = ap.parse_args()
 
-    # The existing N-1/N-2/T-1/T-3 path below is unchanged. Cross-layer analysis
-    # lives separately so its raw-data validation does not alter earlier results.
+    # Cross-layer analysis lives separately from the N-1/N-2/T-1/T-3 calculations.
     if sum(bool(v) for v in (args.t3, args.x1, args.x2)) > 1:
         ap.error("choose only one of --t3, --x1, or --x2")
     if args.x1 or args.x2:
@@ -577,8 +651,6 @@ def main():
             if args.x1:
                 crosslayer.analyze_x1(args.x1, out, args.plot)
             else:
-                if not args.baselines:
-                    ap.error("--x2 requires --baselines CSV")
                 crosslayer.analyze_x2(args.x2, args.baselines, out, args.plot)
         except (ValueError, KeyError, OSError) as exc:
             ap.error(str(exc))

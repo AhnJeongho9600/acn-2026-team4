@@ -20,12 +20,12 @@ import statistics as st
 # Outputs: sample/summary CSVs, DNS CDF/TTL comparison CSVs and optional CDF plots.
 
 def stats(values):
-    """For ms samples, return count, mean, sample variance (ms^2) and interpolated p95."""
+    """For ms samples, return count, mean, median, sample variance (ms^2) and p95."""
     values = sorted(values)
     # Linear interpolation between adjacent sorted samples at zero-based index (n-1)*0.95.
     k = (len(values)-1)*.95
     lo = int(k)
-    return dict(n=len(values), mean=st.mean(values),
+    return dict(n=len(values), mean=st.mean(values), median=st.median(values),
                 variance=st.variance(values) if len(values)>1 else None,
                 p95=values[lo]+(k-lo)*(values[min(lo+1,len(values)-1)]-values[lo]))
 
@@ -217,17 +217,19 @@ def analyze_all(logs,output,plot=False):
         if item=='A-1':
             _,s,rows=analyze_a1(folder,dest)
             groups.setdefault((item,condition,'DNS mean'),[]).append(s['mean'])
+            # 4_results.xlsx asks for DNS median; retain the mean as an extra summary.
+            groups.setdefault((item,condition,'DNS median'),[]).append(s['median'])
             cdfs.setdefault(condition,[]).extend(r['query_ms'] for r in rows)
         else:
             _,rows=analyze_a2(folder,dest)
             for r in rows:
                 groups.setdefault((item,condition,f'{r["client"]} HTTP p95'),[]).append(r['p95'])
-    required=[('A-1',c,'DNS mean') for c in ('hit','miss','disabled','ttl')]
+    required=[('A-1',c,'DNS median') for c in ('hit','miss','disabled','ttl')]
     required += [('A-2',c,f'{r} HTTP p95') for c in ('ctrl_off','ctrl_on') for r in ('A','B')]
     missing=[str(k) for k in required if len(groups.get(k,[]))<3]
     if missing:
         raise ValueError('Need three valid repetitions for: '+', '.join(missing))
-    # Repeat-level statistics use each run's DNS mean or HTTP p95 (not pooled HTTP samples).
+    # Repeat-level statistics use each run's DNS mean/median or HTTP p95, not pooled samples.
     summary=[dict(item=k[0],condition=k[1],metric=k[2],repetitions=len(v),
                   mean_ms=st.mean(v),variance_ms2=st.variance(v)) for k,v in groups.items()]
     output.mkdir(parents=True,exist_ok=True); table(output/'week3_summary.csv',summary)
