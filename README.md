@@ -76,7 +76,7 @@ sudo ./scripts/measure_n1.sh download <rep>
 ### Analysis
 
 ```bash
-(TODO)
+python3 analysis/week2.py --logs logs
 ```
 
 ## N-2 MTU Reduction
@@ -106,7 +106,7 @@ The script automatically restores MTU to its original value.
 ### Analysis
 
 ```bash
-(TODO)
+python3 analysis/week2.py --logs logs
 ```
 
 ## T-1 Buffer Sizing
@@ -138,7 +138,7 @@ Copy `ping_A.txt` (and `iperf3_A.txt` if download) into the session folder.
 ### Analysis
 
 ```bash
-(TODO)
+python3 analysis/week2.py --logs logs
 ```
 
 ## T-3 Throughput and Airtime Fairness
@@ -165,7 +165,8 @@ Copy iperf3_A.txt from Client A and iperf3_B.txt from Client B into the session 
 ### Analysis
 
 ```bash
-(TODO)
+python3 analysis/week2.py --t3 logs/<session_folder>
+python3 analysis/week2.py --logs logs # Summary after all repetitions
 ```
 
 ## A-1 DNS Response Time and TTL
@@ -205,6 +206,8 @@ On the **AP**, after copying B's log:
 python3 analysis/week3.py --a1 logs/<session_folder>
 ```
 
+Use `DNS median` from the repeated-run summary for the results sheet; times are in ms.
+
 ## A-2 HTTP Segment Completion Time
 
 A remains next to the AP; B remains at the far position. Generate files once on the AP:
@@ -240,7 +243,7 @@ python3 analysis/week3.py --logs logs --plot # Summary after all A-1/A-2 repetit
 
 ## X-1 Cross-layer Interaction
 
-Prepare HTTP files as shown under A-2. Keep the same A/B positions.
+Keep the normal AP running and the same A/B positions. The AP script prepares the HTTP files.
 `under`: fq_codel under HTB (as the HTB leaves); `above`: fq_codel above HTB (on an IFB in front of HTB).
 The placement only matters when the controller (HTB) and fq_codel are both on, so it is given only for those runs.
 
@@ -248,29 +251,25 @@ The placement only matters when the controller (HTB) and fq_codel are both on, s
 
 On the **AP**:
 ```bash
-sudo ./scripts/x1_session.sh ctrl_off pfifo_fast       <rep> 900
-sudo ./scripts/x1_session.sh ctrl_on  pfifo_fast       <rep> 900
-sudo ./scripts/x1_session.sh ctrl_off fq_codel         <rep> 900
-sudo ./scripts/x1_session.sh ctrl_on  fq_codel   under <rep> 900
-sudo ./scripts/x1_session.sh ctrl_on  fq_codel   above <rep> 900
+sudo ./scripts/measure_x1.sh ctrl_off fq_codel_off   <rep> 900
+sudo ./scripts/measure_x1.sh ctrl_on  fq_codel_off   <rep> 900
+sudo ./scripts/measure_x1.sh ctrl_off fq_codel_under <rep> 900
+sudo ./scripts/measure_x1.sh ctrl_on  fq_codel_under <rep> 900
+sudo ./scripts/measure_x1.sh ctrl_on  fq_codel_above <rep> 900
 ```
 
 The interaction (joint effect vs. sum of single effects) is computed for each placement from the first three conditions plus the `under` or `above` run.
 After START, run on **A and B simultaneously** (Ubuntu Bash / Windows Git Bash):
 ```bash
-bash scripts/iperf_fetch.sh A 70 | tee iperf3_A.txt # Client A; also saves ping_A.txt
-bash scripts/iperf_fetch.sh B 70 | tee iperf3_B.txt # Client B
+bash scripts/measure_x1_client.sh A 70 # Client A
+bash scripts/measure_x1_client.sh B 70 # Client B; also saves ping_B.txt
 ```
 
-After BOTH finish, run HTTP downloads together in the same AP session:
-```bash
-bash scripts/http_fetch.sh 100 192.168.50.1:8080 | tee http_A.txt # Client A
-bash scripts/http_fetch.sh 100 192.168.50.1:8080 | tee http_B.txt # Client B
-```
-
-Copy `iperf3_A.txt`, `iperf3_B.txt`, `ping_A.txt`, `http_A.txt` and `http_B.txt` into the AP folder.
-Both HTTP downloads must finish before the AP session ends; increase 900 if needed.
-All conditions use IFB. Do not mix these text-log sessions with earlier Python-client sessions.
+The client script runs iperf, ping (B), and HTTP together. Logs are saved in the client's home folder.
+After BOTH clients finish and both HTTP logs end with `# COMPLETE`, press Enter on the AP.
+Copy `iperf3_A.txt`, `iperf3_B.txt`, `ping_B.txt`, `http_times_A.txt` and `http_times_B.txt` into the AP folder.
+Both HTTP downloads must finish before 900 seconds; increase it if needed. Only `above` uses IFB.
+Do not combine these runs with earlier sessions that measured HTTP after iperf.
 
 ### Analysis
 
@@ -279,13 +278,12 @@ python3 -B analysis/week2.py --x1 logs/<session_folder>
 python3 -B analysis/week2.py --x1 logs --plot # Full comparison after all repetitions (prints under - above RTT)
 ```
 
+The summary includes mean/variance, joint/baseline throughput ratios and interaction effects.
+These client logs have no absolute X-1 timestamps or saved HTTP byte counts; the output records this limit.
+
 ## X-2 Long-run Measurement
 
 Choose two actual B positions, P1 and P2, and alternate every five minutes.
-On the **AP**, create `positions.txt` in visit order (initial position + five moves):
-```bash
-printf 'P1\nP2\nP1\nP2\nP1\nP2\n' > positions.txt
-```
 Keep A fixed. Use Ubuntu Bash / Windows Git Bash for the client commands.
 
 ### Baselines (60 seconds × 3 reps per position)
@@ -293,38 +291,36 @@ Keep A fixed. Use Ubuntu Bash / Windows Git Bash for the client commands.
 Measure P1 three times and P2 three times (six baseline runs total).
 Put B at the matching position. On the **AP**, then on **A and B together**:
 ```bash
-sudo ./scripts/x2_session.sh --baseline <position_id> <rep> 90 # AP
-bash scripts/iperf_fetch.sh A 75 | tee iperf3_A.txt # Client A
-bash scripts/iperf_fetch.sh B 75 | tee iperf3_B.txt # Client B
+sudo ./scripts/measure_x2.sh baseline <P1_or_P2> <rep> 90 # AP
+bash scripts/measure_x2_client.sh A 75 # Client A
+bash scripts/measure_x2_client.sh B 75 # Client B
 ```
 
-Copy both iperf logs and `ping_A.txt` into each AP folder.
-List the six baselines in `logs/baselines.csv`: header `position,folder`, then one row per run.
-Reuse these P1/P2 baselines for later visits; do not duplicate rows in the CSV.
-Use the actual position ID and folder name; paths are relative to the CSV or absolute.
+Copy both iperf logs and `ping_B.txt` from the clients' home folders into each AP folder.
+Save the BSS count in `bsss.txt`, as for the earlier measurements.
+Analysis uses a common 60-second window and reuses the P1/P2 baselines for later visits.
 
 ### Measuring (one 30-minute run)
 
 Put B at P1. On the **AP**, then on **A and B together**:
 ```bash
-sudo ./scripts/x2_session.sh 1860 positions.txt # AP
-bash scripts/iperf_fetch.sh A 1830 | tee iperf3_A.txt # Client A
-bash scripts/iperf_fetch.sh B 1830 | tee iperf3_B.txt # Client B
+sudo ./scripts/measure_x2.sh longrun P1,P2,P1,P2,P1,P2 1860 # AP
+bash scripts/measure_x2_client.sh A 1830 # Client A
+bash scripts/measure_x2_client.sh B 1830 # Client B
 ```
 
 Start both clients within ten seconds for baselines, twenty seconds for the long run.
-At each five-minute reminder, move B. After arrival, record the ACTUAL time in another **AP terminal**:
-```bash
-echo "$(date +%s.%N) P2" >> logs/<session_folder>/moves.txt
-```
-
-Record P2, P1, P2, P1, P2 at successive moves; the initial P1 entry is created automatically.
-After normal completion, copy both iperf logs and `ping_A.txt` into the AP folder.
+At each five-minute reminder, move B and press Enter in the **AP measurement terminal after arrival**.
+The script records the actual arrival time in `moves.txt`; the initial P1 entry is automatic.
+After normal completion, copy both iperf logs, `ping_B.txt` and `bsss.txt` into the AP folder.
 
 ### Analysis
 
 ```bash
-python3 analysis/week2.py --x2 logs/<session_folder> --baselines logs/baselines.csv --plot
+python3 analysis/week2.py --x2 logs/<session_folder> --plot
 ```
 
-Plots require matplotlib. Analysis checks all 1800 seconds against the corresponding position baselines.
+Analysis finds matching baseline folders from the same date. To select them explicitly, add
+`--baselines logs/baselines.csv` (header `position,folder`, one row per baseline; paths relative to that CSV).
+Plots require matplotlib. Analysis checks all 1800 seconds and groups consecutive seconds below 80% of the position baseline.
+Client launch times assume aligned clocks; startup uncertainty and missing IP counters are noted in the output.
