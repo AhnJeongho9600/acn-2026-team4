@@ -17,6 +17,31 @@ Additionnaly, can edit Client A/B MAC & IP addresses.
 
 Finally, run `sudo ./config/start_ap.sh` to launch the AP.
 
+### Demo: AP, controller and logger
+
+From the repository root, start all three with one command (900 seconds):
+```bash
+sudo bash -c './config/start_ap.sh && ./scripts/l2_session.sh on 1 900'
+```
+
+After START, connect A and B and run the client commands for the chosen experiment.
+Before changing conditions, stop the demo session with Ctrl-C. The AP remains running.
+Move the printed demo session folder into `logs/demo/` so analysis does not use it as an L-2 repetition:
+```bash
+mkdir -p logs/demo
+mv logs/<demo_session_folder> logs/demo/
+```
+
+### Clients and positions
+
+- **A:** Brendan's Asus Vivobook (Windows), next to the AP, within 1 m.
+- **B:** Samsung laptop (Ubuntu), MAC `10:63:c8:c1:5a:81`.
+- **A-1:** B queries the AP. Keep B at the same position for all DNS conditions.
+- **A-2 / X-1:** A and B download concurrently. Keep A near and B far across conditions. X-1 RTT is measured by B.
+
+For the far position, target B's PHY bitrate at most one quarter of A's; if unavailable,
+use the farthest accessible position and record the actual ratio.
+
 ### How to properly stop the AP
 
 To properly stop AP (and restore back initial network configuration), just run `sudo ./config/stop_ap.sh`. It will revert all changes made by the start_ap.sh script.
@@ -207,6 +232,7 @@ python3 analysis/week3.py --a1 logs/<session_folder>
 ```
 
 Use `DNS median` from the repeated-run summary for the results sheet; times are in ms.
+The response-time distribution is in [A-1_cdf.png](report/A-1_cdf.png).
 
 ## A-2 HTTP Segment Completion Time
 
@@ -244,10 +270,11 @@ python3 analysis/week3.py --logs logs --plot # Summary after all A-1/A-2 repetit
 ## X-1 Cross-layer Interaction
 
 Keep the normal AP running and the same A/B positions. The AP script prepares the HTTP files.
-`under`: fq_codel under HTB (as the HTB leaves); `above`: fq_codel above HTB (on an IFB in front of HTB).
-The placement only matters when the controller (HTB) and fq_codel are both on, so it is given only for those runs.
+Following the instructor's X-1 clarification, compare HTB with fq_codel leaves against
+the same HTB with its default pfifo leaves, with the controller ON in both cases.
+The script names remain `fq_codel_under` (fq_codel leaves) and `fq_codel_off` (default leaves).
 
-### Measuring (5 conditions × 3 reps = 15 runs)
+### Measuring (4 conditions × 3 reps = 12 runs)
 
 On the **AP**:
 ```bash
@@ -255,10 +282,10 @@ sudo ./scripts/measure_x1.sh ctrl_off fq_codel_off   <rep> 900
 sudo ./scripts/measure_x1.sh ctrl_on  fq_codel_off   <rep> 900
 sudo ./scripts/measure_x1.sh ctrl_off fq_codel_under <rep> 900
 sudo ./scripts/measure_x1.sh ctrl_on  fq_codel_under <rep> 900
-sudo ./scripts/measure_x1.sh ctrl_on  fq_codel_above <rep> 900
 ```
 
-The interaction (joint effect vs. sum of single effects) is computed for each placement from the first three conditions plus the `under` or `above` run.
+The interaction (joint effect vs. sum of single effects) uses these four conditions.
+With the controller OFF, `fq_codel_under` installs fq_codel at the root.
 After START, run on **A and B simultaneously** (Ubuntu Bash / Windows Git Bash):
 ```bash
 bash scripts/measure_x1_client.sh A 70 # Client A
@@ -268,17 +295,20 @@ bash scripts/measure_x1_client.sh B 70 # Client B; also saves ping_B.txt
 The client script runs iperf, ping (B), and HTTP together. Logs are saved in the client's home folder.
 After BOTH clients finish and both HTTP logs end with `# COMPLETE`, press Enter on the AP.
 Copy `iperf3_A.txt`, `iperf3_B.txt`, `ping_B.txt`, `http_times_A.txt` and `http_times_B.txt` into the AP folder.
-Both HTTP downloads must finish before 900 seconds; increase it if needed. Only `above` uses IFB.
+Both HTTP downloads must finish before 900 seconds; increase it if needed.
+Old `fq_codel_above` IFB runs are retained as additional data and excluded from the four-condition comparison.
 Do not combine these runs with earlier sessions that measured HTTP after iperf.
 
 ### Analysis
 
 ```bash
 python3 -B analysis/week2.py --x1 logs/<session_folder>
-python3 -B analysis/week2.py --x1 logs --plot # Full comparison after all repetitions (prints under - above RTT)
+python3 -B analysis/week2.py --x1 logs --plot # Four conditions; prints fq_codel leaves - pfifo leaves RTT
 ```
 
 The summary includes mean/variance, joint/baseline throughput ratios and interaction effects.
+`x1_placement.csv` reports fq_codel leaves minus pfifo leaves, paired by repetition.
+The four-condition graph is in [X-1.png](report/X-1.png).
 These client logs have no absolute X-1 timestamps or saved HTTP byte counts; the output records this limit.
 
 ## X-2 Long-run Measurement
@@ -323,4 +353,5 @@ python3 analysis/week2.py --x2 logs/<session_folder> --plot
 Analysis finds matching baseline folders from the same date. To select them explicitly, add
 `--baselines logs/baselines.csv` (header `position,folder`, one row per baseline; paths relative to that CSV).
 Plots require matplotlib. Analysis checks all 1800 seconds and groups consecutive seconds below 80% of the position baseline.
+The full time series is in [X-2.png](report/X-2.png).
 Client launch times assume aligned clocks; startup uncertainty and missing IP counters are noted in the output.
