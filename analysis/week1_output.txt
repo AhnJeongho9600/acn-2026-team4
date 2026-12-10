@@ -1,5 +1,4 @@
-C:\Users\Brendan\Projets\acn-2026-team4>python3 analysis/week1.py
-logs: C:\Users\Brendan\Projets\acn-2026-team4\logs  (27 Week-1 session folders)
+logs: logs/  (27 Week-1 session folders)
 
 == P-1  RSSI at which the bitrate halves
   r1: start bitrate 65.0 Mbit/s, halves at -57 dBm (1902 samples, weakest RSSI -61 dBm) - 2026-11-27_1050_P-1_walk_r1
@@ -7,9 +6,9 @@ logs: C:\Users\Brendan\Projets\acn-2026-team4\logs  (27 Week-1 session folders)
   r3: start bitrate 65.0 Mbit/s, halves at -58 dBm (938 samples, weakest RSSI -58 dBm) - 2026-11-27_1157_P-1_walk_r3
   -> mean -57.00, variance 1.00 (n=3) dBm
 == P-2  Association-loss distance (from logs/1_measurement_log.xlsx, Notes 'dist=<m>')
-  default: [29.88, 26.05, 25.3] m -> mean 27.08, variance 6.03 (n=3) m
-  basic12: [24.67, 24.46, 24.36] m -> mean 24.50, variance 0.03 (n=3) m
-  basic24: [24.28, 24.34, 24.21] m -> mean 24.28, variance 0.00 (n=3) m
+  default: [33.8, 26.14, 24.0] m -> mean 27.98, variance 26.55 (n=3) m
+  basic12: [21.69, 20.71, 20.19] m -> mean 20.86, variance 0.58 (n=3) m
+  basic24: [19.7, 20.04, 19.21] m -> mean 19.65, variance 0.17 (n=3) m
 == L-1  Performance anomaly
   r1: A alone 66.10 | AB: A 5.52 + B 12.40 Mbit/s -> ratio 27.1 % | airtime A 2.8 s, B 21.1 s -> B share 88.1 %
   r2: A alone 72.70 | AB: A 10.90 + B 14.20 Mbit/s -> ratio 34.5 % | airtime A 6.5 s, B 21.5 s -> B share 76.9 %
@@ -55,5 +54,3 @@ logs: C:\Users\Brendan\Projets\acn-2026-team4\logs  (27 Week-1 session folders)
   2026-11-28_0412_L-2_ctrl_on_r2: 29.4
   2026-11-28_0414_L-2_ctrl_off_r3: 37.2
   2026-11-28_0416_L-2_ctrl_on_r3: 28.8
-
-C:\Users\Brendan\Projets\acn-2026-team4>

@@ -237,14 +237,15 @@ def x1_session(folder,output):
     return result
 
 
-# Five X-1 conditions (ctrl, qdisc, placement). Placement only matters when HTB and
-# fq_codel are both present, so the first three are shared by both placements.
+# Four X-1 conditions (ctrl, qdisc, placement), following the instructor's X-1 note.
+# With HTB on, compare fq_codel leaves with the default pfifo leaves. Old IFB
+# "above" runs remain readable individually, but are not part of this comparison.
 X1_CONDITIONS=(('ctrl_off','off','none'),('ctrl_on','off','none'),
-               ('ctrl_off','fq_codel','none'),('ctrl_on','fq_codel','under'),('ctrl_on','fq_codel','above'))
+               ('ctrl_off','fq_codel','none'),('ctrl_on','fq_codel','under'))
 
 
 def analyze_x1(path,output,plot=False):
-    """Analyze one run or all 5 conditions (X1_CONDITIONS), with >=3 runs per condition."""
+    """Analyze one run or all 4 conditions (X1_CONDITIONS), with >=3 runs per condition."""
     path=Path(path); output=Path(output); output.mkdir(parents=True,exist_ok=True)
     if (path/'session.txt').exists():
         result=x1_session(path,output); print(result); return result
@@ -253,6 +254,8 @@ def analyze_x1(path,output,plot=False):
     for p in sorted(path.iterdir()):
         if p.is_dir() and '_X-1_' in p.name and (p/'session.txt').exists():
             m=x1_fields(fields(p/'session.txt'))
+            if (m['ctrl'],m['qdisc'],m['placement']) not in X1_CONDITIONS:
+                continue  # Historical IFB runs are additional measurements, not HTB leaves.
             formats.add('shell' if 'fq' in m else m.get('topology','legacy'))
             latest[(m['ctrl'],m['qdisc'],m['placement'],int(m['rep']))]=p
     if len(formats)>1: raise ValueError('Analyze X-1 formats separately: their traffic/timing methods differ')
@@ -264,7 +267,7 @@ def analyze_x1(path,output,plot=False):
         for metric in METRICS:
             s=mv([r[metric] for r in rows]); groups[(ctrl,qdisc,placement,metric)]=s['mean']
             summary.append(dict(ctrl=ctrl,qdisc=qdisc,placement=placement,metric=metric,**s))
-    for placement in ('under','above'):
+    for placement in ('under',):
         for metric in METRICS:
             y00=groups[('ctrl_off','off','none',metric)]
             y10=groups[('ctrl_on','off','none',metric)]
@@ -274,20 +277,21 @@ def analyze_x1(path,output,plot=False):
             # Zero means additive effects; interpret the sign in the metric's own units.
             interactions.append(dict(placement=placement,metric=metric,controller_effect=y10-y00,
                                      fq_effect=y01-y00,joint_effect=y11-y00,interaction=y11-y10-y01+y00))
-    # 4_results X-1 "RTT difference: fq_codel under HTB vs above HTB" = under - above (both on).
+    # The instructor clarified the old under/above label as fq_codel leaves vs
+    # default pfifo leaves, with the controller ON in both conditions.
+    # Pair repetitions before taking the sample variance of the differences.
     paired=lambda ctrl,qdisc,placement,metric:{r['rep']:r[metric] for r in runs if (r['ctrl'],r['qdisc'],r['placement'])==(ctrl,qdisc,placement)}
     for metric in METRICS:
-        under=paired('ctrl_on','fq_codel','under',metric); above=paired('ctrl_on','fq_codel','above',metric)
-        if under.keys()!=above.keys(): raise ValueError('Under/above repetitions do not match')
-        differences=[under[rep]-above[rep] for rep in sorted(under)]
-        placement_diff.append(dict(metric=metric,under=groups[('ctrl_on','fq_codel','under',metric)],
-                                   above=groups[('ctrl_on','fq_codel','above',metric)],
-                                   under_minus_above=groups[('ctrl_on','fq_codel','under',metric)]
-                                   -groups[('ctrl_on','fq_codel','above',metric)],
+        fq=paired('ctrl_on','fq_codel','under',metric); pfifo=paired('ctrl_on','off','none',metric)
+        if fq.keys()!=pfifo.keys(): raise ValueError('fq_codel/pfifo leaf repetitions do not match')
+        differences=[fq[rep]-pfifo[rep] for rep in sorted(fq)]
+        placement_diff.append(dict(metric=metric,fq_codel_leaf=groups[('ctrl_on','fq_codel','under',metric)],
+                                   pfifo_leaf=groups[('ctrl_on','off','none',metric)],
+                                   fq_codel_minus_pfifo=st.mean(differences),
                                    n=len(differences),variance=st.variance(differences)))
     # Like N-2, average the per-repetition ratios and report their sample variance.
     ratios=[]; baseline=paired('ctrl_off','off','none','aggregate_mbps')
-    for placement in ('under','above'):
+    for placement in ('under',):
         joint=paired('ctrl_on','fq_codel',placement,'aggregate_mbps')
         if joint.keys()!=baseline.keys() or any(v<=0 for v in baseline.values()):
             raise ValueError('Need matching positive X-1 baseline repetitions')
@@ -300,8 +304,9 @@ def analyze_x1(path,output,plot=False):
     write_json(output/'x1_results.json',dict(summary=summary,interactions=interactions,placement_diff=placement_diff,ratios=ratios,notes=notes))
     for note in notes: print('X-1 note: '+note)
     rtt=next(d for d in placement_diff if d['metric']=='loaded_rtt_ms')
-    print(f'X-1 loaded RTT, both on: under {rtt["under"]:.2f} ms, above {rtt["above"]:.2f} ms, '
-          f'under - above = {rtt["under_minus_above"]:.2f} ms')
+    print(f'X-1 loaded RTT, controller ON: fq_codel leaves {rtt["fq_codel_leaf"]:.2f} ms, '
+          f'pfifo leaves {rtt["pfifo_leaf"]:.2f} ms, '
+          f'fq_codel - pfifo = {rtt["fq_codel_minus_pfifo"]:.2f} ms')
     if plot:
         import matplotlib
         matplotlib.use('Agg')
