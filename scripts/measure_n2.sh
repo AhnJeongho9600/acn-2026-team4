@@ -47,7 +47,7 @@ trap 'cleanup; exit 130' INT TERM
 
 echo "========================================================================"
 echo "N-1 measurement: (MTU=$MTU ; ROUND: $REP ; DURATION=$DUR)"
-echo "Download must already be running: curl.exe -o NUL https://sin1-sgp.speedtest.network.ovh.net/files/10Mb.dat > curl_A.txt 2>&1"
+echo "Now start the external download on Client A: curl.exe -o NUL https://sin1-sgp.speedtest.network.ovh.net/files/10Mb.dat > curl_A.txt 2>&1"
 echo "Launch on Client A: (Windows: ping -n 70 8.8.8.8 / Linux: ping -i 0.1 -c $((DUR * 10)) $TARGET)"
 echo "========================================================================"
 
