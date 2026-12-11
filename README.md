@@ -119,7 +119,7 @@ sudo ./scripts/measure_n2.sh 1280 <rep> 65
 sudo ./scripts/measure_n2.sh 576 <rep> 65
 ```
 
-When the script prints START, on **Client A** download from an external server (limit ~50 MB):
+After the AP script prints the measurement instructions, start the external download on **Client A** (limit ~50 MB):
 ```bash
 curl -o /dev/null https://sin1-sgp.speedtest.network.ovh.net/files/10Mb.dat > curl_A.txt 2>&1 # (Linux)
 curl.exe -o NUL https://sin1-sgp.speedtest.network.ovh.net/files/10Mb.dat > curl_A.txt 2>&1 # (Windows)
