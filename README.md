@@ -45,24 +45,145 @@ use the farthest accessible position and record the actual ratio.
 ### How to properly stop the AP
 
 To properly stop AP (and restore back initial network configuration), just run `sudo ./config/stop_ap.sh`. It will revert all changes made by the start_ap.sh script.
+## P-1 Rate Adaptation
 
-## P-1 Measuring
+Measure B's PHY bitrate while moving it away from the AP in approximately 5 dB RSSI steps.
+Use Client B (Ubuntu), with the normal AP already running and Client A idle.
+Stop any running controller session before starting.
 
-Before launching measurement, on the Client (B for instance), follow theses two steps:
-- **Step 1:** `nmcli -t -f SSID dev wifi list --rescan yes | grep -vc '^ACN-Team4-NEW$'` -> this will print the BSSs count
-- **Step 2:** `iperf3 -c 192.168.50.1 -R -t 3600` -> Start downloading from server to generate traffic
+Before each P-1, L-1 or L-2 run, count neighboring BSSs on **Client B**:
+```bash
+nmcli -t -f SSID dev wifi list --rescan yes | grep -vc '^ACN-Team4-NEW$' | tee bsss.txt
+```
 
-To launch the measurement, we need two terminals on the AP laptop:
-- **Terminal 1:** `sudo ./scripts/logger.sh logs/$(date +%Y-%m-%d_%H%M)_P-1_walk_r<round> 3600` -> start the automatic logging into the appropriate **logs/** subfolder
-- **Terminal 2:** `./scripts/measure_p1.sh` -> get the live measurements (time, current rssi, 5s avg, 60s avg, tx bitrate and MCS)
+Run the scan before starting traffic. Copy `bsss.txt` into the matching AP session folder.
+For each session, record the time, condition, devices, positions, Busy (%) and BSS count in `logs/1_measurement_log.xlsx`.
 
-Now, start walking away and look the values changing into Terminal 2.
+### Measuring (3 reps)
 
-To end measurements, close both processes on AP laptop by doing **^C** in Terminals 1 and 2.
-By ending Terminal 1, it will print the computed **Busy (%)** under the `busy_pct=` message.
-Also do **^C** on the client to end the download.
+Put **B next to the AP**, within 1 m.
 
-Finally, generate staircase graph by typing `python3 -B analysis/week1.py --plot report/P-1_staircase.png` .
+On the **AP**, use two terminals:
+```bash
+# Terminal 1: remove any leftover controller queue and start logging
+source config/general.conf
+sudo tc qdisc del dev "$WLAN_IF" root 2>/dev/null || true
+sudo ./scripts/logger.sh logs/$(date +%Y-%m-%d_%H%M)_P-1_walk_r<rep> 3600
+
+# Terminal 2: display B's RSSI, average RSSI and tx bitrate
+sudo ./scripts/measure_p1.sh
+```
+
+On **Client B (Ubuntu)**:
+```bash
+iperf3 -c 192.168.50.1 -p 5202 -R -t 3600 | tee iperf3_B.txt
+```
+
+Keep B next to the AP for the first 120 seconds of active download.
+Then move B away, stopping whenever RSSI decreases by approximately 5 dB.
+Remain at each position for at least 60 seconds while downloading.
+
+At the end of the walk, press Ctrl-C in both AP terminals and on B.
+The logger prints the Busy (%) summary when it stops.
+Copy `iperf3_B.txt` and `bsss.txt` into the AP session folder.
+Return B to the starting position before the next repetition.
+
+### Analysis
+
+```bash
+python3 -B analysis/week1.py --logs logs --plot report/P-1_staircase.png
+```
+
+The output reports the RSSI at which bitrate falls to half its initial value.
+The graph shows the RSSI–bitrate staircase.
+
+## L-1 Performance Anomaly
+
+Compare A alone, B alone, and A+B downloading concurrently.
+Keep A within 1 m of the AP and B at the fixed far position throughout.
+Keep the controller stopped; the non-downloading client remains idle.
+
+### Measuring (3 conditions × 3 reps = 9 runs)
+
+On the **AP**, remove any leftover controller queue:
+```bash
+source config/general.conf
+sudo tc qdisc del dev "$WLAN_IF" root 2>/dev/null || true
+```
+
+Start the logger with one matching command per run:
+```bash
+sudo ./scripts/logger.sh logs/$(date +%Y-%m-%d_%H%M)_L-1_A_alone_r<rep> 85
+sudo ./scripts/logger.sh logs/$(date +%Y-%m-%d_%H%M)_L-1_B_alone_r<rep> 85
+sudo ./scripts/logger.sh logs/$(date +%Y-%m-%d_%H%M)_L-1_AB_r<rep> 85
+```
+
+Once the logger is running, start the matching client command within 10 seconds:
+- `A_alone`: run only A's command.
+- `B_alone`: run only B's command.
+- `AB`: start A and B together.
+
+On **Client A (Windows Command Prompt)**:
+```bash
+iperf3 -c 192.168.50.1 -p 5201 -R -t 70 > iperf3_A.txt
+```
+
+On **Client B (Ubuntu)**:
+```bash
+iperf3 -c 192.168.50.1 -p 5202 -R -t 70 | tee iperf3_B.txt
+```
+
+Wait for the download and AP logger to finish.
+Copy the participating client's iperf log, or both logs for `AB`, into the matching AP session folder.
+Copy these files before starting the next run, which overwrites the client-side files.
+
+### Analysis
+
+```bash
+python3 -B analysis/week1.py --logs logs
+```
+
+The output reports standalone throughput, concurrent throughput, `(A+B)/A alone`, and the airtime shares estimated from transmitted bytes and PHY bitrate.
+
+## L-2 Airtime Fairness Controller
+
+Compare concurrent A+B downloads with the airtime fairness controller off and on.
+Use the same A/B positions as L-1 and keep the normal AP running.
+
+### Measuring (2 conditions × 3 reps = 6 runs)
+
+On the **AP**, run one condition at a time:
+```bash
+sudo ./scripts/l2_session.sh off <rep> 85
+sudo ./scripts/l2_session.sh on  <rep> 85
+```
+
+The script starts the logger and, for `on`, the controller.
+After START appears, start **A and B together within 10 seconds**.
+
+On **Client A (Windows Command Prompt)**:
+```bash
+iperf3 -c 192.168.50.1 -p 5201 -R -t 70 > iperf3_A.txt
+```
+
+On **Client B (Ubuntu)**:
+```bash
+iperf3 -c 192.168.50.1 -p 5202 -R -t 70 | tee iperf3_B.txt
+```
+
+Wait for both clients and the AP session to finish.
+Copy `iperf3_A.txt`, `iperf3_B.txt` and `bsss.txt` into the session folder printed by the AP script before the next run.
+For controller-on runs, keep `controller_log.csv` and `controller_stdout.txt` in that folder.
+The script stops the controller and removes its queue settings automatically.
+
+### Analysis
+
+```bash
+python3 -B analysis/week1.py --logs logs
+```
+
+The output compares aggregate throughput and B's airtime share with the controller off and on.
+Throughput gain is `(on - off) / off × 100%`.
 
 ## N-1 Forwarding Delay
 
